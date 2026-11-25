@@ -1512,5 +1512,177 @@
       "hospitality"
     ],
     "evidenceGrade": "A"
+  },
+  {
+    "id": "hos-001",
+    "name": "Airport Fliport Hotel, Lanzhou",
+    "country": "China",
+    "region": "china",
+    "industry": "hospitality",
+    "publicLevel": "L3",
+    "evidenceGrade": "A",
+    "sourceKind": "group-project-article",
+    "tags": [
+      "hospitality"
+    ],
+    "sourceUrl": "https://www.hyhotelfurniture.com/airport-fliport-hotel-hospitality-project-solution-by-hongye-furniture.html",
+    "reviewed": "2026-11-24",
+    "localized": {
+      "es": {
+        "intro": "La documentación del grupo sitúa Airport Fliport Hotel en Lanzhou, China, y presenta habitaciones y espacios compartidos. Se trata de una referencia internacional de mobiliario hotelero.",
+        "evidenceSections": [
+          {
+            "heading": "Qué confirma la fuente",
+            "text": "La presentación del grupo sitúa Airport Fliport Hotel en Lanzhou, China, y describe habitaciones, vestíbulo, comedor y espacios de reunión. Aporta el contexto, no un inventario contractual completo del mobiliario suministrado.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Cómo interpretar la fotografía de la habitación",
+            "text": "La imagen revisada permite comentar la distribución del mobiliario y la circulación. No confirma medidas, calidades de materiales, prestaciones, cantidades entregadas ni el suministro de todos los accesorios visibles.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Separar las partidas de habitaciones y zonas comunes",
+            "text": "Para un nuevo proyecto, prepare cantidades y planos por tipo de habitación. Trate recepción, comedor y salas de reunión como partidas diferenciadas; una imagen de ambiente no sustituye la especificación de cada pieza.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Revisar muestras y alcance para el país de destino",
+            "text": "Indique dimensiones, acabados deseados y las responsabilidades de montaje. Compare muestras y documentación de los productos seleccionados antes de acordar embalaje y transporte. Este proyecto en China no implica existencias o una sucursal local en su mercado.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿La fotografía identifica un modelo de mueble?",
+            "a": "No. Seleccione por separado un producto documentado; la imagen del proyecto no acredita un código de fabricante."
+          },
+          {
+            "q": "¿Es un proyecto local en el mercado de destino?",
+            "a": "No. La referencia verificada está en Lanzhou, China. Un nuevo destino requiere definir su propio alcance y condiciones de entrega."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/catalogo/hoteles/",
+            "label": "Selección de mobiliario hotelero"
+          },
+          {
+            "href": "/hoteles/",
+            "label": "Planificar un proyecto hotelero"
+          },
+          {
+            "href": "/recursos/mobiliario-hotelero-guia-compra/",
+            "label": "Guía de compra de mobiliario hotelero"
+          }
+        ],
+        "spaces": [
+          "Habitaciones",
+          "Recepción",
+          "Restauración",
+          "Reuniones"
+        ],
+        "questions": [
+          "Qué confirma la fuente",
+          "Cómo interpretar la fotografía de la habitación",
+          "Separar las partidas de habitaciones y zonas comunes",
+          "Revisar muestras y alcance para el país de destino"
+        ],
+        "imageCaption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
+      }
+    },
+    "image": "/images/candidate-stage/hos-001-guestroom.jpg",
+    "gallery": [
+      {
+        "image": "/images/candidate-stage/hos-001-guestroom.jpg",
+        "caption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
+      }
+    ]
+  },
+  {
+    "id": "hos-002",
+    "name": "Aurum on Missouri, Abuja",
+    "country": "Nigeria",
+    "region": "africa",
+    "industry": "hospitality",
+    "publicLevel": "L3",
+    "evidenceGrade": "A",
+    "sourceKind": "group-project-article",
+    "tags": [
+      "hospitality"
+    ],
+    "sourceUrl": "https://www.hyhotelfurniture.com/Aurum-on-Missouri-Hospitality-Project-Solution-By-Hongye-Furniture-id44616665.html",
+    "reviewed": "2026-11-24",
+    "localized": {
+      "es": {
+        "intro": "El artículo del grupo sitúa Aurum on Missouri en Maitama, Abuja. La web del hotel confirma su ubicación en Nigeria. La referencia corresponde a un proyecto hotelero africano.",
+        "evidenceSections": [
+          {
+            "heading": "Ubicación comprobada",
+            "text": "El artículo del grupo sitúa Aurum on Missouri en Maitama, Abuja. La web del hotel confirma su ubicación en Nigeria. La referencia corresponde a un proyecto hotelero africano."
+          },
+          {
+            "heading": "Habitaciones y espacios compartidos",
+            "text": "La fuente del grupo describe habitaciones, recepción, comedor y zona de reuniones. No aporta una relación contractual completa de piezas, cantidades ni especificaciones de materiales."
+          },
+          {
+            "heading": "Qué muestran las imágenes",
+            "text": "La fotografía del vestíbulo permite observar el mostrador de recepción y mobiliario de almacenaje. La sala de reuniones muestra una mesa y sillas. Estas imágenes no acreditan por sí solas el suministro de todos los elementos visibles."
+          },
+          {
+            "heading": "Preparar una consulta de mobiliario",
+            "text": "Para un pedido nuevo, conviene separar el listado por tipos de habitación y zonas comunes. Solicite confirmación de medidas, acabados, muestras, embalaje y condiciones de entrega. Son recomendaciones para la compra, no condiciones comprobadas del proyecto original."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Está confirmado el número de muebles suministrados?",
+            "a": "No. El material consultado no demuestra cantidades contractuales."
+          },
+          {
+            "q": "¿Las fotografías confirman un modelo o una ficha técnica del fabricante?",
+            "a": "No. Para un pedido nuevo, confirme por separado el modelo, las medidas, los acabados y las prestaciones requeridas. Una fotografía del proyecto no acredita un código de fabricante."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/catalogo/hoteles/",
+            "label": "Selección de mobiliario hotelero"
+          },
+          {
+            "href": "/hoteles/",
+            "label": "Planificar un proyecto hotelero"
+          },
+          {
+            "href": "/recursos/mobiliario-hotelero-guia-compra/",
+            "label": "Guía de compra de mobiliario hotelero"
+          }
+        ],
+        "spaces": [
+          "Habitaciones",
+          "Recepción",
+          "Restauración",
+          "Reuniones"
+        ],
+        "questions": [
+          "Ubicación comprobada",
+          "Habitaciones y espacios compartidos",
+          "Qué muestran las imágenes",
+          "Preparar una consulta de mobiliario"
+        ],
+        "imageCaption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
+      }
+    },
+    "image": "/images/candidate-stage/hos-002-lobby.jpg",
+    "gallery": [
+      {
+        "image": "/images/candidate-stage/hos-002-lobby.jpg",
+        "caption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
+      },
+      {
+        "image": "/images/candidate-stage/hos-002-conference.jpg",
+        "caption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
+      }
+    ]
   }
 ]
