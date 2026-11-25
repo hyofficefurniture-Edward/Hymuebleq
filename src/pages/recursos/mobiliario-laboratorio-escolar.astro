@@ -1,0 +1,236 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Mobiliario de laboratorio escolar: encimeras y servicios";
+const pageDescription = "Especificación FF&E de mobiliario de laboratorio escolar: encimeras, puntos de agua y gas por puesto, alturas y ensayos de resistencia química.";
+const keywords = ["mobiliario laboratorio escolar", "mesa de laboratorio escolar", "encimera de laboratorio", "puesto de laboratorio con agua y gas", "resistencia química de encimeras"];
+const canonicalPath = "https://hymueble.com/recursos/mobiliario-laboratorio-escolar/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hymD42-a314-hero.webp";
+const pageImageUrl = `https://hymueble.com${pageImage}`;
+const datePublished = "2026-11-25";
+const dateModified = "2026-11-25";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Se puede usar la misma encimera en el laboratorio de química y en el de biología?", answer: "Sí, con compacto HPL de 12–13 mm en ambos si las prácticas se limitan a ácidos y bases diluidas. El cambio llega cuando biología incorpora colorantes y disolventes: esos puestos pasan a epoxi o se concentran en una zona con extracción." },
+  { question: "¿Cada cuánto se sustituye una encimera de laboratorio escolar?", answer: "Depende del material y del uso: un laminado convencional suele pedir sustitución antes que un compacto, y el epoxi dura más pero se astilla. En la práctica, la decisión se toma por el estado del canto y del encuentro con el fregadero, no por la fecha de instalación." },
+  { question: "¿Hace falta gas en todos los puestos?", answer: "No. Se instala en los puestos donde el curso usa mechero o calentamiento directo, típicamente una isla por aula. Llevar gas a puestos secos añade conducción, ventilación y mantenimiento sin uso real, y complica la compartimentación del aula." },
+  { question: "¿Qué pasa si el laboratorio se usa también como aula normal?", answer: "El mobiliario se mantiene, pero la encimera y los servicios se protegen: tomas con tapa, válvulas de corte por isla y una superficie que resista la limpieza diaria. La altura de 900 mm sigue siendo válida para trabajo de pie; para escritura prolongada se añaden taburetes regulables." },
+  { question: "¿Cómo se fija la encimera al mueble?", answer: "Con fijación mecánica desde el interior del mueble y holgura para dilatación, sin pegar toda la superficie. Un encolado continuo impide desmontar la placa para acceder a las conducciones y transmite al tablero cualquier movimiento de la estructura." },
+  { question: "¿Se pueden montar encimeras nuevas sobre mobiliario existente?", answer: "Solo si la estructura y los puntos de servicio se verifican antes. Cambiar la placa sin revisar el sifón ni la altura de las tomas deja un conjunto que parece nuevo y falla en el primer mantenimiento; conviene medir el hueco real y el estado de los soportes." },
+  { question: "¿Qué documentación debe entregar el proveedor?", answer: "Plano as-built con puntos de servicio, despiece por puesto, fichas de material con espesor y acabado, registro de ensayos de resistencia química por lote y manual de limpieza con productos admitidos. Sin el registro de ensayos, la aceptación se reduce a una inspección visual." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Mobiliario de laboratorio escolar: encimeras, servicios y resistencia química",
+  description: pageDescription,
+  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a314-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a314-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a314-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://hymueble.com" + canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario educativo &middot; Laboratorios &middot; Publicada el 25 de noviembre de 2026</p>
+          <h1>Mobiliario de laboratorio escolar: encimeras, servicios y resistencia química</h1>
+          <p>El mobiliario de laboratorio escolar se especifica en tres capas que se condicionan entre sí: la encimera, los servicios por puesto y la verificación química. Una mesa de laboratorio escolar con buena encimera pero sin desagüe registrable obliga a levantar el tablero en la primera avería.</p>
+          <p>La respuesta corta: la encimera se elige por el reactivo dominante del curso, no por catálogo, y el puesto se define por su dotación de agua, gas y electricidad, no por el mueble. Este artículo ordena las tres capas con tablas de especificación FF&E utilizables directamente en el pliego.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-hero.webp" alt="Banco perimetral de laboratorio con encimera continua y módulos bajos en laminado compacto" width="1200" height="736" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>La continuidad de la encimera permite limpiar el banco de un solo recorrido y reduce las juntas al mínimo.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list">
+          <li>La encimera se elige por el reactivo dominante del curso, no por catálogo: <strong>compacto HPL para ácidos y bases diluidas, epoxi donde se manipulan disolventes</strong>.</li>
+          <li>Un puesto húmedo para dos alumnos necesita un grifo, una válvula de gas, dos tomas de 16 A y un desagüe con registro; el fregadero se comparte cada cuatro puestos.</li>
+          <li>La altura de trabajo del banco es <strong>900 ± 5 mm</strong>; el tramo accesible baja a 800–850 mm y exige 685 mm de hueco libre bajo la encimera.</li>
+          <li>El pasillo principal no baja de 1.400 mm y los bancos enfrentados se separan 1.500 ± 50 mm para que dos alumnos crucen sin girar el torso.</li>
+          <li>La resistencia química se acepta sobre probetas del lote con escala EN 12720, no con la ficha comercial del fabricante.</li>
+          <li>En la recepción, el canto y el encuentro con el fregadero concentran la mayoría de las no conformidades; la superficie vista rara vez es el problema.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué encimera resiste mejor los reactivos en un laboratorio escolar?</h2>
+        <p>Ninguna encimera gana en todos los frentes: el compacto HPL de 12–13 mm cubre la mayoría de las prácticas escolares con ácidos y bases diluidas, y el epoxi de 19–25 mm se reserva para los puestos con disolventes y ácidos concentrados. La decisión se toma por el reactivo dominante del curso, no por el acabado.</p>
+        <p>El laminado convencional se descarta pronto en química. Su superficie de 0,7–1,0 mm sobre tablero de 18–19 mm aguanta el uso diario, pero un derrame de acetona dejado diez minutos deja marca permanente, y el canto postformado absorbe humedad por la junta. En un aula con dos sesiones semanales el deterioro es lento; en un laboratorio compartido por cuatro grupos, el mismo tablero llega al tercer curso con el canto abierto.</p>
+        <p>El compacto corrige ese punto porque el núcleo fenólico es macizo y se mecaniza con el mismo acabado en todo el espesor. Su límite está en los disolventes clorados y en el calor directo del mechero sin posavasos. El epoxi, vertido y curado en molde, resiste ácidos fuertes, bases concentradas y disolventes aromáticos, pero astilla con el golpe seco: una probeta de 200 g caída desde un metro puede mellar el borde. El gres porcelánico ofrece la dureza más alta y traslada el problema a las juntas, que retienen reactivo si la lechada no es epoxi.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Encimera</th><th>Resistencia a reactivos</th><th>Comportamiento térmico</th><th>Impacto</th><th>Espesor habitual</th><th>Dónde usarla</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Encimera">Laminado HPL</td><td data-label="Resistencia a reactivos">Media: ácidos y bases diluidas; mancha con disolventes</td><td data-label="Comportamiento térmico">Punta de 130 °C con posavasos</td><td data-label="Impacto">Buena superficie, canto vulnerable</td><td data-label="Espesor habitual">0,7–1,0 mm sobre tablero de 18–19 mm</td><td data-label="Dónde usarla">Ciencias naturales, uso rotativo</td></tr><tr><td data-label="Encimera">Compacto HPL</td><td data-label="Resistencia a reactivos">Alta: ácidos y bases diluidas; sensible a disolventes clorados</td><td data-label="Comportamiento térmico">Punta de 180 °C</td><td data-label="Impacto">Muy buena, canto macizo</td><td data-label="Espesor habitual">12–13 mm</td><td data-label="Dónde usarla">Química general y biología</td></tr><tr><td data-label="Encimera">Epoxi</td><td data-label="Resistencia a reactivos">Muy alta: ácidos fuertes, bases y disolventes</td><td data-label="Comportamiento térmico">250 °C sin marca</td><td data-label="Impacto">Media: astilla con golpe seco</td><td data-label="Espesor habitual">19–25 mm</td><td data-label="Dónde usarla">Puestos con disolventes y ácidos concentrados</td></tr><tr><td data-label="Encimera">Gres porcelánico</td><td data-label="Resistencia a reactivos">Muy alta en la losa; las juntas son el punto débil</td><td data-label="Comportamiento térmico">Alta, choque térmico limitado</td><td data-label="Impacto">Muy dura, frágil en voladizo</td><td data-label="Espesor habitual">20–30 mm con soporte</td><td data-label="Dónde usarla">Física, óptica y trabajo en seco</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-s2.webp" alt="Muestra de encimera de laboratorio con probetas de compacto, epoxi y gres porcelánico apoyadas sobre el canto mecanizado" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>Comparativa de espesores en el mismo banco: el canto macizo del compacto evita el sellado posterior.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuántos servicios necesita cada puesto de laboratorio?</h2>
+        <p>Dos alumnos por puesto es la unidad de cálculo: cada puesto húmedo lleva un grifo de agua fría con aireador, una válvula de gas con corte individual, dos tomas de 16 A con diferencial y un desagüe con sifón registrable. El fregadero se comparte cada cuatro puestos y el lavaojos se sitúa a menos de diez segundos de recorrido desde cualquier banco.</p>
+        <p>Esta dotación no se reparte por igual en toda la planta. Los puestos centrales con reactivos concentran el gas y la extracción; los puestos secos de balanzas y microscopía solo necesitan electricidad estabilizada y una encimera que no transmita vibración. Mezclar ambos usos en la misma isla obliga a llevar agua y gas a zonas donde nadie los usa, y cada conducción añadida es un punto de fuga y de mantenimiento.</p>
+        <p>La electricidad merece su propia línea. Dos tomas de 16 A por puesto permiten conectar un agitador y una placa sin regletas; si la instalación se comparte con el aula contigua, conviene separar el circuito de laboratorio del de iluminación para que un disparo del diferencial no deje el aula a oscuras durante una práctica. La extracción sobre los puestos de reactivos y el almacenamiento de productos siguen las prácticas de higiene química descritas en <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1450">OSHA 29 CFR 1910.1450</a>.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Puesto</th><th>Alumnos</th><th>Agua</th><th>Gas</th><th>Electricidad</th><th>Desagüe</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Puesto">Húmedo perimetral</td><td data-label="Alumnos">2</td><td data-label="Agua">1 grifo frío con aireador</td><td data-label="Gas">1 válvula con corte</td><td data-label="Electricidad">2 tomas de 16 A + 1 USB-C</td><td data-label="Desagüe">1 sifón con registro</td></tr><tr><td data-label="Puesto">Central con reactivos</td><td data-label="Alumnos">2</td><td data-label="Agua">1 grifo frío</td><td data-label="Gas">1 válvula con corte</td><td data-label="Electricidad">2 tomas de 16 A</td><td data-label="Desagüe">1 sifón con registro</td></tr><tr><td data-label="Puesto">Seco de balanzas</td><td data-label="Alumnos">2</td><td data-label="Agua">No</td><td data-label="Gas">No</td><td data-label="Electricidad">2 tomas de 16 A estabilizadas</td><td data-label="Desagüe">No</td></tr><tr><td data-label="Puesto">Accesible</td><td data-label="Alumnos">1</td><td data-label="Agua">1 grifo con palanca</td><td data-label="Gas">1 válvula frontal</td><td data-label="Electricidad">2 tomas a 900 ± 100 mm del suelo</td><td data-label="Desagüe">1 sifón desplazado</td></tr><tr><td data-label="Puesto">Docente</td><td data-label="Alumnos">1</td><td data-label="Agua">1 grifo + 1 fregadero</td><td data-label="Gas">1 válvula</td><td data-label="Electricidad">4 tomas de 16 A</td><td data-label="Desagüe">1 sifón con registro</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-s3.webp" alt="Puesto de laboratorio escolar con fregadero, válvula de gas y dos tomas de corriente vistas bajo la encimera" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>Puesto húmedo para dos alumnos: grifo con aireador, válvula de gas con corte y dos tomas de 16 A.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué altura debe tener la mesa de laboratorio?</h2>
+        <p>La altura de trabajo del banco de laboratorio es de 900 ± 5 mm entre módulos contiguos, medida desde el suelo acabado hasta la cara superior de la encimera. Esa cota permite trabajar de pie con el codo a 90° y deja 700 mm libres para las rodillas de un alumno sentado en taburete alto, por encima de los 685 mm que exige ANSI/ICC A117.1 en el hueco libre.</p>
+        <p>El tramo accesible no sigue la misma regla. Baja a 800–850 mm y exige un hueco libre de 685 mm de alto, 760 mm de ancho y 485 mm de fondo bajo la encimera, conforme a ANSI/ICC A117.1 y a los criterios de superficie de trabajo accesible de <a href="https://www.ada.gov/law-and-regs/design-standards/">ADA Standards</a> y a la guía del <a href="https://www.access-board.gov/ada/">U.S. Access Board</a>. Si el aula tiene un solo puesto adaptado, ese módulo se resuelve con cajonera desplazada, no recortando el banco entero.</p>
+        <p>La norma EN 1729 fija alturas de mesa por estatura para el mobiliario de aula, pero no cubre el banco de laboratorio con instalaciones: por eso el pliego debe declarar la cota y el hueco libre en el despiece, no remitirse a la norma de mobiliario escolar. Un banco de escritura sentada, de 720–760 mm, deja el mechero demasiado cerca de la cara del alumno de pie.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Elemento</th><th>Altura de trabajo</th><th>Hueco libre bajo encimera</th><th>Observación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Elemento">Banco de pie</td><td data-label="Altura de trabajo">900 ± 5 mm</td><td data-label="Hueco libre bajo encimera">No aplica (cajonera)</td><td data-label="Observación">Cota de referencia del aula</td></tr><tr><td data-label="Elemento">Puesto sentado</td><td data-label="Altura de trabajo">720–760 mm</td><td data-label="Hueco libre bajo encimera">620 mm</td><td data-label="Observación">Microscopía y toma de datos</td></tr><tr><td data-label="Elemento">Puesto accesible</td><td data-label="Altura de trabajo">800–850 mm</td><td data-label="Hueco libre bajo encimera">685 mm alto × 760 mm ancho × 485 mm fondo (ANSI/ICC A117.1)</td><td data-label="Observación">Superficie de trabajo accesible</td></tr><tr><td data-label="Elemento">Mesa docente</td><td data-label="Altura de trabajo">900 mm</td><td data-label="Hueco libre bajo encimera">No aplica</td><td data-label="Observación">Misma cota que el banco</td></tr><tr><td data-label="Elemento">Base de vitrina</td><td data-label="Altura de trabajo">900 mm</td><td data-label="Hueco libre bajo encimera">No aplica</td><td data-label="Observación">Alineada con el frente del banco</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-s4.webp" alt="Sección de banco de laboratorio con cota de 900 mm al frente y hueco libre de 685 mm en el tramo accesible" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>Sección del módulo accesible: 800–850 mm de altura y 685 mm de hueco según ANSI/ICC A117.1.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuánto espacio libre debe quedar entre bancos de laboratorio?</h2>
+        <p>El pasillo principal de un laboratorio escolar no baja de 1.400 mm y los bancos enfrentados se separan 1.500 ± 50 mm entre cantos de encimera. Con esas cotas dos alumnos se cruzan sin girar el torso y un carro de material pasa sin detenerse; por debajo de 1.200 mm el pasillo se convierte en zona de espera y bloquea la salida, aunque el mínimo de recorrido de NFPA 101 sea bastante menor.</p>
+        <p>Las medidas se toman entre obstáculos reales, no entre ejes de mobiliario. Una válvula de gas que sobresale 60 mm del frente, una papelera o un extintor junto al banco reducen el ancho útil aunque el plano marque la distancia correcta. En la revisión del plano conviene dibujar los volúmenes de apertura de puertas y cajones, no solo la planta de los muebles.</p>
+        <p>La salida del aula se mantiene libre con 1.000 mm mínimos entre la hoja abierta y el mobiliario más próximo, y el recorrido hasta la puerta no atraviesa zonas de trabajo húmedo. En plantas con laboratorio y aula de preparación contiguos, la puerta entre ambos espacios se abre hacia el pasillo, nunca hacia el puesto del docente.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Circulación</th><th>Ancho libre</th><th>Se mide entre</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Circulación">Pasillo principal</td><td data-label="Ancho libre">1.400 mm</td><td data-label="Se mide entre">Paramento y mobiliario fijo</td></tr><tr><td data-label="Circulación">Bancos enfrentados</td><td data-label="Ancho libre">1.500 mm</td><td data-label="Se mide entre">Canto de encimera y canto opuesto</td></tr><tr><td data-label="Circulación">Banco y pared</td><td data-label="Ancho libre">1.000 mm</td><td data-label="Se mide entre">Canto de encimera y paramento</td></tr><tr><td data-label="Circulación">Puesto accesible</td><td data-label="Ancho libre">1.200 mm</td><td data-label="Se mide entre">Canto y obstáculo más próximo</td></tr><tr><td data-label="Circulación">Salida del aula</td><td data-label="Ancho libre">1.000 mm</td><td data-label="Se mide entre">Hoja abierta y mobiliario</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-s5.webp" alt="Planta de laboratorio escolar con pasillo central de 1.400 mm y bancos enfrentados separados 1.500 mm" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>Planta con dos islas centrales: 1.400 mm de pasillo principal y 1.500 mm entre cantos enfrentados.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se verifica la resistencia química antes de recepcionar el mobiliario?</h2>
+        <p>Se verifica con probetas del lote de producción, no con la ficha comercial: ocho agentes, 24 horas de contacto y una escala EN 12720 de 1 a 5, con aceptación mínima de 4 para ácidos y bases y de 3 para disolventes. La probeta se corta del mismo tablero que se instalará e incluye el canto mecanizado, que es donde falla el sellado.</p>
+        <p>El ensayo se hace sobre la cara vista y sobre el canto. Un resultado de 4 en superficie y de 2 en canto describe una encimera que se verá bien el primer año y fallará en el encuentro con el fregadero. Para encimeras en contacto con muestras alimentarias, el pliego añade la migración de constituyentes según <a href="https://www.cencenelec.eu/">EN 13130</a>, y para los selladores y barnices de acabado exige el contenido de compuestos orgánicos volátiles declarado según la serie <a href="https://www.iso.org/standards.html">ISO 11890-1</a>.</p>
+        <p>El laboratorio escolar suma un criterio de seguridad: la superficie no debe retener reactivo en juntas abiertas ni en cantos sin sellar, y la limpieza con etanol al 70 % debe ser posible sin degradar el acabado. Ese requisito se escribe como parte del criterio de aceptación, junto a la ficha de seguridad de los productos que se manipulan en el curso.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Agente</th><th>Concentración</th><th>Contacto</th><th>Criterio EN 12720</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Agente">Ácido clorhídrico</td><td data-label="Concentración">10 %</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr><tr><td data-label="Agente">Hidróxido de sodio</td><td data-label="Concentración">10 %</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr><tr><td data-label="Agente">Ácido acético</td><td data-label="Concentración">5 %</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr><tr><td data-label="Agente">Etanol</td><td data-label="Concentración">70 %</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr><tr><td data-label="Agente">Acetona</td><td data-label="Concentración">Puro</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 3</td></tr><tr><td data-label="Agente">Solución salina</td><td data-label="Concentración">10 %</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr><tr><td data-label="Agente">Aceite de parafina</td><td data-label="Concentración">Puro</td><td data-label="Contacto">24 h</td><td data-label="Criterio EN 12720">≥ 4</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a314-s6.webp" alt="Probetas de encimera de laboratorio tras 24 horas de contacto con ácido y disolvente, con la escala de evaluación sobre la mesa" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>Probetas del mismo lote tras el ensayo: la cara vista mantiene el brillo y el canto sin sellar muestra levantamiento.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Del plano de planta al pliego: qué documentar antes de fabricar</h2>
+        <p>El pliego de un laboratorio escolar se apoya en cuatro documentos que deben viajar juntos: planta con puntos de servicio acotados, despiece por puesto con altura y hueco libre, tabla de encimeras por zona y matriz química de aceptación. Si falta uno, la fábrica lo interpreta y la interpretación se descubre en la recepción.</p>
+        <p>La planta debe indicar dónde llega cada acometida y a qué altura sale del paramento, porque el mueble se diseña alrededor de esas cotas. El despiece fija espesores, retranqueos y encuentros; la tabla de encimeras reparte materiales por zona y evita que el aula entera se resuelva con la misma placa por comodidad de compra. La matriz química se adjunta al pedido como anexo contractual.</p>
+        <p>Para el resto del equipamiento del centro, dos referencias del mismo criterio: la guía de <a href="https://hymueble.com/recursos/mobiliario-aula-escolar/">mobiliario de aula escolar</a> y la de <a href="https://hymueble.com/recursos/mobiliario-biblioteca-escolar/">mobiliario de biblioteca escolar</a>, donde el problema es el uso intensivo y no la instalación. Los <a href="https://hymueble.com/recursos/proyectos-colegios-internacionales/">proyectos de colegios internacionales</a> muestran cómo se coordinan varias aulas en una misma fase de obra, y el resto de fichas está en <a href="https://hymueble.com/recursos/">recursos</a>.</p>
+        <p>Hongye Furniture Group fabrica el mueble y la encimera en la misma planta, con líneas propias de mecanizado de tablero, metal y acabado, y entrega el conjunto con plano as-built y registro de ensayos por lote. La ventana de producción habitual es de 45–60 días desde la aprobación del despiece.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Se puede usar la misma encimera en el laboratorio de química y en el de biología?</strong><br />Sí, con compacto HPL de 12–13 mm en ambos si las prácticas se limitan a ácidos y bases diluidas. El cambio llega cuando biología incorpora colorantes y disolventes: esos puestos pasan a epoxi o se concentran en una zona con extracción.</p>
+        <p><strong>Q: ¿Cada cuánto se sustituye una encimera de laboratorio escolar?</strong><br />Depende del material y del uso: un laminado convencional suele pedir sustitución antes que un compacto, y el epoxi dura más pero se astilla. En la práctica, la decisión se toma por el estado del canto y del encuentro con el fregadero, no por la fecha de instalación.</p>
+        <p><strong>Q: ¿Hace falta gas en todos los puestos?</strong><br />No. Se instala en los puestos donde el curso usa mechero o calentamiento directo, típicamente una isla por aula. Llevar gas a puestos secos añade conducción, ventilación y mantenimiento sin uso real, y complica la compartimentación del aula.</p>
+        <p><strong>Q: ¿Qué pasa si el laboratorio se usa también como aula normal?</strong><br />El mobiliario se mantiene, pero la encimera y los servicios se protegen: tomas con tapa, válvulas de corte por isla y una superficie que resista la limpieza diaria. La altura de 900 mm sigue siendo válida para trabajo de pie; para escritura prolongada se añaden taburetes regulables.</p>
+        <p><strong>Q: ¿Cómo se fija la encimera al mueble?</strong><br />Con fijación mecánica desde el interior del mueble y holgura para dilatación, sin pegar toda la superficie. Un encolado continuo impide desmontar la placa para acceder a las conducciones y transmite al tablero cualquier movimiento de la estructura.</p>
+        <p><strong>Q: ¿Se pueden montar encimeras nuevas sobre mobiliario existente?</strong><br />Solo si la estructura y los puntos de servicio se verifican antes. Cambiar la placa sin revisar el sifón ni la altura de las tomas deja un conjunto que parece nuevo y falla en el primer mantenimiento; conviene medir el hueco real y el estado de los soportes.</p>
+        <p><strong>Q: ¿Qué documentación debe entregar el proveedor?</strong><br />Plano as-built con puntos de servicio, despiece por puesto, fichas de material con espesor y acabado, registro de ensayos de resistencia química por lote y manual de limpieza con productos admitidos. Sin el registro de ensayos, la aceptación se reduce a una inspección visual.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Revise su plano de laboratorio antes de cerrar el pliego</h3>
+        <p>Envíe la planta del aula con la lista de reactivos del curso y la dotación prevista por puesto. El equipo de proyecto de Hongye Furniture Group devuelve una revisión de encimeras por zona, puntos de servicio y anchos de circulación, con las partidas que faltan en el pliego marcadas una por una.</p>
+        <p><strong>Solicitar cotización de mobiliario de laboratorio escolar</strong></p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
