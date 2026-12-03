@@ -16,6 +16,7 @@ const staticPaths = [
   "/grupo-y-marcas/",
   "/recursos/",
   "/recursos/blog/",
+  "https://hymueble.com/recursos/estacion-enfermeria-dimensiones/",
   "https://hymueble.com/recursos/mobiliario-laboratorio-escolar/",
   "https://hymueble.com/recursos/entrega-por-fases-mobiliario-hotelero-hotel-operativo/",
   "https://hymueble.com/recursos/asientos-fijos-auditorios-salas-formacion-filas-anclaje-pasillos/",

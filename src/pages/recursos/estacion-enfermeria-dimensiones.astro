@@ -1,0 +1,232 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Estación de enfermería: dimensiones, alturas y flujo de trabajo";
+const pageDescription = "Guía FF&E de la estación de enfermería: alturas de mostrador, anchos de pasillo, servicios integrados, flujo de triaje y criterios de aceptación de obra.";
+const keywords = ["estación de enfermería", "mostrador de enfermería", "dimensiones estación de enfermería", "altura mostrador enfermería", "mobiliario hospitalario FF&E"];
+const canonicalPath = "https://hymueble.com/recursos/estacion-enfermeria-dimensiones/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hymD42-a325-hero.webp";
+const pageImageUrl = `https://hymueble.com${pageImage}`;
+const datePublished = "2026-12-03";
+const dateModified = "2026-12-03";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Qué altura debe tener el mostrador de una estación de enfermería?", answer: "Habitualmente 105–115 cm de altura para el trabajo de pie, con un tramo rebajado de 85–90 cm para atención sentada y una encimera interior en 72–76 cm. Las cotas se miden contra el nivel acabado del suelo y quedan congeladas en el plano de taller." },
+  { question: "¿Cuánto pasillo se necesita detrás del mostrador de enfermería?", answer: "El intervalo de referencia es 120–150 cm de pasillo, suficiente para que dos profesionales se crucen con equipo. El extremo alto se aplica cuando detrás del mueble hay almacenaje o puertas de servicio; por debajo del intervalo, el flujo de medicación se interrumpe." },
+  { question: "¿Qué superficie ocupa cada modalidad de estación de enfermería?", answer: "Según proyecto, la lineal habitualmente ocupa 15–20 m² para 3–4 puestos, la estación en L reserva 20–28 m² para 4–6 puestos y la isla central necesita 30–40 m² para 6–8 puestos con pasillo por ambos lados. La elección depende de la superficie entregada y del número de puestos." },
+  { question: "¿El mostrador de enfermería debe integrar gas medicinal?", answer: "Solo cuando el hospital lo prescribe en su memoria de servicios. El mueble no distribuye el gas: aloja los puntos de paso coordinados con el instalador autorizado, que realiza la prueba de presión. La distribución del servicio se rige por la normativa sanitaria aplicable, habitualmente documentada en la serie HTM en licitaciones internacionales." },
+  { question: "¿Cómo se organiza el triaje en el mostrador?", answer: "En tres bandas: acceso con 150–180 cm de giro libre frente a la ventanilla, registro a la altura rebajada de 85–90 cm con pantalla orientada al personal y clasificación de pie en la encimera de 105–115 cm con medicación controlada al lado. La línea de visión hacia la sala de espera no debe interrumpirse." },
+  { question: "¿Qué materiales resisten la limpieza hospitalaria en la encimera?", answer: "Habitualmente HPL compacto o superficie sólida con junta continua, cantos con radio y herrajes de cierre amortiguado. El criterio de aceptación es la ausencia de aristas vivas y la resistencia del canto a los desinfectantes indicados por el hospital." },
+  { question: "¿Cuánto tiempo de producción tiene una estación de enfermería a medida?", answer: "Como ventana típica, la producción FF&E de Hongye Furniture Group se sitúa en 45–60 días desde la aprobación del plano de taller, según volumen de módulos y acabados. La aprobación de muestras de material precede al inicio de producción." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Estación de enfermería: dimensiones, alturas y flujo de trabajo",
+  description: pageDescription,
+  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a325-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a325-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a325-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario hospitalario &middot; Salud &middot; Publicada el 3 de diciembre de 2026</p>
+          <h1>Estación de enfermería: dimensiones, alturas y flujo de trabajo</h1>
+          <p>Una estación de enfermería bien dimensionada responde a tres cifras: encimera de 105–115 cm de altura de trabajo de pie, pasillo de 120–150 cm y una franja rebajada de 85–90 cm accesible desde silla de ruedas. Con esas tres medidas el personal registra datos, prepara medicación y atiende pacientes sin fricciones de circulación.</p>
+          <p>Esta guía traduce esas dimensiones al lenguaje del pliego FF&E, para que arquitecto, distribuidor y fabricante firmen los mismos números.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-hero.webp" alt="Mostrador de estación de enfermería con frente alto y zócalo retroiluminado, fabricado por Hongye" width="1200" height="736" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>El mostrador lineal de trabajo de pie: frente alto para usuarios de pie y tramo bajo de trabajo sentado — la configuración que fija las alturas.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list">
+          <li>La encimera de trabajo de pie de una estación de enfermería habitualmente se especifica en <strong>105–115 cm, con una franja rebajada de 85–90 cm accesible</strong>.</li>
+          <li>El pasillo de trabajo tras el mostrador habitualmente necesita <strong>120–150 cm</strong> para el cruce de dos profesionales con equipo.</li>
+          <li>La elección entre estación lineal, en L o en isla depende del número de puestos y de la superficie disponible según proyecto.</li>
+          <li>El pliego debe integrar energía, datos y, cuando el hospital lo exige, gas medicinal, antes de fijar la profundidad del mueble.</li>
+          <li>El triaje se organiza por zonas: acceso, registro y clasificación, con el mostrador como punto de control.</li>
+          <li>Criterio diferencial de fábrica: los puestos con panel técnico posterior facilitan el paso de cableado y reducen el trabajo en obra.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué altura debe tener un mostrador de enfermería?</h2>
+        <p>El mostrador de enfermería habitualmente trabaja entre 105–115 cm de altura para uso de pie, y añade un tramo rebajado de 85–90 cm donde se atiende a pacientes sentados o en silla de ruedas: el registro clínico de pie y la atención directa sentada conviven en el mismo mueble.</p>
+        <p>Para fijar la altura en el pliego, separamos tres niveles. El nivel de pie, a 105–115 cm de altura, corresponde a la encimera principal de trabajo. El nivel rebajado, de 85–90 cm, es la ventanilla de atención: el paciente llega desde la silla hasta el canto. El nivel sentado, para la documentación interior, habitualmente queda en 72–76 cm, de modo que las sillas deslizan bajo la encimera.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Elemento de la estación de enfermería</th><th>Intervalo habitual</th><th>Criterio de aceptación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Elemento de la estación de enfermería">Encimera principal de trabajo de pie</td><td data-label="Intervalo habitual">105–115 cm de altura</td><td data-label="Criterio de aceptación">Cota medida en obra contra el nivel acabado del suelo</td></tr><tr><td data-label="Elemento de la estación de enfermería">Ventanilla rebajada de atención</td><td data-label="Intervalo habitual">85–90 cm de altura</td><td data-label="Criterio de aceptación">Paciente en silla accede al canto sin inclinarse</td></tr><tr><td data-label="Elemento de la estación de enfermería">Encimera interior de documentación sentada</td><td data-label="Intervalo habitual">72–76 cm de altura</td><td data-label="Criterio de aceptación">Silla de trabajo entra bajo el plano con holgura</td></tr><tr><td data-label="Elemento de la estación de enfermería">Canto frontal con perfil de protección</td><td data-label="Intervalo habitual">Según proyecto</td><td data-label="Criterio de aceptación">Sin aristas vivas; junta continua con la encimera</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Recomendamos congelar estas cotas en el plano de taller antes de producir: la altura se mide contra el nivel acabado del suelo, y si el pavimento cambia de espesor, el mueble se ajusta en el mismo documento, no en el montaje.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-s2.webp" alt="Mostrador de orientación al público con encimera alta en recepción hospitalaria" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>El tramo alto de atención al público se resuelve a 105–115 cm habitualmente; el tramo bajo accesible va en el otro extremo.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuánto pasillo necesita el personal en una estación de enfermería?</h2>
+        <p>El pasillo de trabajo de una estación de enfermería habitualmente se dimensiona en 120–150 cm: el ancho que necesita el personal para que dos profesionales con equipos de registro se crucen sin detenerse. Por debajo de ese valor, el flujo de medicación se interrumpe.</p>
+        <p>El cálculo parte del cuerpo y del equipo: un profesional de pie ocupa alrededor de 60 cm de ancho con el brazo de trabajo activo, y al cruzarse con un compañero portando un carro pequeño se suma la holgura de maniobra. De ahí el intervalo de 120–150 cm de pasillo; el extremo alto se aplica cuando detrás del mostrador hay almacenaje o una puerta de servicio. Dos reglas de taller: las zonas de trabajo y de atención se dibujan como bandas independientes, sin que un armario se abra sobre la banda de paso; y la profundidad del mostrador, habitualmente de 70–80 cm, se coordina con el pasillo antes de congelar cotas.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-s3.webp" alt="Dos profesionales de enfermería cruzándose en un pasillo de trabajo de 120–150 cm tras el mostrador, con carros de medicación y pantallas de registro" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>El ancho de pasillo se valida con el cruce real de dos personas con equipo tras el mueble.</figcaption>
+        </figure>
+        <p>En la banda pública, la holgura de aproximación de sillas de ruedas habitualmente se reserva en 150–180 cm de giro, como diámetro libre frente a la franja rebajada. Esa cota pertenece al arquitecto, pero el pliego de mobiliario debe dejarla sin obstáculos.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Estación lineal, en L o en isla: cuál elegir?</h2>
+        <p>La estación lineal es la opción por defecto en plantas compactas, la estación en L sirve cuando registro y preparación se separan en dos frentes, y la estación en isla conviene en plantas abiertas donde el personal debe vigilar dos direcciones. La decisión se apoya en dos variables del proyecto: número de puestos y superficie entregada por el arquitecto.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Modalidad de estación de enfermería</th><th>Superficie habitual</th><th>Puestos de trabajo</th><th>Cuando se recomienda</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Modalidad de estación de enfermería">Lineal contra pared</td><td data-label="Superficie habitual">15–20 m²</td><td data-label="Puestos de trabajo">3–4</td><td data-label="Cuando se recomienda">Pasillos de hospitalización lineales; presupuesto de obra ajustado</td></tr><tr><td data-label="Modalidad de estación de enfermería">En L</td><td data-label="Superficie habitual">20–28 m²</td><td data-label="Puestos de trabajo">4–6</td><td data-label="Cuando se recomienda">Separación física entre registro y preparación de medicación</td></tr><tr><td data-label="Modalidad de estación de enfermería">Isla central</td><td data-label="Superficie habitual">30–40 m²</td><td data-label="Puestos de trabajo">6–8</td><td data-label="Cuando se recomienda">Plantas abiertas con dos corredores de vigilancia</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>La lineal coloca todo el flujo en un frente: registro, almacenaje y atención se ordenan de un extremo al otro, y la instalación eléctrica se canaliza contra la pared, lo que simplifica el mantenimiento. La modalidad en L introduce un segundo frente que habitualmente se reserva a la preparación: el brazo corto queda detrás del panel técnico y reduce el tráfico sobre la zona limpia de medicación. La isla central exige tratamientos perimetrales a cuatro caras y pasillo por ambos lados, por lo que su carga de servicios crece respecto a las otras dos; a cambio, ofrece la línea de visión más amplia sobre los corredores. La regla práctica de selección es sencilla: si el arquitecto entrega un nicho, lineal o en L; si entrega una superficie abierta mayor de 30 m², isla. Nuestro <a href="https://hymueble.com/catalogo/salud/estaciones-de-enfermeria/">catálogo de estaciones de enfermería</a> desarrolla las tres modalidades con panel técnico posterior compartido.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-s4.webp" alt="Mueble de trabajo en L con puertas altas y encimera continua en sala de tratamiento" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>El patrón en L de esta sala de tratamiento aprovecha la esquina para almacenamiento — la misma lógica de una estación en L.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué servicios (energía, gas, datos) debe integrar el mostrador?</h2>
+        <p>El mostrador debe integrar energía, red de datos y, cuando el hospital lo prescriba, gas medicinal, antes de fijar la profundidad y el zócalo del mueble. Integrarlos después obliga a abrir la encimera en obra y anula la garantía de la superficie.</p>
+        <p>La secuencia de integración recomendada en el pliego es: primero el panel técnico posterior, que concentra paso de cableado, tomas y tomas de red; después las baterías de tomas sobre la encimera, habitualmente de 8–12 puntos por puesto según proyecto; y en último lugar los servicios médicos prescritos por el hospital. Para el gas medicinal, la referencia técnica más citada en licitación internacional es la serie de Health Technical Memoranda del NHS de Inglaterra, que ordena la distribución de servicios clínicos en la edificación sanitaria (<a href="https://www.england.nhs.uk/estates/health-technical-memoranda/">Health technical memoranda, NHS England</a>). El mobiliario no distribuye el gas: aloja los puntos de paso acordados con el instalador autorizado.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Servicio integrado</th><th>Ubicación habitual en el mueble</th><th>Verificación en obra</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Servicio integrado">Energía</td><td data-label="Ubicación habitual en el mueble">Panel técnico posterior y baterías sobre encimera</td><td data-label="Verificación en obra">Continuidad de línea y etiquetado de circuitos</td></tr><tr><td data-label="Servicio integrado">Datos</td><td data-label="Ubicación habitual en el mueble">Canal del panel técnico con salida bajo cada puesto</td><td data-label="Verificación en obra">Prueba de conexión en cada puesto de registro</td></tr><tr><td data-label="Servicio integrado">Gas medicinal</td><td data-label="Ubicación habitual en el mueble">Puntos de paso coordinados con instalador autorizado</td><td data-label="Verificación en obra">Prueba de presión del instalador, fuera de garantía del mueble</td></tr><tr><td data-label="Servicio integrado">Iluminación de trabajo</td><td data-label="Ubicación habitual en el mueble">Regleta inferior de la encimera superior, si el pliego la pide</td><td data-label="Verificación en obra">Encendido y ausencia de deslumbramiento hacia la ventanilla</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Cada puesto tras el mostrador habitualmente reserva 90–120 cm de holgura para ubicar monitor, teclado y espacio de apoyo; esa holgura por puesto decide cuántas baterías de tomas caben sin saturar el panel técnico.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-s5.webp" alt="Parte trasera abierta de un mostrador de enfermería mostrando el panel técnico con canal de cableado, tomas de energía y tomas de red por puesto" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>El panel técnico posterior concentra servicios por puesto y permite intervenir sin desmontar encimera.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se organiza el triaje en el mostrador?</h2>
+        <p>El triaje se organiza en tres bandas consecutivas: acceso y identificación del paciente, registro a la altura rebajada y clasificación con apoyo visual sobre la banda principal. La ventanilla rebajada de 85–90 cm es el punto de contacto; la banda de pie, a 105–115 cm de altura, es el punto de decisión.</p>
+        <p>La Organización Mundial de la Salud enmarca el triaje dentro de sus políticas de seguridad del paciente, porque la mayoría de los incidentes evitables empiezan con un fallo de identificación o de transmisión de información (<a href="https://www.who.int/teams/integrated-health-services/patient-safety/policy">WHO, políticas y estrategias de seguridad del paciente</a>). Trasladado al mueble, el puesto de registro necesita: pantalla orientada hacia el personal, bandeja de documentos sin puertas y línea de visión hacia la sala de espera. El mismo programa reporta que las caídas de pacientes figuran entre los eventos adversos más frecuentes en hospitales (<a href="https://www.who.int/vietnam/news/fact-sheets/detail/patient-safety">WHO, hoja informativa de seguridad del paciente</a>), y por eso la ventanilla se resuelve sin escalones ni cambios de canto.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Zona de triaje</th><th>Medida de referencia</th><th>Mobiliario asociado</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Zona de triaje">Acceso e identificación</td><td data-label="Medida de referencia">150–180 cm de giro libre</td><td data-label="Mobiliario asociado">Zona sin obstáculos frente a la ventanilla</td></tr><tr><td data-label="Zona de triaje">Registro sentado</td><td data-label="Medida de referencia">85–90 cm de altura rebajada</td><td data-label="Mobiliario asociado">Módulo con paso de documentos y pantalla interna</td></tr><tr><td data-label="Zona de triaje">Clasificación de pie</td><td data-label="Medida de referencia">105–115 cm de altura de trabajo</td><td data-label="Mobiliario asociado">Encimera principal con medicación controlada</td></tr><tr><td data-label="Zona de triaje">Observación breve</td><td data-label="Medida de referencia">Según proyecto</td><td data-label="Mobiliario asociado">Asientos fijos visibles desde el mostrador</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Del pliego a la recepción de obra: especificación y aceptación</h2>
+        <p>Una estación de enfermería se especifica en tres documentos: plano de taller con cotas congeladas, memoria de materiales y checklist de recepción. Cuando existen, la aceptación de obra se convierte en una verificación de una tarde.</p>
+        <p>En acabados, el pliego hospitalario habitualmente exige encimeras de HPL compacto o superficie sólida con junta continua, herrajes de cierre amortiguado y cantos con radio, como detallamos en nuestra guía de <a href="https://hymueble.com/recursos/mobiliario-clinica-equipamiento/">equipamiento para clínica</a>; para herrajes y accesorios de puerta, la familia de normas ANSI/BHMA es la referencia comercial más citada en licitación internacional, con ensayos de ciclo, resistencia y seguridad (<a href="https://webstore.ansi.org/industry/building-standards/bhma">ANSI/BHMA standards</a>). La asociación BHMA publica sus series certificadas y su programa de ensayo independiente (<a href="https://buildershardware.com/Home/Home-Large-Sliders">BHMA certified hardware</a>).</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Criterio de aceptación en recepción</th><th>Verificación</th><th>Documento que lo respalda</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Criterio de aceptación en recepción">Alturas de encimera y ventanilla</td><td data-label="Verificación">Medición con nivel contra suelo acabado</td><td data-label="Documento que lo respalda">Plano de taller aprobado</td></tr><tr><td data-label="Criterio de aceptación en recepción">Servicios por puesto</td><td data-label="Verificación">Prueba de tomas y datos en cada posición</td><td data-label="Documento que lo respalda">Acta del instalador de servicios</td></tr><tr><td data-label="Criterio de aceptación en recepción">Acabados y juntas</td><td data-label="Verificación">Inspección visual de canto y junta continua</td><td data-label="Documento que lo respalda">Memoria de materiales firmada</td></tr><tr><td data-label="Criterio de aceptación en recepción">Herrajes</td><td data-label="Verificación">Ciclo de apertura y cierre sin golpes</td><td data-label="Documento que lo respalda">Certificado de serie del herraje</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Nuestra producción FF&E, con líneas propias de carpintería, tapicería, metal y acabados, entrega la estación desmontada por módulos para pasar por montacargas hospitalario y la reinstala con el checklist que firma la dirección de obra; la misma disciplina de cotas congeladas aplicamos en el <a href="https://hymueble.com/recursos/mobiliario-laboratorio-escolar/">mobiliario de laboratorio escolar</a>. Para fijar responsabilidades entre distribuidor y fabricante, conviene leer las <a href="https://hymueble.com/recursos/clausulas-contrato-ffe-feria-canton/">cláusulas de contrato FF&E</a> antes de cerrar el pedido.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a325-s6.webp" alt="Checklist de recepción de obra sobre la encimera de la estación de enfermería, con láser de nivel marcando las cotas de 105–115 cm y 85–90 cm" width="1200" height="736" loading="lazy" decoding="async" />
+          <figcaption>La aceptación se mide, no se discute: cotas y servicios verificadas contra el plano de taller.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué altura debe tener el mostrador de una estación de enfermería?</strong><br />Habitualmente 105–115 cm de altura para el trabajo de pie, con un tramo rebajado de 85–90 cm para atención sentada y una encimera interior en 72–76 cm. Las cotas se miden contra el nivel acabado del suelo y quedan congeladas en el plano de taller.</p>
+        <p><strong>Q: ¿Cuánto pasillo se necesita detrás del mostrador de enfermería?</strong><br />El intervalo de referencia es 120–150 cm de pasillo, suficiente para que dos profesionales se crucen con equipo. El extremo alto se aplica cuando detrás del mueble hay almacenaje o puertas de servicio; por debajo del intervalo, el flujo de medicación se interrumpe.</p>
+        <p><strong>Q: ¿Qué superficie ocupa cada modalidad de estación de enfermería?</strong><br />Según proyecto, la lineal habitualmente ocupa 15–20 m² para 3–4 puestos, la estación en L reserva 20–28 m² para 4–6 puestos y la isla central necesita 30–40 m² para 6–8 puestos con pasillo por ambos lados. La elección depende de la superficie entregada y del número de puestos.</p>
+        <p><strong>Q: ¿El mostrador de enfermería debe integrar gas medicinal?</strong><br />Solo cuando el hospital lo prescribe en su memoria de servicios. El mueble no distribuye el gas: aloja los puntos de paso coordinados con el instalador autorizado, que realiza la prueba de presión. La distribución del servicio se rige por la normativa sanitaria aplicable, habitualmente documentada en la serie HTM en licitaciones internacionales.</p>
+        <p><strong>Q: ¿Cómo se organiza el triaje en el mostrador?</strong><br />En tres bandas: acceso con 150–180 cm de giro libre frente a la ventanilla, registro a la altura rebajada de 85–90 cm con pantalla orientada al personal y clasificación de pie en la encimera de 105–115 cm con medicación controlada al lado. La línea de visión hacia la sala de espera no debe interrumpirse.</p>
+        <p><strong>Q: ¿Qué materiales resisten la limpieza hospitalaria en la encimera?</strong><br />Habitualmente HPL compacto o superficie sólida con junta continua, cantos con radio y herrajes de cierre amortiguado. El criterio de aceptación es la ausencia de aristas vivas y la resistencia del canto a los desinfectantes indicados por el hospital.</p>
+        <p><strong>Q: ¿Cuánto tiempo de producción tiene una estación de enfermería a medida?</strong><br />Como ventana típica, la producción FF&E de Hongye Furniture Group se sitúa en 45–60 días desde la aprobación del plano de taller, según volumen de módulos y acabados. La aprobación de muestras de material precede al inicio de producción.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Solicite su especificación de estación de enfermería</h3>
+        <p>Envíenos el plano de su estación de enfermería y el número de puestos: devolvemos la especificación de alturas, servicios y criterios de aceptación listos para el pliego del proyecto.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
