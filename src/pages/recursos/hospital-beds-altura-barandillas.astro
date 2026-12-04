@@ -1,0 +1,222 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Camas de hospital: altura, barandillas y espacio de giro";
+const pageDescription = "Guía FF&E de la cama de hospital: alturas de plataforma, tipos de barandilla, espacio de giro en la habitación y criterios de aceptación para el pliego del proyecto.";
+const keywords = ["cama de hospital", "camas de hospital", "altura cama de hospital", "barandillas cama hospitalaria", "mobiliario hospitalario FF&E"];
+const canonicalPath = "https://hymueble.com/recursos/camas-de-hospital-altura-barandillas/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hymD42-a336-hero.webp";
+const pageImageUrl = `https://hymueble.com${pageImage}`;
+const datePublished = "2026-12-04";
+const dateModified = "2026-12-04";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Qué altura debe tener una cama de hospital?", answer: "La plataforma habitualmente se ajusta entre 500–800 mm con el colchón montado: el extremo bajo es la cota de transferencia y el extremo alto la cota de trabajo del personal. El recorrido se congela en el plano de taller y se verifica en recepción con carga en las cuatro esquinas." },
+  { question: "¿Cuánto debe sobresalir la barandilla sobre el colchón?", answer: "Habitualmente 250–350 mm medidos sobre el colchón comprimido, no sobre la plataforma desnuda. La ficha del modelo indica la cota exacta; el pliego debe pedir esa cifra por escrito porque el colchón de 15–20 cm de espesor la modifica." },
+  { question: "¿Qué espacio se necesita alrededor de una cama de hospital?", answer: "Como mínimos de referencia, 1000 mm de paso a los pies, un giro de 1500 mm de diámetro en el lado de acceso y 800–1000 mm habituales en el lado de atención. Un armario a los pies anula el paso aunque la cama esté bien dimensionada." },
+  { question: "¿La cama de hospital debe cumplir alguna norma concreta?", answer: "En licitación internacional, la familia IEC 60601-2-52 es la referencia de ensayo más citada para camas eléctricas: recorridos, ángulos, barandillas y estabilidad. El pliego debe pedir el certificado de la norma del modelo, no la ficha comercial." },
+  { question: "¿Qué colchón conviene a una cama de hospital?", answer: "En cuidados generales, espumas de alta densidad con espesor habitual de 15–20 cm según prescripción clínica; en riesgo de escaras, el hospital prescribe el colchón antiescaras y la cama lo aloja. La holgura lateral contra la barandilla no debe superar 1 cm." },
+  { question: "¿La barandilla fija o abatible: cuándo se elige cada una?", answer: "Abatible de 2–3 secciones en unidades generales, porque libera solo la zona de transferencia; fija con ventana de acceso en unidades donde el hospital prescribe máxima contención, según su protocolo. La decisión la firma la dirección clínica, no el distribuidor." },
+  { question: "¿Cuánto tiempo de producción tiene una cama de hospital a medida?", answer: "Como ventana típica, la producción FF&E de Hongye Furniture Group se sitúa en 45–60 días desde la aprobación del plano de taller, según volumen de unidades y acabados. La aprobación de muestras de material precede al inicio de producción." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Camas de hospital: altura, barandillas y espacio de giro",
+  description: pageDescription,
+  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a336-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a336-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD42-a336-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario hospitalario &middot; Salud &middot; Publicada el 4 de diciembre de 2026</p>
+          <h1>Camas de hospital: altura, barandillas y espacio de giro</h1>
+          <p>La cama de hospital se dimensiona con tres cifras que deben aparecer en el pliego antes de cualquier plano de detalle: una plataforma que habitualmente se ajusta entre 500–800 mm, barandillas laterales abatibles que sobresalen 250–350 mm sobre el colchón comprimido y un paso mínimo de 1000 mm a los pies.</p>
+          <p>Esta guía traduce esas cotas al lenguaje del proyecto FF&E para que compras, mantenimiento y fabricante firmen los mismos números.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-hero.webp" alt="Habitación de hospitalización con cama de hospital, mesa auxiliar sobre ruedas y mobiliario auxiliar de la serie médica" width="1600" height="1273" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>La cama eléctrica en su entorno: alrededor del mueble se reservan el paso a los pies y el giro del lado de acceso que fija el pliego.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list">
+          <li>La plataforma de una cama de hospital habitualmente se ajusta entre <strong>500–800 mm con el colchón montado</strong>: el extremo bajo facilita la transferencia y el alto sitúa el punto de trabajo del personal.</li>
+          <li>La barandilla lateral abatible habitualmente sobresale <strong>250–350 mm sobre el colchón comprimido</strong> y se divide en 2–3 secciones para liberar solo la zona de transferencia.</li>
+          <li>A los pies de la cama se reserva un paso mínimo de <strong>1000 mm</strong>; en el lado de acceso, un giro libre de <strong>1500 mm</strong> de diámetro para silla de ruedas.</li>
+          <li>La norma IEC 60601-2-52 es la familia de ensayos más citada en licitación internacional para camas eléctricas de hospital.</li>
+          <li>El colchón se especifica junto a la cama: la altura final se mide con el colchón comprimido, no con la plataforma desnuda.</li>
+          <li>Criterio diferencial de fábrica: la cama se entrega con posición de reanimación (CPR) de un solo gesto en el lateral, sin buscar palancas bajo el chasis durante una urgencia.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué altura debe tener una cama de hospital?</h2>
+        <p>La plataforma de una cama de hospital habitualmente se ajusta entre 500–800 mm con el colchón montado: el extremo bajo del intervalo permite al paciente apoyar el pie entero en el suelo al incorporarse, y el extremo alto sitúa el punto de trabajo del personal a la altura de la cadera, sin flexionar la espalda durante la higiene del paciente.</p>
+        <p>El intervalo no es decorativo: cada posición responde a un momento del cuidado. La posición baja, en el entorno de 500 mm, es la cota de transferencia: el paciente con movilidad reducida entra y sale sin grúa, y la referencia de accesibilidad habitual recomienda reservar el giro en ese lado. La posición media, en torno a 600–650 mm, es la cota de descanso diurno. La posición alta, hacia los 800 mm, es la cota de trabajo: el personal atiende al paciente con la espalda recta y el brazo en ángulo neutro. La ficha del fabricante indica el recorrido real de las columnas; el pliego debe pedirlo por escrito y con tolerancias.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Cota de la cama de hospital</th><th>Intervalo habitual</th><th>Criterio de aceptación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Cota de la cama de hospital">Altura de plataforma ajustable (con colchón)</td><td data-label="Intervalo habitual">500–800 mm</td><td data-label="Criterio de aceptación">Recorrido verificado con carga en las cuatro esquinas</td></tr><tr><td data-label="Cota de la cama de hospital">Superficie de descanso, ancho</td><td data-label="Intervalo habitual">90–100 cm</td><td data-label="Criterio de aceptación">Colchón sin holgura lateral superior a 1 cm</td></tr><tr><td data-label="Cota de la cama de hospital">Superficie de descanso, largo</td><td data-label="Intervalo habitual">190–200 cm</td><td data-label="Criterio de aceptación">Extensión de piezas para paciente de gran talla, si el pliego la pide</td></tr><tr><td data-label="Cota de la cama de hospital">Carga de trabajo segura</td><td data-label="Intervalo habitual">Habitualmente 250 kg</td><td data-label="Criterio de aceptación">Valor de la ficha del modelo; se pide certificado de ensayo</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Recomendamos congelar el recorrido de altura en el plano de taller antes de producir: si el hospital añade después un sistema de descanso o una rampa de transferencia, la cota baja se recupera en el mismo documento, no en el montaje en obra.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-s2.webp" alt="Cama de hospital de la serie de cuidados con el respaldo elevado y las barandillas abatidas, sobre fondo neutro" width="1600" height="1142" loading="lazy" decoding="async" />
+          <figcaption>El respaldo elevado hasta 65–70° comprueba el recorrido superior de la columna: la cota alta es la de trabajo, no la de descanso.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué barandillas necesita una cama de hospital?</h2>
+        <p>Una cama de hospital lleva habitualmente barandillas laterales abatibles que sobresalen 250–350 mm sobre el colchón comprimido, divididas en 2–3 secciones independientes: así el personal baja solo el tramo correspondiente a la transferencia sin dejar el resto del cuerpo del paciente sin protección.</p>
+        <p>La altura sobre el colchón comprimido es el dato que evita discusiones en recepción: una barandilla que se mide sobre la plataforma desnuda parece suficiente y deja de serlo en cuanto el paciente se sienta y comprime el colchón. Por eso la ficha técnica de cada modelo indica la cota sobre colchón, y el pliego debe pedir exactamente esa cifra. La autoridad reguladora de dispositivos de Estados Unidos mantiene una guía específica de seguridad de barandillas de cama, centrada en los atrapamientos entre barandilla y colchón (<a href="https://www.fda.gov/medical-devices/beds-and-bedrails">FDA, hospital bed rails safety</a>); su lectura es breve y condensa los modos de fallo que más accidentes generan.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Tipo de barandilla</th><th>Comportamiento habitual</th><th>Cuándo se recomienda</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Tipo de barandilla">Abatible de sección simple</td><td data-label="Comportamiento habitual">Un solo gesto libera todo el lateral</td><td data-label="Cuándo se recomienda">Habitaciones de cuidados generales</td></tr><tr><td data-label="Tipo de barandilla">Abatible de doble bisagra</td><td data-label="Comportamiento habitual">El tramo bajo se pliega hacia abajo</td><td data-label="Cuándo se recomienda">Transferencias laterales frecuentes</td></tr><tr><td data-label="Tipo de barandilla">Dividida en 2–3 secciones</td><td data-label="Comportamiento habitual">Cada seccionado se baja por separado</td><td data-label="Cuándo se recomienda">Unidades con medicación o hidratación en la cabecera</td></tr><tr><td data-label="Tipo de barandilla">Fija con ventana de acceso</td><td data-label="Comportamiento habitual">Sin movimiento; nicho para el brazo</td><td data-label="Cuándo se recomienda">Unidades psiquiátricas o de vigilancia intensiva, según prescripción</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-s3.webp" alt="Detalle de la barandilla lateral abatible de acero inoxidable de una cama de hospital, con su cierre sobre el colchón" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La barandilla se mide sobre el colchón comprimido: el cierre por secciones libera solo la zona de transferencia.</figcaption>
+        </figure>
+        <p>Criterio de fábrica: las barandillas que Hongye Furniture Group integra en sus camas médicas se ensamblan en la línea de metal propia y se someten a ciclos de apertura y cierre antes del embalaje, porque una barandilla que se fuerza en la urgencia es una barandilla que se rompe en la urgencia.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuánto espacio de giro necesita la cama en la habitación?</h2>
+        <p>Alrededor de una cama de hospital se reservan, como mínimos de referencia, 1000 mm de paso libre a los pies y un giro de 1500 mm de diámetro en el lado de acceso: con esas dos holguras la silla de ruedas completa la media vuelta, el carro de medicación pasa sin rozar y el equipo de urgencia llega a la cabecera.</p>
+        <p>El cálculo parte de los equipos reales de la planta. La silla de ruedas con acompañante necesita el círculo de giro accesible; la referencia de accesibilidad más citada en arquitectura sanitaria fija ese diámetro en torno a 1500 mm (<a href="https://www.access-board.gov/ada/guides/chapter-3-clear-floor-space/">US Access Board, guía de espacios libres y giro</a>). El carro de medicación suma su propio ancho al del profesional que lo empuja, de modo que el paso a los pies por debajo de 1000 mm obliga a maniobras en diagonal que retrasan la ronda nocturna. La seguridad del paciente cierra el argumento: la Organización Mundial de la Salud sitúa las caídas entre los eventos adversos más frecuentes en hospitales, y una habitación estrecha convierte cada traslado en una oportunidad de caída (<a href="https://www.who.int/news-room/fact-sheets/detail/falls">WHO, hoja informativa de caídas</a>).</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Zona de la habitación</th><th>Holgura de referencia</th><th>Qué circula por ella</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Zona de la habitación">A los pies de la cama</td><td data-label="Holgura de referencia">Mínimo 1000 mm de paso</td><td data-label="Qué circula por ella">Carro de medicación, equipo de urgencia</td></tr><tr><td data-label="Zona de la habitación">Lado de acceso</td><td data-label="Holgura de referencia">1500 mm de giro libre</td><td data-label="Qué circula por ella">Silla de ruedas con transferencia</td></tr><tr><td data-label="Zona de la habitación">Lado de atención</td><td data-label="Holgura de referencia">800–1000 mm de paso habitualmente</td><td data-label="Qué circula por ella">Personal de pie, toma de constantes</td></tr><tr><td data-label="Zona de la habitación">Acceso a la cabecera</td><td data-label="Holgura de referencia">Según proyecto</td><td data-label="Qué circula por ella">Cuelgue de sueros y equipos de monitorización</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-s5.webp" alt="Habitación de hospitalización con la cama, la mesa auxiliar y el armario dejando el paso libre alrededor del lecho" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Las holguras se validan con el mobiliario colocado: una mesa auxiliar mal ubicada anula el paso a los pies.</figcaption>
+        </figure>
+        <p>Estas holguras pertenecen al arquitecto, pero el pliego de mobiliario debe declararlas sin obstáculos: un armario auxiliar colocado a los pies anula el paso de 1000 mm por bien dimensionada que esté la cama.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué normas y ensayos debe cumplir una cama de hospital en licitación?</h2>
+        <p>La referencia de ensayo más citada en licitación internacional para la cama eléctrica de hospital es la norma IEC 60601-2-52, que agrupa los requisitos de seguridad y prestaciones de las camas médicas eléctricas: recorridos de altura, ángulos de respaldo, barandillas, estabilidad y marcado (<a href="https://en.wikipedia.org/wiki/IEC_60601">IEC 60601, descripción general</a>). El pliego debe pedir el certificado de la familia de normas, no solo la ficha comercial.</p>
+        <p>La norma resuelve la mayor parte de las preguntas que surgen en la mesa técnica: qué ensayo respalda la carga de trabajo segura, cómo se verifica la posición de reanimación y qué marcados exige el mando. Para la distribución de servicios clínicos en la edificación sanitaria —energía, gas medicinal, vacío— la serie de Health Technical Memoranda del NHS de Inglaterra sigue siendo la referencia más citada en concursos internacionales (<a href="https://www.england.nhs.uk/estates/health-technical-memoranda/">Health technical memoranda, NHS England</a>); la cama no distribuye esos servicios, pero aloja los puntos de paso coordinados con el instalador autorizado. Completan el cuadro las políticas de seguridad del paciente de la OMS, que enmarcan el porqué de barandillas verificables y habitaciones sin obstáculos (<a href="https://www.who.int/teams/integrated-health-services/patient-safety/policy">WHO, políticas de seguridad del paciente</a>).</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Verificación en recepción</th><th>Prueba</th><th>Documento que la respalda</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Verificación en recepción">Recorrido de altura 500–800 mm</td><td data-label="Prueba">Subida y bajada con carga en las cuatro esquinas</td><td data-label="Documento que la respalda">Certificado IEC 60601-2-52 del modelo</td></tr><tr><td data-label="Verificación en recepción">Barandillas abatibles</td><td data-label="Prueba">Ciclo de apertura y cierre por sección</td><td data-label="Documento que la respalda">Acta de ciclo de fábrica</td></tr><tr><td data-label="Verificación en recepción">Posición de reanimación (CPR)</td><td data-label="Prueba">Un solo gesto desde el lateral</td><td data-label="Documento que la respalda">Ficha técnica y demostración en obra</td></tr><tr><td data-label="Verificación en recepción">Estabilidad y frenado</td><td data-label="Prueba">Bloqueo de ruedas sobre suelo acabado</td><td data-label="Documento que la respalda">Certificado de serie del modelo</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-s4.webp" alt="Cama de hospital vista completa sobre fondo neutro, con las barandillas laterales y el manillar de accionamiento manual en el lateral del chasis" width="1104" height="788" loading="lazy" decoding="async" />
+          <figcaption>Vista completa del modelo: laterales, accionamientos y ruedas de doble bloqueo que se verifican en recepción contra el certificado de la norma.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué colchón combina con la cama de hospital?</h2>
+        <p>El colchón se especifica junto a la cama de hospital y no después: su espesor, habitualmente de 15–20 cm según prescripción clínica, modifica la altura final de transferencia y la cota de la barandilla sobre colchón comprimido. La altura final del conjunto siempre se mide con el colchón en uso, no con la plataforma desnuda.</p>
+        <p>En cuidados generales, la prescripción habitual parte de espumas de alta densidad con tratamiento de cobertura; en unidades de riesgo de escaras, el hospital prescribe el colchón antiescaras y el mueble solo fija la base que lo aloja. Dos reglas de taller evitan los errores más caros: el colchón no debe dejar holgura lateral superior a 1 cm contra las barandillas, porque esa holgura es la zona de atrapamiento; y el respaldo de la cama, habitualmente ajustable hasta 65–70°, debe poder elevarse sin que el colchón deslice hacia los pies. Si el hospital ya tiene proveedor de colchones, el pliego se redacta con la ficha de ese colchón delante; si el fabricante de mobiliario lo suministra, se anexa su certificado al mismo expediente.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Del pliego a la recepción de obra: especificación y aceptación de la cama</h2>
+        <p>Una cama de hospital se especifica con tres documentos: plano de taller con el recorrido de altura congelado, memoria de materiales y acabados, y checklist de recepción con las pruebas por cota. Cuando esos tres documentos existen, la aceptación de una unidad de hospitalización se convierte en una verificación de una mañana por planta.</p>
+        <p>El orden de redacción importa. Primero se fijan las cotas: recorrido de 500–800 mm, barandilla con 250–350 mm sobre colchón comprimido, paso mínimo de 1000 mm a los pies. Después los acabados: chasis con recubrimiento resistente a desinfectantes, cantos sin aristas vivas y ruedas de doble bloqueo, como detallamos en nuestra guía de <a href="https://hymueble.com/recursos/mobiliario-clinica-equipamiento/">equipamiento para clínica</a>. Y en último lugar la logística: la cama entra desmontada por montacargas hospitalario y se reinstala con el checklist que firma la dirección de obra, la misma disciplina de cotas congeladas que aplicamos en la <a href="https://hymueble.com/recursos/estacion-enfermeria-dimensiones/">estación de enfermería</a> y que conviene armonizar con las <a href="https://hymueble.com/recursos/clausulas-contrato-ffe-feria-canton/">cláusulas de contrato FF&E</a> antes de cerrar el pedido.</p>
+        <p>Nuestra producción FF&E nació en 1996 y hoy trabaja sobre 300.000 m² de plantas propias, con líneas de carpintería, metal y acabados integradas; más de 1.000 proyectos entregados en 50+ países respaldan la ventana típica de producción de 45–60 días desde la aprobación del plano de taller. El <a href="https://hymueble.com/catalogo/salud/">catálogo de mobiliario de salud</a> reúne las familias de camas médicas y complementos para la habitación.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD42-a336-s6.webp" alt="Detalle de las ruedas con freno doble de la base de una cama de hospital sobre el suelo acabado de la habitación" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La aceptación se mide, no se discute: recorrido, barandillas y frenado verificados contra el plano de taller.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué altura debe tener una cama de hospital?</strong><br />La plataforma habitualmente se ajusta entre 500–800 mm con el colchón montado: el extremo bajo es la cota de transferencia y el extremo alto la cota de trabajo del personal. El recorrido se congela en el plano de taller y se verifica en recepción con carga en las cuatro esquinas.</p>
+        <p><strong>Q: ¿Cuánto debe sobresalir la barandilla sobre el colchón?</strong><br />Habitualmente 250–350 mm medidos sobre el colchón comprimido, no sobre la plataforma desnuda. La ficha del modelo indica la cota exacta; el pliego debe pedir esa cifra por escrito porque el colchón de 15–20 cm de espesor la modifica.</p>
+        <p><strong>Q: ¿Qué espacio se necesita alrededor de una cama de hospital?</strong><br />Como mínimos de referencia, 1000 mm de paso a los pies, un giro de 1500 mm de diámetro en el lado de acceso y 800–1000 mm habituales en el lado de atención. Un armario a los pies anula el paso aunque la cama esté bien dimensionada.</p>
+        <p><strong>Q: ¿La cama de hospital debe cumplir alguna norma concreta?</strong><br />En licitación internacional, la familia IEC 60601-2-52 es la referencia de ensayo más citada para camas eléctricas: recorridos, ángulos, barandillas y estabilidad. El pliego debe pedir el certificado de la norma del modelo, no la ficha comercial.</p>
+        <p><strong>Q: ¿Qué colchón conviene a una cama de hospital?</strong><br />En cuidados generales, espumas de alta densidad con espesor habitual de 15–20 cm según prescripción clínica; en riesgo de escaras, el hospital prescribe el colchón antiescaras y la cama lo aloja. La holgura lateral contra la barandilla no debe superar 1 cm.</p>
+        <p><strong>Q: ¿La barandilla fija o abatible: cuándo se elige cada una?</strong><br />Abatible de 2–3 secciones en unidades generales, porque libera solo la zona de transferencia; fija con ventana de acceso en unidades donde el hospital prescribe máxima contención, según su protocolo. La decisión la firma la dirección clínica, no el distribuidor.</p>
+        <p><strong>Q: ¿Cuánto tiempo de producción tiene una cama de hospital a medida?</strong><br />Como ventana típica, la producción FF&E de Hongye Furniture Group se sitúa en 45–60 días desde la aprobación del plano de taller, según volumen de unidades y acabados. La aprobación de muestras de material precede al inicio de producción.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Solicite su especificación de cama de hospital</h3>
+        <p>Envíenos el número de unidades, la planta de destino y la ficha del colchón: devolvemos la especificación de altura, barandillas y holguras de habitación lista para el pliego del proyecto.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
