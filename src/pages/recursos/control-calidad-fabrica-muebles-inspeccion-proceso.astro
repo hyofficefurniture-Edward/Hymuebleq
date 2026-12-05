@@ -40,9 +40,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -87,6 +90,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Feria de Cantón · Control de calidad en proceso &middot; {publicationDateLabel}</p>
           <h1>Control de calidad en fábrica de muebles: la inspección de proceso entre fases de la Feria de Cantón</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-21">Publicado el 21 de octubre de 2026</time>
+          </p>
           <p>Entre la primera fase de la 140.ª Feria de Cantón, del 15 al 19 de octubre de 2026, y la segunda, del 23 al 27 de octubre, la agenda de un comprador de mobiliario de proyecto gana una ventana poco aprovechada: del 20 al 22 de octubre el recinto de Pazhou no abre al público, pero las plantas de Guangdong siguen produciendo y reciben visitas con cita previa (China Foreign Trade Centre, 2026). Es el mejor momento del calendario para examinar, con la línea encendida, cómo se ejecuta la inspección dentro de la fábrica antes de comprometer un pedido. El control de calidad en fábrica de muebles es el conjunto de inspecciones que se ejecutan dentro de cada proceso de producción, con criterios, instrumentos y registros definidos, para detectar y corregir el defecto en la estación donde se origina y no al final de la línea.</p>
           <p>Sí: un pedido de proyecto se decide en el proceso y no en la inspección final, porque un defecto corregido en su estación cuesta minutos y el mismo defecto descubierto en la recepción del hotel cuesta un vuelo, una cuadrilla y semanas de calendario. Esta guía ordena los seis elementos que un comprador debe verificar en planta durante la semana de transición: los puntos de control de cada proceso, la aprobación de la primera pieza, el muestreo AQL, el cierre de las no conformidades, los documentos de liberación y la evidencia de proyectos ya entregados. Está escrita para el comprador de FF&amp;E hotelero, de oficina, sanitario y educativo, para el contratista general que integra el paquete de mobiliario y para el director de proyecto del estudio de interiorismo que firma la especificación.</p>
           <p>Detrás de este método está Hongye Furniture Group, fábrica fundada en 1996, con más de 300.000 m² de planta en Heshan (Jiangmen, Guangdong), más de 1.000 proyectos entregados en más de 50 países y certificaciones internacionales entre las que figuran ISO 9001, BIFMA, GREENGUARD Gold, CE y FSC. Trabaja con un plazo de producción de 30-45 días desde la muestra aprobada, sujeto a contrato, y con un MOQ que se negocia por familia de producto y por color. Su planta, a hora y media del recinto ferial de Guangzhou, permite convertir uno de los tres días de transición en una revisión de proceso documentada, usando la producción del día como material de inspección.</p>

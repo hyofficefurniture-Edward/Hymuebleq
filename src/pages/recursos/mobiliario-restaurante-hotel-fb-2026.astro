@@ -33,9 +33,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -78,6 +81,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía B2B · Hotelería F&amp;B 2026 &middot; {publicationDateLabel}</p>
           <h1>Mobiliario de Restaurante de Hotel: Especificación de Sillas y Mesas para Operaciones F&amp;B de Alto Tráfico (2026)</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>El mobiliario de restaurante de hotel es cualquier silla, mesa, taburete o banqueta de comedor diseñado para servicio comercial: múltiples vueltas diarias, limpieza constante, movimiento frecuente y un horizonte de reposición de 7-10 años, frente a los 2-4 años que sobrevive el mobiliario residencial en uso F&amp;B. La diferencia no es el estilo: es la especificación — uniones del bastidor, grado de abrasión del tejido, núcleo de la tabla y certificados de cumplimiento.</p>
           <p>Un solo desayuno al 60% de ocupación en un hotel de 200 habitaciones mueve más de 240 cubiertos por el comedor en menos de tres horas: el equivalente a un mes de desgaste de una butaca de habitación. Por eso el mobiliario F&amp;B se especifica con un estándar distinto al del casegoods de habitación. Esta guía desglosa los cinco números que importan, los núcleos de tablero que pagan su coste y los tres certificados que debe pedir antes de ordenar.</p>
         </div>

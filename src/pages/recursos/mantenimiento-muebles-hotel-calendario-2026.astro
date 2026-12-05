@@ -32,9 +32,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -77,6 +80,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía B2B · Operación Hotelera 2026 &middot; {publicationDateLabel}</p>
           <h1>Mantenimiento de Mobiliario de Hotel: Calendarios Diario, Semanal y Anual que Prolongan la Vida del FF&amp;E (2026)</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>El mantenimiento del mobiliario de hotel — hecho con un calendario diario/semanal/anual — es la mayor palanca de ahorro controlable en el presupuesto de reposición. Una propiedad de 200 habitaciones que gasta $200/habitación/año en cuidados rutinarios evita $600-$1,200/habitación en reposición prematura en un ciclo de 7 años, por lo que los operadores que tratan el mobiliario como un activo mantenible en lugar de un desechable rinden mejor en coste y en satisfacción del huésped.</p>
           <p>La referencia USALI de reservar 5-7% de los ingresos de habitaciones para FF&amp;E existe precisamente porque la reposición es cara; el mantenimiento reduce lo que esa reserva debe cubrir. Esta guía desglosa la rutina diaria de 15 minutos, el calendario trimestral/anual y el factor oculto que más mata muebles: los químicos de limpieza.</p>
         </div>

@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Educación · Normativa &middot; {publicationDateLabel}</p>
           <h1>Estándares de mobiliario de aula: EN 1729, BIFMA y altura del asiento por grado</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-17">Publicado el 17 de septiembre de 2026</time>
+          </p>
           <p>Los estándares de mobiliario de aula existen por una razón muy concreta: traducen las dimensiones del cuerpo del estudiante a medidas de silla y pupitre, y lo demuestran con ensayos de laboratorio en lugar de promesas de catálogo. Si usted prepara una licitación de FF&amp;E educativo, dos normas concentran casi todo lo relevante: EN 1729 en Europa y en la mayoría de los proyectos internacionales, y ANSI/BIFMA X5.1 en Norteamérica. Los números hablan solos: un asiento a 380 mm corresponde a la talla 3 de EN 1729 y sirve a estudiantes de 133-159 cm de estatura; uno a 460 mm, a la talla 5, para cursos de secundaria. Cuando el pliego cita la parte 1 para tallas y la parte 2 para resistencia, el comprador no pide una preferencia de marca: pide un requisito medible y auditable. Esa diferencia es la que separa ofertas comparables de precios especulativos.</p>
           <p>En esta guía condensamos ambas normas en tablas de altura de asiento por grado escolar, listas para incorporar al anexo técnico, además de criterios claros para decidir entre mobiliario regulable y de altura fija. En Hongye Furniture Group, fundada en 1996 y con más de 300.000 m² de planta, fabricamos sillas y pupitres a estos estándares desde hace años. Lo que sigue refleja tanto la norma escrita como lo que veo en fábrica y en la revisión de ofertas de licitaciones escolares. Detrás de cada pedido hay más de 1.000 trabajadores cualificados en una planta de más de 300.000 m², con proyectos entregados en más de 50 países.</p>
         </div>

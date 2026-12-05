@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import CatalogLeadModal from "../components/CatalogLeadModal.astro";
 import ShowroomModal from "../components/ShowroomModal.astro";
+import AuthorCard from "../components/AuthorCard.astro";
 import { brand } from "../data/site";
 
 interface Props {
@@ -105,6 +106,7 @@ gtag('config', 'G-THLLQX7B2F', { site: 'hymueble', content_group: 'commercial', 
     <main>
       <slot />
     </main>
+    {type === "article" && <AuthorCard />}
     <Footer />
     <CatalogLeadModal />
     <ShowroomModal />

@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hoteles · PIP y Renovación &middot; {publicationDateLabel}</p>
           <h1>Renovación hotelera por fases: guía de planificación y presupuesto FF&amp;E</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-02">Publicado el 2 de octubre de 2026</time>
+          </p>
           <p>Planificar una renovación hotelera por fases significa aceptar una regla dura: el hotel sigue vendiendo habitaciones mientras se trabaja. Por eso el proyecto se corta en tramos de 40-80 habitaciones o de 1-2 plantas, cada uno con una ventana de obra de 8-12 semanas, un Bill of Materials propio y una orden de compra separada. El inventario de FF&amp;E se reparte en tranches para que ninguna etapa consuma el presupuesto ni el stock de la siguiente. La secuencia habitual es: cerrar el bloque de habitaciones, desmontar, ajustar obra menor, instalar casegoods, punch list y reapertura. Si usted deja abiertas las especificaciones de la etapa 2 mientras instala la etapa 1, el calendario se rompe, porque los proveedores reservan capacidad por lote y un cambio tardío obliga a repetir utillaje y muestras. La referencia de medidas no cambia entre etapas —cama King de 193 × 203 cm, mesitas de noche de 55-60 cm de alto, tablero de escritorio a 72-76 cm y armario de 58-60 cm de profundidad— pero sí cambia la fecha en que cada bloque debe estar listo, y esa fecha gobierna todo el plan.</p>
           <p>Esta guía recoge cómo estructuramos la renovación por etapas en proyectos reales: qué se compra en cada tranche, cómo se escalona el calendario entre muestras, producción y ventana de instalación, y qué documentos debe entregar el proveedor en cada fase. Guangdong Hongye Furniture Group Co., Ltd. es una fábrica fundada en 1996, con más de 300.000 m² de planta, más de 1.000 trabajadores cualificados y más de 1.000 proyectos entregados en más de 50 países, incluidos Latinoamérica, Oriente Medio y Europa. Trabajamos con más de 47 marcas hoteleras internacionales como referencia de estándar de producto, no como identificación de cliente.</p>
         </div>

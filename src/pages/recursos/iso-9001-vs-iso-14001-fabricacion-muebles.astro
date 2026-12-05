@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Certificación · Fabricación &middot; {publicationDateLabel}</p>
           <h1>ISO 9001 vs ISO 14001 en Fabricación de Muebles: Qué Certifica Realmente Cada Una</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>ISO 9001 (gestión de calidad) e ISO 14001 (gestión ambiental) son certificados de sistema de gestión, no de producto. Certifican que la fábrica tiene procesos documentados para gestionar la calidad o el impacto ambiental — no que cada mueble que produce sea perfecto o ecológico. La confusión entre "sistema certificado" y "producto certificado" es la fuente de los errores de compra más caros.</p>
           <p>Un comprador que pide "fábrica con ISO" sin distinguir cuál, o que asume que ISO 14001 implica madera certificada FSC, está comprando con un supuesto falso. Esta guía desglosa qué prueba cada norma, qué no prueba, cómo se audita una fábrica y las cinco preguntas que revelan si un certificado es real en menos de cinco minutos.</p>
         </div>

@@ -16,6 +16,7 @@ const staticPaths = [
   "/grupo-y-marcas/",
   "/recursos/",
   "/recursos/blog/",
+  "/autora/celia-moreau/",
   "https://hymueble.com/recursos/estacion-enfermeria-dimensiones/",
   "https://hymueble.com/recursos/camas-de-hospital-altura-barandillas/",
   "https://hymueble.com/recursos/mobiliario-laboratorio-escolar/",

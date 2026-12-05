@@ -40,9 +40,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -87,6 +90,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Feria de Cantón · Compras FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Verificar las certificaciones de un proveedor de mobiliario en la Feria de Cantón 2026: qué documentos pedir y cómo comprobarlos</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-13">Publicado el 13 de octubre de 2026</time>
+          </p>
           <p>La verificación de certificaciones de un proveedor de mobiliario es el proceso por el que un comprador comprueba, antes de firmar, que los certificados e informes presentados son auténticos, están vigentes y corresponden al modelo que se le cotiza. No es acumular documentos: es cotejar cada número, fecha y referencia con su emisor.</p>
           <p>Esta guía ordena ese trabajo para un equipo que compra mobiliario de proyecto en la Feria de Cantón: qué documentos conviene reclamar en el puesto (de la cadena de custodia FSC a los informes de ensayo BIFMA y a las declaraciones CE), cómo se verifica cada referencia contra su emisor, qué preguntas se llevan escritas y cómo se trasladan los certificados al RFQ y a los anexos del contrato para que la verificación no dependa de la memoria de nadie. La 140.ª edición de la feria se celebra en tres fases, del 15 al 19 de octubre, del 23 al 27 de octubre y del 31 de octubre al 4 de noviembre de 2026, con intervalos del 20 al 22 y del 28 al 30 de octubre en los que el recinto no atiende negociaciones. El mobiliario de proyecto se concentra en la segunda fase, del 23 al 27 de octubre (web oficial de la Feria de Importación y Exportación de China, 2026).</p>
           <p>Como referencia de escala, la 139.ª edición reunió a compradores internacionales de 220 países y regiones, 314.000 personas, y la 140.ª ocupa cerca de 1,55 millones de m² con unos 32.000 expositores (web oficial de la Feria de Importación y Exportación de China, 2026). Detrás de este criterio está Hongye Furniture Group, fábrica fundada en 1996 con más de 300.000 m² de planta, más de 1.000 proyectos entregados en más de 50 países, más de 47 marcas hoteleras internacionales y ocho certificaciones internacionales: ISO 9001, ISO 14001, BIFMA, GREENGUARD Gold, SGS, CE, CARB P2 y FSC. Produce en Heshan (Jiangmen, Guangdong), con un plazo de producción de 30-45 días desde la muestra aprobada y una ventaja de coste del 30-50 %, y expone en la 140.ª Feria de Cantón.</p>

@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficina · Ergonomía &middot; {publicationDateLabel}</p>
           <h1>Escritorios elevables eléctricos: especificaciones técnicas para la compra empresarial</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-17">Publicado el 17 de septiembre de 2026</time>
+          </p>
           <p>Cuando una flota corporativa de escritorios elevables empieza a fallar, casi siempre se debe a tres causas previsibles: motores dimensionados por debajo de la carga real, un ciclo de trabajo que el comprador interpretó mal y letras pequeñas en la garantía que excluyen justamente el actuador. Ninguna de las tres se detecta mirando el precio unitario. Por eso esta guía reúne las especificaciones exactas de motor, ciclo de trabajo, seguridad y garantía que conviene incluir en su solicitud de propuestas (RFP) antes de que el primer contenedor salga de fábrica.</p>
           <p>En mi experiencia acompañando proyectos de oficina desde fábrica, la diferencia entre una flota que dura diez años y otra que genera tickets al segundo año se define en la etapa de especificación, no en la inspección final. En Hongye Furniture Group, fabricante fundado en 1996 con más de 300.000 m² de planta y más de 1.000 trabajadores cualificados, producimos escritorios con certificación BIFMA + GREENGUARD Gold + FSC + CE, y en las próximas secciones le muestro cómo descifrar cada dato técnico sin depender del folleto del proveedor.</p>
         </div>

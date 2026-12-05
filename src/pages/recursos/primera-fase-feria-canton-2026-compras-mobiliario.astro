@@ -38,9 +38,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -85,6 +88,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Feria de Cantón · Compras FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Primera fase de la Feria de Cantón 2026: qué compra un fabricante de mobiliario y cómo encajarlo en el proyecto</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-15">Publicado el 15 de octubre de 2026</time>
+          </p>
           <p>La primera fase de la Feria de Cantón 2026 es el tramo dedicado a la manufactura avanzada, del 15 al 19 de octubre de 2026, en el que se exponen herrajes, herramientas, iluminación y material eléctrico y electrónico (web oficial de la Feria de Importación y Exportación de China, 2026). Para un comprador de mobiliario de proyecto no es un tramo secundario: los componentes que se ven esos días son los que determinan la vida útil, el mantenimiento y el acabado del mueble que se instalará meses después.</p>
           <p>Esta guía explica por qué un comprador de FF&amp;E con criterio debería reservar días para la primera fase aunque su pedido de mobiliario se cierre en la segunda, del 23 al 27 de octubre. El orden que funciona es el siguiente: primero se homologan los componentes críticos en la primera fase, después se verifica en fábrica durante el intervalo del 20 al 22 de octubre, y solo entonces se cierra el pedido de mobiliario en la segunda fase con la especificación y el plazo ya fijados. Los intervalos del 20 al 22 y del 28 al 30 de octubre no tienen negociación al público y son la ventana natural para visitar la planta de Heshan (Jiangmen, Guangdong) y comprobar sobre la línea de producción lo que se prometió en el puesto.</p>
           <p>Como referencia de escala, la 140.ª edición ocupa cerca de 1.550.000 m² con unos 32.000 expositores, y la 139.ª recibió 314.000 compradores extranjeros de 220 países y regiones (web oficial de la Feria de Importación y Exportación de China, 2026). Detrás de este criterio está Hongye Furniture Group, fábrica fundada en 1996 con más de 300.000 m² de planta, más de 1.000 proyectos entregados en más de 50 países, más de 47 marcas hoteleras internacionales y ocho certificaciones internacionales: ISO 9001, ISO 14001, BIFMA, GREENGUARD Gold, SGS, CE, CARB P2 y FSC. Produce en Heshan (Jiangmen, Guangdong), con un plazo de producción de 30-45 días desde la muestra aprobada, sujeto a contrato, y una ventaja de coste del 30-50 %, y expone en la 140.ª Feria de Cantón.</p>

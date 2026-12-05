@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hogar · Sala multimedia &middot; {publicationDateLabel}</p>
           <h1>Muebles para Sala de Cine en Casa: Asientos, Pared Multimedia y Guía de Montaje</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Una sala de cine en casa — o sala multimedia — combina una pantalla grande (55" a 98"), un sistema de sonido, asientos cómodos y una pared o consola que organiza el equipo. Se amuebla distinto a una sala de estar porque su función es una sola: ver y escuchar bien. Eso convierte la distancia de visión, el ángulo de la pantalla y la acústica en prioridades de diseño, no en detalles.</p>
           <p>Esta guía te lleva por el orden correcto: primero la distancia de visión según el tamaño de pantalla, luego la pared y la consola con la profundidad que tu equipo necesita, después los asientos — butacas, sofá modular o seccional —, las telas que sobreviven la vida real y, al final, la acústica que puedes mejorar sin contratar obra.</p>
         </div>

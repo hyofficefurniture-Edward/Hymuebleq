@@ -38,9 +38,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -85,6 +88,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hotelería · Casegoods y FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Casegoods para hoteles: especificación por tipo de habitación, muestra y paquete FF&amp;E</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-19">Publicado el 19 de octubre de 2026</time>
+          </p>
           <p>Las casegoods para hoteles son el conjunto de mobiliario fijo y carpintería de la habitación, es decir, cabecero y mesitas de noche, banco de equipaje, escritorio, armario, mueble de minibar y panel de televisión, que se fabrican por tipo de habitación y se especifican dentro del paquete FF&amp;E del proyecto.</p>
           <p>Esta guía está escrita para quien tiene que cerrar ese paquete: la propiedad y el asset manager que aprueban el presupuesto, el comprador de FF&amp;E que persigue la fecha de apertura, el estudio de interiorismo que dibuja la habitación y el contratista general que recibe en obra. No trata del mobiliario suelto de zonas comunes ni del equipamiento operativo del hotel, sino de la carpintería y el mobiliario fijo que define la habitación y se repite en todo el inventario. El recorrido va de la definición de la unidad al tipo de habitación, de la muestra al paquete FF&amp;E y de la orden de producción al embalaje, la inspección y la punch list.</p>
           <p>Detrás de este método está Hongye Furniture Group, fábrica fundada en 1996, con más de 300.000 m² de planta, más de 1.000 proyectos entregados en más de 50 países, más de 47 marcas hoteleras internacionales atendidas y ocho certificaciones, entre ellas ISO 9001, ISO 14001, BIFMA, GREENGUARD Gold, SGS, CE, CARB P2 y FSC. Produce en Heshan (Jiangmen, Guangdong), con un plazo de 30-45 días desde la muestra aprobada, sujeto a contrato, y una ventaja de coste del 30-50 % frente a la compra a través de intermediarios.</p>

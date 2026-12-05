@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficina · Ergonomía &middot; {publicationDateLabel}</p>
           <h1>Mobiliario de oficina ergonómico: cómo elegirlo sin gastar de más</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Una silla de oficina se usa entre 2.000 y 2.200 horas al año. Ningún otro elemento del puesto de trabajo recibe tanto contacto con el cuerpo, y sin embargo es habitual que las empresas dediquen más tiempo a elegir la cafetera que al asiento donde pasará la jornada su equipo. El mobiliario de oficina ergonómico existe justamente para corregir eso: sillas y escritorios diseñados en torno a la anatomía humana, con ajustes de altura, profundidad y soporte lumbar que se adaptan a cada usuario en lugar de obligarlo a adaptarse al mueble. La evidencia es concreta: los trastornos musculoesqueléticos siguen siendo una de las primeras causas de ausentismo laboral en oficinas, y buena parte de esos casos se relaciona con puestos mal dimensionados.</p>
           <p>En esta guía reunimos lo que aprendimos en Hongye Furniture Group, fundada en 1996, con más de 1.000 proyectos entregados en más de 50 países, donde manufacturamos mobiliario de oficina para empresas, oficinas corporativas y proyectos de contract. Encontrará las dimensiones que sí importan, rangos de precio en USD por nivel de producto, los plazos de producción habituales (45-60 días) y los errores que más veo al comprar por volumen. La idea es que llegue a la negociación con criterio, no con folletos.</p>
         </div>

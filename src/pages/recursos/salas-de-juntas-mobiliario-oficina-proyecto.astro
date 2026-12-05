@@ -41,9 +41,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -88,6 +91,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficina · Mobiliario para salas de juntas &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para salas de juntas: cómo se equipa una sala de 6 a 16 puestos</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-22">Publicado el 22 de octubre de 2026</time>
+          </p>
           <p>El mobiliario para salas de juntas es el sistema de mesa, sillas, pantalla, módulos de energía y datos y paneles acústicos que se especifica para una sala de reuniones o un consejo de administración, dimensionado por número de puestos y por la geometría de la videoconferencia, y entregado con planos de planta, esquema de cableado y acta de instalación. La diferencia con una mesa grande rodeada de sillas está en que cada componente se calcula: el borde por persona, el fondo libre tras la silla, la altura de la cámara y la capacidad eléctrica de la sala.</p>
           <p>La sala de juntas es el espacio con mayor coste por metro cuadrado de una oficina corporativa. Por eso el pedido se trata como proyecto y no como compra de catálogo: intervienen el director de proyecto del estudio que firma la planta, el jefe de compras que negocia el MOQ y el coordinador de obra que recibe los bultos en la planta 14. Cuando los tres leen el mismo plano, la sala se instala en una jornada; cuando no, la mesa llega en dos tramos que no se pueden unir y el tablero espera tres semanas dentro de su caja.</p>
           <p>Detrás de este método está Hongye Furniture Group Commercial, fábrica fundada en 1996, con más de 300.000 m² de planta en Heshan (Jiangmen, Guangdong), más de 1.000 proyectos entregados en más de 50 países y certificaciones ISO 9001, BIFMA, GREENGUARD Gold, CE y FSC. Trabaja con un plazo de producción de 30-45 días desde la muestra aprobada, sujeto a contrato, y con un MOQ que se negocia por familia y por acabado. Las salas de juntas se fabrican en la misma planta que los paquetes de habitación y los puestos de trabajo, lo que permite unificar acabados y herrajes en un solo pedido.</p>

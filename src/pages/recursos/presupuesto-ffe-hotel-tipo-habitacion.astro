@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Compras internacionales · FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Presupuesto FF&amp;E de hotel: desglose de costos por tipo de habitación</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-17">Publicado el 17 de septiembre de 2026</time>
+          </p>
           <p>El presupuesto FF&amp;E de un hotel se define —y se rompe— a nivel de tipo de habitación, no del proyecto completo. Como referencia de mercado, un proyecto contract trabaja con $6.000 a $9.500 por habitación King estándar, $7.000 a $11.000 por una Double Queen y $15.000 a $28.000 por suite, mientras que las habitaciones accesibles (ADA) agregan entre un 15 % y un 25 % sobre su tipo base. Estos valores corresponden solo a mobiliario: quedan fuera OS&amp;E, señalética y obra de arte. En mi experiencia revisando licitaciones en Norteamérica, Medio Oriente y el Sudeste Asiático, el error más común no es un mal número global, sino una mezcla de habitaciones mal ponderada: la suite cuesta tres veces una King y nadie lo vio venir.</p>
           <p>Esta guía desglosa los rangos realistas en USD por tipo de habitación, muestra qué categorías se llevan la mayor parte del gasto y explica dónde el modelo de compra directa a fábrica —el que Hongye Furniture Group aplica desde 1996— recupera entre un 30 % y un 50 % sin tocar la especificación. Con más de 1.000 proyectos entregados en más de 50 países y certificaciones BIFMA, GREENGUARD Gold, FSC y CE, la fábrica que firma su pedido también es la mejor fuente de datos para presupuestarlo.</p>
         </div>

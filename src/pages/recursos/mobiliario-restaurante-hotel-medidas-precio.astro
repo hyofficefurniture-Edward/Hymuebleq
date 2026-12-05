@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: pageTitle,
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario hotelero · Restaurante &middot; Publicada el 11 de noviembre de 2026</p>
           <h1>Mobiliario de restaurante de hotel: medidas y precio por comensal</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-11">Publicado el 11 de noviembre de 2026</time>
+          </p>
           <p>El restaurante de un hotel es la única zona común que factura todas las mañanas. Eso cambia la lógica de su amueblamiento: no se especifica como una sala bonita, se especifica como una máquina de cubiertos, y la métrica que ordena todas las decisiones es el precio por comensal. Dos comedores de superficie casi idéntica pueden rendir 90 cubiertos o 140 cubiertos según el ancho de mesa, el ancho de pasillo y la forma de las mesas, y esa diferencia de capacidad se decide en la fase de distribución, semanas antes de que exista una oferta de mobiliario. Este texto recorre las medidas que definen esa capacidad, cómo se reparte el coste del paquete entre comensales y qué partida del pliego decide si el desayuno fluye o se convierte en cuello de botella.</p>
           <p>El que llega a la compra de un comedor con el plano en la mano tiene una ventaja concreta: puede pasar de pedir "mobiliario de restaurante" a pedir un número de cubiertos con sus medidas, y toda la conversación de precios cambia de naturaleza. Un comedor se compra por familias —mesas, asientos, banquetas de ventana, buffet, complementos— pero se justifica por cubiertos, y el equipo que une las dos cosas antes de pedir oferta es el que negocia sobre una base comparable.</p>
           <p>Hongye Furniture Group fabrica mobiliario contract desde 1996 en plantas que suman más de 300.000 m² de producción, con 1.000+ proyectos entregados en más de 50 países, y en los comedores de hotel esa escala deja una lección que conviene tener clara desde el inicio: el coste del comedor no se reparte por metros cuadrados, se reparte por cubiertos, y las decisiones de distribución que elevan el número de cubiertos suelen costar menos que las decisiones decorativas que no mueven esa cifra.</p>

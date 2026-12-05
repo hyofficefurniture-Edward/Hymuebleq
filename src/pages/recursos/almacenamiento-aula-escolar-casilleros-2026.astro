@@ -33,9 +33,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -78,6 +81,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía B2B · Educación K-12 2026 &middot; {publicationDateLabel}</p>
           <h1>Almacenamiento de Aula Escolar: Casilleros, Cubbies y Estanterías para Escuelas K-12 (2026)</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>El mobiliario de almacenamiento escolar cubre cubbies, casilleros, estanterías, librerías y armarios que guardan el flujo diario de abrigos, mochilas, libros, suministros y trabajos de los estudiantes. Se especifica distinto al almacenaje residencial porque debe sobrevivir carga diaria de alta frecuencia por niños, cumplir estándares de vuelco y accesibilidad, resistir humedad y químicos de limpieza, y apoyar aulas organizadas que reducen el tiempo de transición.</p>
           <p>Las escuelas que compran almacenaje solo por precio pagan dos veces: la primera reposición llega antes de que se seque la pintura de las paredes. Esta guía desglosa la matriz de materiales que sobreviven a un edificio K-12, el cumplimiento de la norma antivuelco ASTM F2057-23, las medidas por grado y la planificación de 8-12 ft² de almacenaje por estudiante.</p>
         </div>

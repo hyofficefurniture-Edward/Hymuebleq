@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Salud · Clínicas &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para clínicas y centros médicos: guía de equipamiento por zonas</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Amueblar una clínica pequeña o mediana es un ejercicio de precisión: cada metro cuadrado debe trabajar a favor del paciente y del personal a la vez. La regla que aplico en proyectos de salud es simple: la sala de espera resuelve la primera impresión, el consultorio concentra cerca del 70 % del trabajo clínico diario y el puesto de enfermería conecta todo el flujo entre ambas. Un mobiliario mal dimensionado produce pasillos bloqueados con camillas, consultorios incómodos y superficies que la desinfección diaria deteriora en pocos meses. En esta guía explico, zona por zona, qué piezas necesita un centro médico de tamaño medio, con medidas orientativas en cm, rangos de precio en USD y criterios de higiene que cualquier protocolo actual exige. La meta es planificar el equipamiento completo sin improvisaciones ni presupuestos inflados.</p>
           <p>Detrás de esta guía está la experiencia de Guangdong Hongye Furniture Group Co., Ltd., fundada en 1996, con más de 300.000 m² de planta productiva y más de 1.000 proyectos ejecutados en más de 50 países, incluidos equipamientos médico-asistenciales para clínicas privadas y residencias geriátricas. Fabricamos bajo certificación BIFMA, GREENGUARD Gold, FSC y CE, y trabajamos con una ventaja de coste del 30-50 % frente a la compra minorista local, gracias a la producción directa de fábrica. En las próximas secciones encontrará tablas de dimensiones, un plano de distribución de referencia y un desglose de inversión por área, además del enlace a /productos/ para consultar las series disponibles.</p>
         </div>

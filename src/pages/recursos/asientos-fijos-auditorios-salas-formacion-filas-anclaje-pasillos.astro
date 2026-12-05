@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: pageTitle,
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario contract &middot; Auditorios &middot; Publicada el 20 de noviembre de 2026</p>
           <h1>Asientos fijos para auditorios y salas de formación: filas, anclaje y pasillos</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-20">Publicado el 20 de noviembre de 2026</time>
+          </p>
           <p>Un auditorio se entrega cuando las butacas están ancladas, niveladas y numeradas, pero se decide mucho antes: en el momento en que el proyectista convierte un plano de planta en una retícula de filas. Ahí se fijan cuatro cifras —paso entre filas, ancho de pasillo, número de asientos por tramo y tipo de anclaje— que gobiernan la fabricación, la instalación y el mantenimiento durante veinte años. Si esas cifras no están en el pliego, cada proveedor ofertará su retícula habitual y las ofertas no serán comparables entre sí.</p>
           <p>La respuesta corta: el asiento es la parte fácil. La butaca fija se elige en una tarde; la interfaz entre la butaca y la obra —el anclaje, la pendiente, el escalón, el pasamanos— es lo que se atasca en obra y lo que nadie presupuesta. Este artículo trata esa interfaz con las cotas que se manejan en fábrica y en montaje, no con las que aparecen en un folleto.</p>
         </div>

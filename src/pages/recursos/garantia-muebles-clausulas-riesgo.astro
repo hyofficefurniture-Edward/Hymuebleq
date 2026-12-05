@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía de compra · Garantías &middot; {publicationDateLabel}</p>
           <h1>Garantía de Muebles: 5 Cláusulas que Transfieren el Riesgo al Comprador</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Una garantía de muebles contract asigna el riesgo de falla entre el fabricante y el comprador: qué cubre, por cuánto tiempo, bajo qué condiciones y con qué procedimiento de reclamo. La duración declarada ("garantía de 5 años") es solo el titular; el cuerpo del texto decide si esa garantía tiene valor real o es principalmente cosmética.</p>
           <p>Los proyectos hoteleros, de oficina y de salud compran muebles con una vida útil prevista de 7-12 años. Una garantía de 5 años con reemplazo prorrateado puede significar que, a los 3 años de uso, el comprador pague el 60% del reemplazo de una pieza defectuosa. Esta guía revisa las cinco cláusulas más comunes que transfieren el riesgo al comprador y el lenguaje concreto para negociar un texto más equilibrado.</p>
         </div>

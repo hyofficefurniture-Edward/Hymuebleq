@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Salud · Equipamiento clínico &middot; {publicationDateLabel}</p>
           <h1>Mobiliario médico y sala de espera: cómo amueblar una clínica sin fallar en higiene ni presupuesto</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Amueblar una sala de espera o un consultorio no es lo mismo que amueblar una oficina. Un sillón de hospital recibe entre 20 y 60 usuarios al día, se desinfecta dos o tres veces por jornada con hipoclorito o amonios cuaternarios, y cualquier costura mal sellada se convierte en un foco de contaminación cruzada. Por eso el mobiliario médico exige materiales antimicrobianos, estructuras que no acumulan suciedad y telas con prueba química documentada, no simplemente un diseño agradable. La buena noticia es que con las especificaciones correctas se puede equipar una sala de espera completa de 20 plazas entre 9.000 y 22.000 USD, fabricada con certificación internacional y sin intermediarios.</p>
           <p>En esta guía reunimos lo que aplicamos en proyectos sanitarios reales: cómo elegir materiales que sobrevivan al protocolo de limpieza, cómo distribuir el layout de la sala de espera según afluencia, qué muebles corresponden a cada ambiente clínico y cuánto cuesta cada pieza. Los datos provienen de la experiencia de Hongye Furniture Group, fundada en 1996, con más de 300.000 m² de planta y más de 1.000 proyectos entregados en más de 50 países, incluidos hospitales y clínicas privadas.</p>
         </div>

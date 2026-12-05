@@ -33,9 +33,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -80,6 +83,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario contract · Bibliotecas &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para bibliotecas: cómo comprar por zonas en colegios y universidades</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-27">Publicado el 27 de octubre de 2026</time>
+          </p>
           <p>Mobiliario para bibliotecas es el conjunto integrado de estanterías, mesas de lectura, sillas, cabinas de trabajo en grupo y módulos de carga digital que permite que una biblioteca escolar o universitaria funcione como un equipamiento de estudio intensivo y no como un simple depósito de libros. En un proyecto contract, esa definición tiene consecuencias directas sobre la compra: cada zona del recinto demanda cargas, dimensiones, normas y niveles de uso distintos, de modo que el pliego de condiciones se redacta por zonas y no por catálogo.</p>
           <p>Para un departamento de compras, la diferencia entre un suministro correcto y uno problemático casi nunca está en el precio unitario, sino en la verificación técnica previa: flecha admisible de balda en el depósito, altura de tablero y de asiento en lectura, comportamiento acústico en trabajo en grupo y número de tomas por plaza en la zona digital. Hongye Furniture Group, fundada en 1996, fabrica en más de 300.000 m² y acumula más de 1.000 proyectos en más de 50 países (Hongye, 2026), una escala que permite atender las cuatro zonas de una biblioteca con un solo responsable de fábrica y un único plan de control de calidad.</p>
         </div>
