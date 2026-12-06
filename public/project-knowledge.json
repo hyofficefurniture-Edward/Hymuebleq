@@ -1012,6 +1012,40 @@
         }
       ],
       "updated": "2026-11-25"
+    },
+    {
+      "id": "hos-004",
+      "title": "Ginlan Jia Deqing Hotel",
+      "country": "China",
+      "region": "china",
+      "sector": "hospitality",
+      "language": "es",
+      "source": "https://hymueble.com/proyectos/biblioteca/hos-004/",
+      "summary": "La publicación del fabricante sitúa Ginlan Jia Deqing Hotel en Deqing, China, y presenta mobiliario para zonas de espera, habitaciones y reuniones.",
+      "discussion": "Confirme planos, cantidades, muestras y alcance para las piezas de un nuevo pedido.",
+      "evidenceGrade": "A",
+      "updated": "2026-12-06",
+      "documentedSpaces": [
+        "Zonas de espera",
+        "Habitaciones",
+        "Reuniones"
+      ],
+      "evidenceSource": "https://www.hyhotelfurniture.com/Ginlan-Jia-Deqing-Hotel-Hospitality-Project-Solution-By-Hongye-Furniture-id40479696.html",
+      "procurementAdvice": [
+        "Para un nuevo pedido, separe habitaciones, asientos de zonas comunes y mobiliario de reunión. Prepare cantidades y planos para cada ámbito antes de comparar propuestas.",
+        "Solicite fichas de cada modelo, dimensiones y muestras. El nombre del hotel no acredita que un producto del catálogo actual se haya suministrado en este proyecto.",
+        "Confirme embalaje, transporte, acceso y montaje para su destino. Este proyecto en China no prueba una entrega local ni garantiza existencias en otro mercado."
+      ],
+      "faq": [
+        {
+          "q": "¿Este caso identifica un modelo del catálogo?",
+          "a": "No. Las piezas de un nuevo pedido requieren identificación y documentación propias."
+        },
+        {
+          "q": "¿Dónde se sitúa el proyecto de referencia?",
+          "a": "La fuente del fabricante lo sitúa en Deqing, China."
+        }
+      ]
     }
   ]
 }

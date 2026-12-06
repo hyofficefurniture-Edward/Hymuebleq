@@ -1684,5 +1684,79 @@
         "caption": "Referencia visual del proyecto; no acredita todas las piezas ni sus especificaciones."
       }
     ]
+  },
+  {
+    "id": "hos-004",
+    "name": "Ginlan Jia Deqing Hotel",
+    "country": "China",
+    "region": "china",
+    "industry": "hospitality",
+    "publicLevel": "L3",
+    "evidenceGrade": "A",
+    "sourceKind": "group-project-article",
+    "tags": [
+      "hospitality"
+    ],
+    "sourceUrl": "https://www.hyhotelfurniture.com/Ginlan-Jia-Deqing-Hotel-Hospitality-Project-Solution-By-Hongye-Furniture-id40479696.html",
+    "localized": {
+      "es": {
+        "intro": "La publicación del fabricante sitúa Ginlan Jia Deqing Hotel en Deqing, China, y presenta mobiliario para zonas de espera, habitaciones y reuniones.",
+        "evidenceSections": [
+          {
+            "heading": "Alcance de la fuente",
+            "text": "La presentación atribuye a Hongye mobiliario hotelero a medida y muestra distintos espacios del hotel. No constituye un inventario contractual completo de las piezas suministradas.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Organizar las partidas por espacio",
+            "text": "Para un nuevo pedido, separe habitaciones, asientos de zonas comunes y mobiliario de reunión. Prepare cantidades y planos para cada ámbito antes de comparar propuestas.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Identificar las piezas cotizadas",
+            "text": "Solicite fichas de cada modelo, dimensiones y muestras. El nombre del hotel no acredita que un producto del catálogo actual se haya suministrado en este proyecto.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Definir destino y responsabilidades",
+            "text": "Confirme embalaje, transporte, acceso y montaje para su destino. Este proyecto en China no prueba una entrega local ni garantiza existencias en otro mercado.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Este caso identifica un modelo del catálogo?",
+            "a": "No. Las piezas de un nuevo pedido requieren identificación y documentación propias."
+          },
+          {
+            "q": "¿Dónde se sitúa el proyecto de referencia?",
+            "a": "La fuente del fabricante lo sitúa en Deqing, China."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/catalogo/hoteles/",
+            "label": "Selecciones para hoteles"
+          },
+          {
+            "href": "/hoteles/",
+            "label": "Planificar un proyecto hotelero"
+          }
+        ],
+        "spaces": [
+          "Zonas de espera",
+          "Habitaciones",
+          "Reuniones"
+        ],
+        "questions": [
+          "Alcance de la fuente",
+          "Organizar las partidas por espacio",
+          "Identificar las piezas cotizadas",
+          "Definir destino y responsabilidades"
+        ]
+      }
+    },
+    "image": "",
+    "reviewed": "2026-12-06"
   }
 ]
