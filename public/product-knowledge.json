@@ -1,0 +1,26 @@
+{
+  "language": "es",
+  "entries": [
+    {
+      "id": "hyfk-a2218",
+      "model": "HYFK-A2218",
+      "entityType": "manufacturer-model",
+      "title": "Silla de dirección Hongye HYFK-A2218",
+      "url": "https://hymueble.com/productos-oficina/silla-direccion-hyfk-a2218/",
+      "manufacturerSource": "https://www.hyofficefurniture.com/Ergonomic-High-Back-Executive-Manager-Desk-Chair-pd45858879.html",
+      "verifiedFields": [
+        "Model HYFK-A2218",
+        "Series HONGYE",
+        "High-back office chair"
+      ],
+      "unverifiedFields": [
+        "dimensions",
+        "load",
+        "certifications",
+        "stock",
+        "price"
+      ],
+      "image": "/images/manufacturer-models/hyfk-a2218.jpg"
+    }
+  ]
+}
