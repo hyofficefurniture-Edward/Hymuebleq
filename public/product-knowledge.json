@@ -21,6 +21,46 @@
         "price"
       ],
       "image": "/images/manufacturer-models/hyfk-a2218.jpg"
+    },
+    {
+      "id": "hysd-zy8573h",
+      "model": "HYSD-ZY8573H",
+      "entityType": "manufacturer-model",
+      "title": "Silla de dirección Hongye HYSD-ZY8573H",
+      "url": "https://hymueble.com/productos-oficina/silla-direccion-hysd-zy8573h/",
+      "manufacturerSource": "https://www.hyofficefurniture.com/luxury-high-back-leather-office-chair-for-workspace.html",
+      "verifiedFields": [
+        "manufacturer model code",
+        "officechair type"
+      ],
+      "unverifiedFields": [
+        "dimensions",
+        "load",
+        "certification",
+        "stock",
+        "price"
+      ],
+      "image": "/images/manufacturer-models/hysd-zy8573h.png"
+    },
+    {
+      "id": "hysd-zy8578h",
+      "model": "HYSD-ZY8578H",
+      "entityType": "manufacturer-model",
+      "title": "Silla de dirección Hongye HYSD-ZY8578H",
+      "url": "https://hymueble.com/productos-oficina/silla-direccion-hysd-zy8578h/",
+      "manufacturerSource": "https://www.hyofficefurniture.com/executive-ribbed-leather-office-chair-for-modern-workspace.html",
+      "verifiedFields": [
+        "manufacturer model code",
+        "officechair type"
+      ],
+      "unverifiedFields": [
+        "dimensions",
+        "load",
+        "certification",
+        "stock",
+        "price"
+      ],
+      "image": "/images/manufacturer-models/hysd-zy8578h.png"
     }
   ]
 }
