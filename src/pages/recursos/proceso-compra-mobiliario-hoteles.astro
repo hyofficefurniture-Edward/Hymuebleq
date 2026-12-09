@@ -1,0 +1,243 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Proceso de compra de mobiliario para hoteles: fases y plazos";
+const pageDescription = "Guía práctica del proceso de compra de mobiliario para hoteles: cinco fases, hitos de aprobación de muestras y plazos típicos para coordinar el FF&E del proyecto.";
+const keywords = ["mobiliario para hoteles compra", "compra de FF&E hotelero", "proceso de compra mobiliario hotel", "fases de compra mobiliario hoteles", "plazos FF&E hotel"];
+const canonicalPath = "https://hymueble.com/recursos/proceso-compra-mobiliario-hoteles/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hymD43-a347-hero.webp";
+const datePublished = "2026-12-09";
+const dateModified = "2026-12-09";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Cuántas fases tiene la compra de mobiliario para hoteles?", answer: "Cinco: especificación FF&E, cotización y comparación, aprobación de muestras, producción y entrega con recepción. Cada fase cierra con un documento firmado —memoria, comparativa, acta de muestras, plano de taller y acta de recepción— que habilita la siguiente. Sin ese cierre, la fase posterior se apoya en una decisión que nadie aceptó por escrito." },
+  { question: "¿Por qué la especificación debe ir antes de la cotización?", answer: "Porque define las cantidades, las fichas técnicas y los acabados de referencia sobre los que se pide precio. Sin esos documentos, cada proveedor cotiza supuestos distintos y la comparativa deja de ser comparable. Pedir ofertas sobre una especificación cerrada evita modificaciones del pedido cuando el proyecto ya está adjudicado." },
+  { question: "¿Qué se revisa en la aprobación de muestras?", answer: "El acabado sobre la pieza real, la tapicería bajo la luz de la habitación, los herrajes y el conjunto montado. Lo habitual es aprobar una habitación de muestra completa o, si no existe, un panel con todas las referencias fotografiado con la iluminación real. La muestra aprobada se guarda en el expediente y gobierna la producción." },
+  { question: "¿Cuánto tarda la producción de mobiliario para hoteles?", answer: "Como ventana típica, 45–60 días desde la aprobación del plano de taller, según volumen de unidades y acabados. A esa cifra se suman las fases previas de especificación, cotización y aprobación de muestras, que dependen del calendario del comité y de la disponibilidad de la habitación de muestra." },
+  { question: "¿Se puede producir antes de aprobar las muestras?", answer: "No es recomendable. Producir sin acta de muestras traslada la discusión del acabado al momento de la recepción, cuando las unidades ya están montadas y cambiarlas implica reprogramar la planta. La aprobación de muestras es el hito que congela materiales y evita sustituciones no acordadas durante la fabricación." },
+  { question: "¿Quién fija las holguras de accesibilidad de la habitación?", answer: "El equipo de arquitectura, conforme a la normativa de destino. El pliego de mobiliario declara las holguras y se compromete a no ocuparlas: un armario auxiliar a los pies de la cama puede anular un giro correctamente proyectado. Las tablas de espacios libres se remiten al proyecto, no se recalculan en la ficha de cada mueble." },
+  { question: "¿Cómo se cierra el pedido en obra?", answer: "Con un acta de recepción por planta. Se revisa el estado de llegada, se monta una unidad piloto por tipología contra la habitación de muestra y se despliega el resto solo después de esa comprobación. La recepción se hace contra el plano y la muestra aprobada, no contra la fotografía de catálogo." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Proceso de compra de mobiliario para hoteles: fases y plazos",
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hymD43-a347-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD43-a347-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hymD43-a347-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario hotelero &middot; FF&amp;E &middot; Publicada el 9 de diciembre de 2026</p>
+          <h1>Proceso de compra de mobiliario para hoteles: fases y plazos</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-09">Publicado el 9 de diciembre de 2026</time>
+          </p>
+          <p>Comprar mobiliario para hoteles no es elegir piezas: es ordenar un calendario de cinco hitos con responsables y documentos firmados. La compra de FF&amp;E hotelero empieza con la especificación por habitación, continúa con la cotización comparable y la aprobación de muestras, y termina en la entrega con acta de recepción.</p>
+          <p>Esta guía recorre las cinco fases y dice qué revisar en cada una antes de firmar; el cálculo de habitaciones y la normativa de accesibilidad se remiten al equipo de arquitectura del proyecto.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-hero.webp" alt="Habitación de hotel amueblada con cama de cabezero tapizado, escritorio y butaca, imagen de catálogo de mobiliario para hoteles" width="1347" height="772" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>La habitación tipo que se congela al inicio del proceso: cama, escritorio y butaca pasan de fotografía de catálogo a líneas del plano de taller.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list">
+          <li>El proceso de compra de mobiliario para hoteles se ordena en <strong>cinco fases</strong> —especificación, cotización, aprobación de muestras, producción y entrega— y cada una cierra con un documento firmado.</li>
+          <li>La especificación FF&amp;E por habitación tipo precede siempre a la cotización: sin lista de cantidades y plano de habitación, las ofertas no son comparables entre sí.</li>
+          <li>La aprobación de muestras es el hito que congela materiales y acabados antes de iniciar la producción; se recomienda hacerla sobre una <strong>habitación de muestra completa</strong>.</li>
+          <li>Como referencia habitual, la ventana de producción se sitúa en <strong>45–60 días</strong> desde la aprobación del plano de taller, según volumen de unidades y acabados.</li>
+          <li>La normativa de accesibilidad y el cálculo de habitaciones se remiten al arquitecto del proyecto; el pliego de mobiliario declara las holguras y no las recalcula.</li>
+          <li>Criterio diferencial de fábrica: las líneas propias de tapicería, carpintería, metal y acabados permiten corregir una muestra dentro del mismo expediente, sin depender de un tercero.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuáles son las fases de la compra de mobiliario para hoteles?</h2>
+        <p>La compra de mobiliario para hoteles se desarrolla en cinco fases —especificación, cotización, aprobación de muestras, producción y entrega— y cada una termina con un documento que firma el comité de compras: memoria de especificación, comparativa de ofertas, acta de muestras, plano de taller y acta de recepción. Sin ese cierre documental, la fase siguiente se apoya en una decisión que nadie ha aceptado por escrito.</p>
+        <p>El orden no es una formalidad. La especificación fija qué se compra; la cotización la traduce a un precio comparable; la aprobación de muestras convierte el acabado en una referencia física; la producción ejecuta el plano congelado; y la entrega verifica lo instalado contra la muestra. Saltarse la aprobación y producir directamente es el atajo más caro: obliga a discutir un acabado cuando las unidades ya están montadas.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Fase del proceso de compra</th><th>Documento que cierra la fase</th><th>Decisión que habilita</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Fase del proceso de compra">Especificación FF&amp;E</td><td data-label="Documento que cierra la fase">Memoria de especificación por habitación tipo</td><td data-label="Decisión que habilita">Salida a cotización con cantidades cerradas</td></tr><tr><td data-label="Fase del proceso de compra">Cotización y comparación</td><td data-label="Documento que cierra la fase">Comparativa de ofertas en base homogénea</td><td data-label="Decisión que habilita">Elección de proveedor y adjudicación</td></tr><tr><td data-label="Fase del proceso de compra">Aprobación de muestras</td><td data-label="Documento que cierra la fase">Acta de aprobación de muestras y habitación de muestra</td><td data-label="Decisión que habilita">Congelación de materiales y acabados</td></tr><tr><td data-label="Fase del proceso de compra">Producción</td><td data-label="Documento que cierra la fase">Plano de taller firmado y plan de producción</td><td data-label="Decisión que habilita">Inicio de la ventana de fabricación</td></tr><tr><td data-label="Fase del proceso de compra">Entrega y recepción</td><td data-label="Documento que cierra la fase">Acta de recepción por planta</td><td data-label="Decisión que habilita">Cierre del pedido y pago final</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué debe contener la especificación FF&amp;E antes de pedir ofertas?</h2>
+        <p>La especificación FF&amp;E de un proyecto hotelero debe contener, como mínimo, la lista de habitaciones por tipo, el plano de cada habitación con las cotas libres, la ficha técnica de cada partida y la memoria de materiales y acabados. Con esos cuatro documentos, dos proveedores cotizan exactamente lo mismo; sin ellos, cada oferta incluye supuestos distintos y la comparación se vuelve imposible.</p>
+        <p>La ficha de partida es el corazón del documento. Debe describir la pieza por su función y su cota —cama de habitación tipo con cabezero tapizado, escritorio con cajón, butaca de lectura— y remitir el acabado a una referencia de muestra, no a un adjetivo. «Tono madera cálida» no especifica nada; una referencia de chapa con número de lote y una muestra física firmada, sí. La memoria de materiales conviene redactarla con el criterio de un sistema de gestión de la calidad verifiable: la <a href="https://www.iso.org/standard/62085.html" rel="noopener" target="_blank">familia ISO 9001</a> describe cómo se documenta un proceso para que el resultado sea reproducible, que es exactamente lo que persigue un pliego FF&amp;E. Cuando el proyecto exige control de emisiones en interiores, la certificación <a href="https://www.greenguard.org/" rel="noopener" target="_blank">GREENGUARD</a> aporta una referencia verificable.</p>
+        <p>Conviene fijar también qué se suministra y qué no: tomas eléctricas en el escritorio, iluminación de cabecera y anclajes de televisiones coordinan con el mobiliario, y cada interfaz sin definir se convierte en una modificación. Nuestra guía de <a href="https://hymueble.com/recursos/especificacion-ffe-hoteles/">especificación FF&amp;E para hoteles</a> detalla esas interfaces; aquí basta con decir que ambos planos se firman sobre la misma versión de dibujo.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-s2.webp" alt="Nave de producción de mobiliario hotelero con zonas de carpintería y tapicería, imagen de catálogo del fabricante" width="1600" height="1084" loading="lazy" decoding="async" />
+          <figcaption>La especificación se escribe pensando en la línea que la ejecutará: las cotas que se congelan aquí son las que bajan al plano de taller.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Documento de la especificación</th><th>Qué fija</th><th>Error habitual que evita</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Documento de la especificación">Lista de habitaciones por tipo</td><td data-label="Qué fija">Unidades reales por tipología y planta</td><td data-label="Error habitual que evita">Cotizar sobre un número de habitaciones estimado</td></tr><tr><td data-label="Documento de la especificación">Plano de habitación acotado</td><td data-label="Qué fija">Holguras libres y posición de cada pieza</td><td data-label="Error habitual que evita">Piezas que no pasan por puertas o ascensores</td></tr><tr><td data-label="Documento de la especificación">Ficha técnica por partida</td><td data-label="Qué fija">Función, cota y carga de uso</td><td data-label="Error habitual que evita">Sustitución de una pieza por otra «equivalente»</td></tr><tr><td data-label="Documento de la especificación">Memoria de materiales y acabados</td><td data-label="Qué fija">Referencia física de cada acabado</td><td data-label="Error habitual que evita">Discusión de tonos en la recepción</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se comparan cotizaciones de mobiliario para hoteles?</h2>
+        <p>Las cotizaciones de mobiliario para hoteles se comparan solo cuando se piden sobre la misma base: mismas cantidades, mismas fichas técnicas, mismos acabados de referencia y misma condición de entrega. Una oferta más baja que excluye el montaje, el embalaje protector o la muestra de aprobación no es más barata: es incompleta, y la diferencia aparece más adelante como modificación del pedido.</p>
+        <p>La comparativa se monta por líneas, no por importe total: unidad, cantidad, acabado, montaje y observaciones, con la interpretación del proveedor al lado. Ahí aparecen tres discrepancias frecuentes —un acabado sustituido por otro «similar», una cantidad sin unidades de reposición y un plazo que corre desde la firma y no desde el plano aprobado—. Aclararlas por escrito cuesta una mañana; hacerlo después de producir cuesta una reprogramación.</p>
+        <p>En resistencia y durabilidad de asientos, la referencia comercial más citada es la familia de normas <a href="https://www.bifma.org/page/StandardsShortDesc" rel="noopener" target="_blank">ANSI/BIFMA</a>, y pedir el ensayo que respalda cada butaca o silla de restaurante es un gesto de dos minutos que separa una oferta seria de una ficha comercial. En madera, la <a href="https://fsc.org/en/what-is-fsc-certification" rel="noopener" target="_blank">certificación FSC</a> aporta una cadena de custodia verificable cuando el proyecto la exige. Ninguna de las dos sustituye a la muestra física, pero ambas reducen el número de supuestos que hay que aceptar con los ojos cerrados.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Línea de la comparativa</th><th>Qué se normaliza antes de comparar</th><th>Pregunta que se hace al proveedor</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Línea de la comparativa">Cantidades por tipología</td><td data-label="Qué se normaliza antes de comparar">Unidades de habitación más reposición prevista</td><td data-label="Pregunta que se hace al proveedor">¿Incluye las unidades de repuesto?</td></tr><tr><td data-label="Línea de la comparativa">Acabado de cada partida</td><td data-label="Qué se normaliza antes de comparar">Referencia física firmada, no descripción verbal</td><td data-label="Pregunta que se hace al proveedor">¿Es este el acabado que irá a producción?</td></tr><tr><td data-label="Línea de la comparativa">Montaje e instalación</td><td data-label="Qué se normaliza antes de comparar">Alcance por planta y responsable de la mano de obra</td><td data-label="Pregunta que se hace al proveedor">¿Quién firma la recepción de cada planta?</td></tr><tr><td data-label="Línea de la comparativa">Inicio del plazo</td><td data-label="Qué se normaliza antes de comparar">Hito concreto: firma, muestra o plano aprobado</td><td data-label="Pregunta que se hace al proveedor">¿Desde qué fecha corre la ventana de producción?</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-s3.webp" alt="Plano de taller de una cama hotelera con cinta métrica y una hoja de comparativa de proveedores anotada a mano" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La comparativa se hace por líneas: cada acabado y cada cantidad se contrastan contra la misma ficha antes de adjudicar.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Por qué se aprueba una muestra antes de producir?</h2>
+        <p>La aprobación de muestras existe para convertir un acabado descrito en una referencia física que ambas partes aceptan: se revisa la chapa sobre la pieza real, el tejido a la luz de la habitación y la estabilidad del conjunto, y se firma un acta antes de que empiece la producción. Es el hito que separa una decisión de compra de una discusión posterior en obra.</p>
+        <p>La muestra útil no es una plaqueta suelta: funciona mejor una habitación completa —cama, escritorio, butaca y luminaria— porque revela cómo conviven los acabados bajo la luz real y cómo se abre un cajón con la cama cerca. Si no hay habitación física, se monta un panel con todas las referencias y se fotografía con la misma iluminación; la fotografía se adjunta al acta. En tapicería de hotel, la resistencia al fuego se rige por requisitos locales y referencias como <a href="https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101" rel="noopener" target="_blank">NFPA 101</a>; el comité pide la documentación del destino.</p>
+        <p>Nuestra disciplina de fábrica es sencilla: la muestra aprobada se guarda en el expediente y la producción recibe esa misma referencia, no una interpretación. Cuando un proveedor sustituye un acabado por falta de stock, la sustitución vuelve al acta de aprobación antes de aplicarse a las unidades. Esa es la diferencia entre una muestra decorativa y una muestra que gobierna el pedido; la misma lógica aplicamos en el <a href="https://hymueble.com/recursos/mesa-comedor-restaurante-medidas/">mobiliario para restaurante de hotel</a>, donde la mesa se aprueba junto a la silla que la acompaña.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-s4.webp" alt="Comedor de hotel con mesa de catálogo y sillas tapizadas en tonos neutros, escena real de mobiliario contract" width="1564" height="879" loading="lazy" decoding="async" />
+          <figcaption>La muestra se aprueba en conjunto, como se instalará: mesa y silla comparten acabado y se revisan bajo la luz del restaurante.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Elemento de la muestra</th><th>Qué se verifica</th><th>Documento resultante</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Elemento de la muestra">Chapa y lacados</td><td data-label="Qué se verifica">Tono y veta sobre la pieza real</td><td data-label="Documento resultante">Referencia de acabado firmada</td></tr><tr><td data-label="Elemento de la muestra">Tapicería</td><td data-label="Qué se verifica">Textura, costura y comportamiento al fuego</td><td data-label="Documento resultante">Acta de muestra y certificado aplicable</td></tr><tr><td data-label="Elemento de la muestra">Herrajes y mecanismos</td><td data-label="Qué se verifica">Apertura, cierre y rumor de cajones</td><td data-label="Documento resultante">Nota de aceptación de herraje</td></tr><tr><td data-label="Elemento de la muestra">Conjunto montado</td><td data-label="Qué se verifica">Proporción entre piezas y luz de la habitación</td><td data-label="Documento resultante">Fotografía de la habitación de muestra</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué plazos son realistas en la compra de FF&amp;E hotelero?</h2>
+        <p>Los plazos realistas se cuentan desde el último documento aprobado, no desde la firma del contrato: como ventana típica, la producción de mobiliario hotelero se sitúa en 45–60 días desde la aprobación del plano de taller, y a esa cifra se suman las semanas de especificación, comparación de ofertas y aprobación de muestras que el propio proyecto determina. Prometer una fecha de entrega sin haber congelado la muestra es prometer una fecha que aún no tiene punto de partida.</p>
+        <p>La secuencia muestra dónde se gana tiempo: la especificación depende del acuerdo del comité; la cotización se resuelve en un plazo breve con cantidades cerradas; la aprobación de muestras depende de la habitación disponible; la producción es la fase más previsible porque ya hay plano congelado; y la entrega se reparte por plantas. En habitaciones accesibles, las holguras las fija el arquitecto conforme a la normativa —la guía de <a href="https://www.access-board.gov/ada/guides/chapter-3-clear-floor-space/" rel="noopener" target="_blank">espacios libres y giro del US Access Board</a> es la referencia más citada— y el pliego de mobiliario solo las declara sin ocuparlas con armarios auxiliares.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Hito del calendario</th><th>Referencia de duración</th><th>Condición para que empiece</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Hito del calendario">Especificación y cantidades</td><td data-label="Referencia de duración">Según el número de tipologías</td><td data-label="Condición para que empiece">Planta de habitaciones disponible</td></tr><tr><td data-label="Hito del calendario">Cotización y adjudicación</td><td data-label="Referencia de duración">Plazo breve con cantidades cerradas</td><td data-label="Condición para que empiece">Especificación firmada</td></tr><tr><td data-label="Hito del calendario">Aprobación de muestras</td><td data-label="Referencia de duración">Según disponibilidad de la habitación de muestra</td><td data-label="Condición para que empiece">Muestras físicas entregadas</td></tr><tr><td data-label="Hito del calendario">Producción</td><td data-label="Referencia de duración">45–60 días como ventana típica</td><td data-label="Condición para que empiece">Plano de taller aprobado</td></tr><tr><td data-label="Hito del calendario">Entrega por plantas</td><td data-label="Referencia de duración">Según estado de obra y accesos</td><td data-label="Condición para que empiece">Recepción de la planta anterior</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-s5.webp" alt="Línea de producción de mobiliario con piezas de cama y escritorio avanzando entre puestos de trabajo, antes del embalaje" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La ventana de 45–60 días empieza al aprobarse el plano: antes, el reloj lo lleva el comité; después, lo lleva la fábrica.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Del plano de taller a la recepción de obra</h2>
+        <p>La última fase convierte el acta de muestras en un acta de recepción: cada unidad se compara con la referencia aprobada, se revisa el acabado a la luz de la planta y se firma por habitación o por tramo. La recepción no es una inspección artística; es una comprobación de que la pieza instalada es la que el comité aceptó en la muestra.</p>
+        <p>El orden se mantiene: revisar el embalaje, montar una unidad piloto por tipología contra la habitación de muestra y desplegar después el resto de la planta. Las cláusulas de responsabilidad y tolerancias se recogen en nuestra guía de <a href="https://hymueble.com/recursos/clausulas-contrato-ffe-feria-canton/">cláusulas contractuales FF&amp;E</a> y conviene cerrarlas antes del primer camión. El <a href="https://hymueble.com/catalogo/hotel/">catálogo de mobiliario para hoteles</a> sirve como índice de partidas, no como sustituto del plano: la recepción se hace contra el plano y la muestra.</p>
+        <p>Hongye Furniture Group produce FF&amp;E hotelero desde 1996 sobre 300.000 m² de plantas propias, con líneas integradas de tapicería, carpintería, metal y acabados. Más de 1.000 proyectos entregados en 50+ países —entre ellos Hilton Tashkent— respaldan una disciplina que se resume en una frase: el plano se congela antes de producir y la muestra se guarda hasta la recepción. Nuestra guía de <a href="https://hymueble.com/recursos/mobiliario-hotelero-habitacion/">mobiliario para habitación de hotel</a> cierra el recorrido con las cotas de la habitación ya instalada.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hymD43-a347-s6.webp" alt="Acta de recepción de obra apoyada en el escritorio de una habitación de hotel terminada, con cinta métrica y la ficha de la muestra aprobada" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La recepción firma lo que la muestra aprobó: acabado, herraje y cota se comprueban en la habitación terminada.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Cuántas fases tiene la compra de mobiliario para hoteles?</strong><br />Cinco: especificación FF&amp;E, cotización y comparación, aprobación de muestras, producción y entrega con recepción. Cada fase cierra con un documento firmado —memoria, comparativa, acta de muestras, plano de taller y acta de recepción— que habilita la siguiente. Sin ese cierre, la fase posterior se apoya en una decisión que nadie aceptó por escrito.</p>
+        <p><strong>Q: ¿Por qué la especificación debe ir antes de la cotización?</strong><br />Porque define las cantidades, las fichas técnicas y los acabados de referencia sobre los que se pide precio. Sin esos documentos, cada proveedor cotiza supuestos distintos y la comparativa deja de ser comparable. Pedir ofertas sobre una especificación cerrada evita modificaciones del pedido cuando el proyecto ya está adjudicado.</p>
+        <p><strong>Q: ¿Qué se revisa en la aprobación de muestras?</strong><br />El acabado sobre la pieza real, la tapicería bajo la luz de la habitación, los herrajes y el conjunto montado. Lo habitual es aprobar una habitación de muestra completa o, si no existe, un panel con todas las referencias fotografiado con la iluminación real. La muestra aprobada se guarda en el expediente y gobierna la producción.</p>
+        <p><strong>Q: ¿Cuánto tarda la producción de mobiliario para hoteles?</strong><br />Como ventana típica, 45–60 días desde la aprobación del plano de taller, según volumen de unidades y acabados. A esa cifra se suman las fases previas de especificación, cotización y aprobación de muestras, que dependen del calendario del comité y de la disponibilidad de la habitación de muestra.</p>
+        <p><strong>Q: ¿Se puede producir antes de aprobar las muestras?</strong><br />No es recomendable. Producir sin acta de muestras traslada la discusión del acabado al momento de la recepción, cuando las unidades ya están montadas y cambiarlas implica reprogramar la planta. La aprobación de muestras es el hito que congela materiales y evita sustituciones no acordadas durante la fabricación.</p>
+        <p><strong>Q: ¿Quién fija las holguras de accesibilidad de la habitación?</strong><br />El equipo de arquitectura, conforme a la normativa de destino. El pliego de mobiliario declara las holguras y se compromete a no ocuparlas: un armario auxiliar a los pies de la cama puede anular un giro correctamente proyectado. Las tablas de espacios libres se remiten al proyecto, no se recalculan en la ficha de cada mueble.</p>
+        <p><strong>Q: ¿Cómo se cierra el pedido en obra?</strong><br />Con un acta de recepción por planta. Se revisa el estado de llegada, se monta una unidad piloto por tipología contra la habitación de muestra y se despliega el resto solo después de esa comprobación. La recepción se hace contra el plano y la muestra aprobada, no contra la fotografía de catálogo.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Solicite el calendario de su proyecto FF&amp;E</h3>
+        <p>Envíenos el número de habitaciones por tipología y el estado de su pliego: devolvemos la secuencia de cinco fases con los documentos que debe aprobar en cada una y la ventana de producción aplicable a su proyecto.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
