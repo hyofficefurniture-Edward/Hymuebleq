@@ -38,9 +38,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -85,6 +88,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Educación · Equipamiento integral &middot; {publicationDateLabel}</p>
           <h1>Mobiliario escolar para un colegio nuevo: cómo equipar el centro por zonas funcionales</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-14">Publicado el 14 de octubre de 2026</time>
+          </p>
           <p>El equipamiento integral de un colegio nuevo es el conjunto de mobiliario y almacenamiento que se especifica por zonas funcionales, aula, biblioteca, laboratorio, comedor y administración, con cantidades, normas y plazos cerrados antes de la orden de compra. No es una lista de muebles: es un pliego que ata cada ambiente a una norma y a una fecha.</p>
           <p>Esta guía describe cómo se construye ese pliego cuando el proyecto arranca desde cero o desde una reforma completa del centro. El orden que funciona es el mismo en todos los casos: primero se levanta el listado de zonas y de aulas, después se asignan las categorías de mobiliario a cada zona, más tarde se fijan las normas y las medidas, y solo entonces se piden cantidades, MOQ y plazos. Cambiar ese orden encarece la compra, porque obliga a corregir especificaciones cuando el pedido ya está cerrado y la producción ha empezado. En un colegio de nueva planta el mobiliario se decide antes de que exista el edificio, y eso obliga a trabajar con planos de planta, superficies por aula y número de alumnos previstos, no con un catálogo de productos.</p>
           <p>Detrás de este criterio está Hongye Furniture Group, fábrica fundada en 1996 con más de 300.000 m² de planta, más de 1.000 proyectos entregados en más de 50 países y ocho certificaciones internacionales: ISO 9001, ISO 14001, BIFMA, GREENGUARD Gold, SGS, CE, CARB P2 y FSC. La razón social completa es Guangdong Hongye Furniture Group Co., Ltd. Produce en Heshan (Jiangmen, Guangdong), con un plazo de producción de 30-45 días desde la muestra aprobada, sujeto a contrato, y una ventaja de coste del 30-50 %. Este artículo reúne el método que aplicamos a proyectos escolares en Latinoamérica, Oriente Medio y Europa.</p>

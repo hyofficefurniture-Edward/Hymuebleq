@@ -53,9 +53,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -98,6 +101,13 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Comparativa B2B &middot; {publicationDateLabel}</p>
           <h1>Fabricante vs. distribuidor: cómo elegir para un proyecto de mobiliario</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-07-20">Publicado el 20 de julio de 2026</time>
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-08-02">Actualizado el 2 de agosto de 2026</time>
+          </p>
           <p>La decisión no es simplemente “precio bajo contra servicio”. Cada ruta cambia quién define el producto, controla la calidad, coordina la importación y responde contractualmente cuando algo no coincide.</p>
           <p>Esta guía separa los modelos y conserva un escenario numérico para mostrar cómo calcular el costo entregado. <strong>Las cifras son supuestos de planificación, no un proyecto real, una cotización ni una promesa de ahorro.</strong></p>
         </div>

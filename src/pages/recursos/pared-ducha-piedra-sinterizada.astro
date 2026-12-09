@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Interiores · Piedra sinterizada &middot; {publicationDateLabel}</p>
           <h1>Pared ducha piedra sinterizada: impermeabilización, juntas de gran formato y sustrato</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Una pared ducha piedra sinterizada resuelve de golpe tres problemas que el azulejo arrastra desde siempre: casi ninguna junta, cero sellados periódicos y una superficie que la limpieza con desincrustantes no daña. Pero en años de compras FF&amp;E para hoteles casi nunca he visto fallar el material; he heredado instalaciones donde falló lo que estaba detrás del panel. Una membrana a la que nadie hizo prueba de estanqueidad, un sustrato que una regla de aluminio habría rechazado, un adhesivo comprado sin verificar su clasificación. Por eso esta guía dedica la mayor parte del recorrido a lo que no se ve: impermeabilización, sustrato, adhesivos y juntas, y cierra con una comparación directa de piedra sinterizada vs azulejo.</p>
           <p>Aquí encontrará los números que necesita para escribir una especificación defendible: espesores de 6, 12 y 20 mm, paños de 3200×1600 mm, juntas de 1-3 mm, pesos por m², rangos de precio en USD y plazos de producción. TAULA, la marca de piedra sinterizada de Hongye Furniture Group, mecaniza sus paños en centros de mecanizado CNC de 6 ejes, y esos datos salen directamente de fábrica, no de un folleto.</p>
         </div>

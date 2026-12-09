@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Compras internacionales · FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Compras FF&amp;E China: guía práctica para verificar al fabricante de muebles antes de emitir la orden</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Comprar mobiliario de proyecto en China sigue siendo una decisión rentable y segura, pero solo cuando usted audita la fábrica con el mismo rigor con que evaluaría a un contratista general. Mi regla de trabajo, forjada en más de una década de paquetes hoteleros, es simple: ninguna orden de compra sale de mi escritorio hasta que he visto en vivo la línea de producción que va a fabricar mi pedido, he verificado de forma independiente los números de certificado en las bases de datos oficiales y tengo firmado el registro de muestra dorada. Este artículo es ese proceso, incluidas las partes que cuestan dinero y consumen semanas.</p>
           <p>En las próximas páginas encontrará la verificación documental previa al anticipo, cómo leer una auditoría de fábrica sin viajar, qué método de verificación detecta cada riesgo y qué cláusulas contractuales marcan la diferencia. Lo verá con cifras reales: costos por habitación, plazos de 45-60 días y tolerancias en milímetros. En Guangdong Hongye Furniture Group operamos más de 300.000 m² de planta con más de 1.000 trabajadores cualificados, y escribo esto desde el lado de quien pasa las auditorías todos los meses.</p>
         </div>

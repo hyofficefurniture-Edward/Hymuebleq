@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficina · Salas de reunión &middot; {publicationDateLabel}</p>
           <h1>Mobiliario de Sala de Conferencias: Medidas, Distribución AV y Guía de Especificación</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>El mobiliario de sala de conferencias cubre mesas de reunión, sillas, credenzas y paneles acústicos de salas de juntas, salas de reunión y salas de formación. Se especifica distinto al mobiliario de oficina abierta porque la sala es un instrumento de decisión: la disposición de la mesa determina quién ve a quién, quién ve la pantalla y quién aparece bien en cámara durante las reuniones híbridas.</p>
           <p>Una mesa de conferencias bien especificada se diseña de afuera hacia adentro: primero el tipo de reunión (decisión formal, formación, videollamada híbrida), luego la distribución, luego las dimensiones por asiento, luego la construcción y la superficie, y al final las sillas y la integración AV. Esta guía sigue ese orden y cierra con benchmarks de costo para una sala de 10 personas.</p>
         </div>

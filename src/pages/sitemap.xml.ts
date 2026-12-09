@@ -9,6 +9,7 @@ import { categories, hotelCatalog, projects } from "../data/site";
 
 
 const staticPaths = [
+"/autora/celia-moreau/",
 "/productos-oficina/silla-direccion-hysd-zy8573h/",
 "/productos-oficina/silla-direccion-hysd-zy8578h/",
 

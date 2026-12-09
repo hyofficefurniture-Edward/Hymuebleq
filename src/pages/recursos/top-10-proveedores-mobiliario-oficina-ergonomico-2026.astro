@@ -24,7 +24,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: pageTitle,
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -71,6 +78,13 @@ const faqJsonLd = {
       <div class="resource-hero-copy">
         <p class="eyebrow">Guía de Compra &middot; {publicationDateLabel}</p>
         <h1>Top 10 Proveedores de Mobiliario de Oficina Ergonómico 2026</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-07-17">Publicado el 17 de julio de 2026</time>
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-07-21">Actualizado el 21 de julio de 2026</time>
+          </p>
         <p>
           Si su empresa va a amueblar 50, 200 o 500 puestos de trabajo, la decisión no es qué silla comprar. Es con qué proveedor trabajar durante los próximos 3 a 5 años. Una silla ergonómica mala cuesta $180 USD y le dura 18 meses. Una buena cuesta $380 USD y le dura 7 años. La diferencia no está en el precio inicial; está en quién la fabrica.
         </p>

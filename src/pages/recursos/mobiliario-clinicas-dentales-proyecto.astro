@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario clínico · Clínicas dentales &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para clínicas dentales: guía de compra para proyectos B2B</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-03">Publicado el 3 de noviembre de 2026</time>
+          </p>
           <p>El mobiliario para clínicas dentales es el conjunto integrado de equipamiento —recepción y sala de espera, gabinetes odontológicos, área de esterilización y zonas de office— que permite a una consulta odontológica operar con higiene controlada, flujos de paciente ordenados y documentación de calidad exigible en la recepción de la obra. En un proyecto B2B no se trata de comprar piezas sueltas, sino de encargar un paquete FF&amp;E coordinado que llegue a obra completo, protegido y a tiempo.</p>
           <p>Hongye Furniture Group fabrica mobiliario contract desde 1996 en plantas que suman más de 300.000 m², ha desarrollado más de 1.000 proyectos y exporta a más de 50 países, con ocho certificaciones internacionales que cubren calidad, gestión ambiental y seguridad de producto. Esa escala permite atender tanto la apertura de una clínica dental única como el despliegue escalonado de una cadena multi-sede, con el mismo sistema de control de calidad en fábrica.</p>
           <p>Esta guía está escrita para inversores y responsables de compra de clínicas dentales, contratistas de reforma y estudios de arquitectura sanitaria: qué mobiliario necesita cada zona, qué dimensiones y materiales conviene fijar en el pliego, qué normas pedir en la aceptación y cómo se planifican el MOQ, los plazos de 30-45 días y el embalaje de exportación.</p>

@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Proyectos hoteleros · Lobby &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para lobby y recepción de hotel: la guía práctica para proyectos en Latinoamérica</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Amueblar el lobby de un hotel no es un problema de decoración, sino de operación. En los primeros 8 segundos, el huésped decide si el establecimiento está a la altura de lo que pagó, y en ese juicio pesan el mostrador de recepción, la zona de espera y la facilidad con la que encuentra a una persona que lo atienda. Después de acompañar proyectos de equipamiento hotelero en México, Colombia, Perú y Panamá, mi regla es simple: primero se define el flujo de las maletas y del personal, y solo después se elige el estilo. Un lobby precioso por el que nadie puede pasar con un carrito de equipaje es un pasivo, no un activo.</p>
           <p>En esta guía encontrará las dimensiones de trabajo que usamos en proyectos reales, la diferencia entre mobiliario residencial y contract, rangos de coste en USD y los plazos de producción habituales. En Guangdong Hongye Furniture Group Co., Ltd., fundada en 1996, con más de 300.000 m² de planta y más de 1.000 proyectos entregados en más de 50 países, hemos visto qué materiales sobreviven cinco años y cuáles no. Todo lo que sigue está pensado para dueños y gerentes de hoteles independientes en Latinoamérica, con cifras concretas y sin promesas vagas.</p>
         </div>

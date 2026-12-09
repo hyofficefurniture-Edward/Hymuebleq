@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficina · Salas de juntas &middot; {publicationDateLabel}</p>
           <h1>Cómo elegir mesas y sillas para salas de juntas y directorios</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>La sala de juntas es la habitación más visible de una oficina y, a la vez, la que más decisiones caras concentra en un solo mueble. A diferencia de un puesto de trabajo individual, la mesa de juntas se compra por aforo: cuántas personas deben sentarse con holgura, con qué equipos se reúnen y si la sala se usa para videoconferencias diarias o para el directorio mensual. De ese análisis salen tres números que condicionan todo el proyecto: el largo de la mesa en centímetros, la circulación mínima alrededor (100 cm por lado) y el tipo de gestión de cables. Elegir la mesa por foto de catálogo, sin medidas ni aforo, es la causa más común de salas donde la mesa no deja pasar entre la silla y la pared.</p>
           <p>En Hongye Furniture Group, fundada en 1996, fabricamos mesas de juntas y directorios para oficinas corporativas, coworkings y sedes regionales en más de 50 países, desde una planta de más de 300.000 m² con más de 1.000 trabajadores cualificados. Esta guía resume las dimensiones que aplicamos en proyectos reales, cómo integrar el cableado audiovisual sin que parezca un parche, qué silla corresponde a cada nivel de reunión y qué incluye cada tramo de presupuesto. Si quieres comparar modelos concretos mientras lees, el catálogo de gamas ejecutivas está disponible en /productos/.</p>
         </div>

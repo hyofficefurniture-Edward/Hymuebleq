@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hogar · Salón y sofás &middot; {publicationDateLabel}</p>
           <h1>Cómo elegir el sofá perfecto para su salón</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Si usted se pregunta cómo elegir el sofá perfecto, la respuesta empieza por números, no por color. Un sofá para el salón bien elegido combina tres variables: medidas coherentes con el espacio (deje 60-90 cm de paso libre entre sofá y mesa), una estructura de madera de haya o de acero con garantía mínima de 5 años, y un asiento con espuma de alta resiliencia de 30-40 kg/m³ que recupere su forma tras el uso diario. Un sofá que falla en cualquiera de estas tres cosas va a deformarse, crujir o hundirse en menos de 3 años, por muy bonito que se vea en la foto.</p>
           <p>Esta guía condensa lo que aprendí revisando fábricas, laboratorios de abrasión y salas de muestra en tres continentes: qué medir, qué tela aguanta a los niños y al perro, cuánta densidad de espuma es suficiente y qué precio es razonable en USD. En Hongye Furniture Group —fundada en 1996, con más de 300.000 m² de planta y más de 1.000 trabajadores cualificados— producimos y probamos sofás a diario, y le contamos con qué criterios juzgamos la calidad antes de enviarla a más de 50 países.</p>
         </div>

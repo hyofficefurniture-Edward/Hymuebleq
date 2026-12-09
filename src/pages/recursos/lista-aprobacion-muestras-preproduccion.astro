@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía de calidad · Muestras PP &middot; {publicationDateLabel}</p>
           <h1>Lista de Aprobación de Muestras Pre-Producción: 22 Puntos para Muebles Contract</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>La muestra pre-producción — también llamada muestra PP — es la primera pieza fabricada con los moldes, materiales y procesos de producción finales, no un prototipo de laboratorio. Se produce después de aprobar la muestra de ingeniería y antes del inicio de la producción en serie. Su función es una compuerta dura: si la muestra PP no cumple la especificación, la producción no arranca.</p>
           <p>Los compradores que tratan la muestra PP como un trámite suelen descubrir los problemas en la inspección previa al embarque, cuando corregir cuesta semanas y pone en riesgo la fecha de apertura del proyecto. Esta guía desglosa la hoja de aprobación de 22 puntos que Hongye Furniture Group utiliza en su propia fábrica (fundada en 1996; 300,000+ m²; 1,000+ trabajadores) y que entrega con cada muestra PP para proyectos en más de 50 países.</p>
         </div>

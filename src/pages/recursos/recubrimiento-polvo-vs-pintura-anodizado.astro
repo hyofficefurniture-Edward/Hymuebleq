@@ -48,9 +48,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -93,6 +96,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Acabados &middot; {publicationDateLabel}</p>
           <h1>Pintura en polvo, líquida y anodizado: el acabado que decide el año seis</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>El patrón es consistente: un bastidor se ve perfecto en la entrega, pasa la inspección del primer año y, en algún momento entre el año cuatro y el seis, el recubrimiento de una esquina de alto contacto empieza a fallar. Para el año ocho, el gerente del restaurante pregunta por qué las sillas "duraderas" parecen de diez años. El sistema de acabado es la diferencia entre un mueble que aparenta su edad y uno que no.</p>
         </div>
         <figure class="resource-hero-media">

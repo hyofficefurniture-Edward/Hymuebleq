@@ -221,3 +221,27 @@
   color: #f0d3a7;
   font-size: 14px;
 }
+
+/* --- Article byline (author + dates) — added 2026-12-05 --- */
+.article-byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  margin: 14px 0 4px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted, #65717c);
+}
+.article-byline a {
+  color: var(--cta-dark, #987848);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194, 163, 120, .45);
+  font-weight: 500;
+}
+.article-byline a:hover { border-bottom-color: var(--cta-dark, #987848); }
+.article-byline time { color: var(--muted-strong, #4a5561); }
+.article-byline__sep { color: var(--line, #e7e2d9); margin: 0 2px; }
+@media (max-width: 640px) {
+  .article-byline { font-size: 12.5px; }
+}

@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hoteles · Habitaciones &middot; {publicationDateLabel}</p>
           <h1>Muebles de cuarto de hotel (casegoods): guía de especificación y compra FF&amp;E</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-01">Publicado el 1 de octubre de 2026</time>
+          </p>
           <p>Para especificar muebles de cuarto de hotel, también llamados casegoods, sin rehacer el proyecto a mitad de obra, conviene partir de una referencia cerrada: habitación King de 30-35 m², cama de 193 × 203 cm, mesitas de noche de 55-60 cm de alto, escritorio con tablero a 72-76 cm y armario de 58-60 cm de profundidad. Ese paquete completo se fabrica y entrega en un plazo de producción de 45-60 días si el diseño está congelado y las muestras firmadas. Si usted necesita abrir antes de esa fecha, la decisión de compra cambia: conviene elegir acabados y perfiles de catálogo en lugar de desarrollo nuevo. En mi experiencia con proyectos de más de 100 habitaciones, la diferencia entre una apertura a tiempo y un retraso de dos meses casi nunca está en el diseño, sino en la fecha en que se cierran las especificaciones y se aprueban las muestras de acabado.</p>
           <p>Esta guía recoge lo que aplicamos en proyectos hoteleros reales: qué medir antes de dibujar, qué materiales resisten cinco años de rotación alta, qué ensayos exigir al fabricante y cómo comparar presupuestos sin comparar peras con manzanas. Guangdong Hongye Furniture Group Co., Ltd. es una fábrica fundada en 1996, con más de 300.000 m² de planta, más de 1.000 trabajadores cualificados y más de 1.000 proyectos entregados en más de 50 países, incluidos Latinoamérica, Oriente Medio y Europa. Trabajamos con más de 47 marcas hoteleras internacionales como referencia de estándar de producto, no como identificación de cliente.</p>
         </div>

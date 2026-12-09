@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Educación · Laboratorios &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para laboratorio STEM: mesas, campana de extracción y diseño flexible</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Un laboratorio STEM no se resuelve con mobiliario de aula con otro acabado: funciona como un sistema de contención química en el que además se sientan estudiantes. Todo lo que importa se deriva de tres preguntas que el pliego debe responder antes de pedir un solo armario: qué químicos se usarán, hacia dónde van los vapores y quién tendrá que reordenar el aula el próximo septiembre sin llamar al fontanero. Para K-12 y educación superior la respuesta es la misma lista de cinco grupos y los mismos números, aplicados con distinta intensidad: 24-30 puestos en secundaria y 16-24 más anchos en aulas universitarias, encimeras epóxicas de 25 mm donde se hace química y campanas de 80-100 fpm de velocidad frontal, verificadas con un ensayo de contención ANSI/ASHRAE 110-2016 antes de que entre el primer grupo.</p>
           <p>En esta guía encontrará qué contiene un paquete completo, cómo se comparan los materiales de superficie en resistencia química y coste, qué números de ventilación hay que cumplir para pasar inspección y en qué orden debe emitirse la compra para no pagar dos veces los servicios. Hongye Furniture Group fabrica mobiliario de laboratorio, encimeras epóxicas y cerramientos de campana con referencias SEFA, con una ventaja de coste del 30-50 % y un plazo de producción de 45-60 días.</p>
         </div>

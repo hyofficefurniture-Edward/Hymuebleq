@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "Mobiliario de laboratorio escolar: encimeras, servicios y resistencia química",
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario educativo &middot; Laboratorios &middot; Publicada el 25 de noviembre de 2026</p>
           <h1>Mobiliario de laboratorio escolar: encimeras, servicios y resistencia química</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-25">Publicado el 25 de noviembre de 2026</time>
+          </p>
           <p>El mobiliario de laboratorio escolar se especifica en tres capas que se condicionan entre sí: la encimera, los servicios por puesto y la verificación química. Una mesa de laboratorio escolar con buena encimera pero sin desagüe registrable obliga a levantar el tablero en la primera avería.</p>
           <p>La respuesta corta: la encimera se elige por el reactivo dominante del curso, no por catálogo, y el puesto se define por su dotación de agua, gas y electricidad, no por el mueble. Este artículo ordena las tres capas con tablas de especificación FF&E utilizables directamente en el pliego.</p>
         </div>

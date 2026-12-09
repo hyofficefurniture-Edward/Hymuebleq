@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Oficinas · Planificación &middot; {publicationDateLabel}</p>
           <h1>Metros cuadrados por puesto de trabajo: guía de planificación de oficinas</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-03">Publicado el 3 de octubre de 2026</time>
+          </p>
           <p>Un puesto de trabajo en oficina abierta ocupa, como referencia de planificación, entre 6 y 8 m²; si se suman las salas de reunión, las zonas de apoyo y los pasillos, la superficie sube a 8-12 m² por persona. Estamos ante valores empíricos, no ante una cifra normativa única: cambian según el sector, las exigencias del país y la densidad que la empresa decida asumir. Lo que sí es medible es la base técnica. La norma EN 527-2:2016 fija la altura de trabajo de un escritorio entre 72 y 75 cm y una profundidad mínima de 80 cm; los modelos bench en fila manejan anchos de módulo de 120, 140 o 160 cm. A esto se suman los anchos de circulación —120 cm en pasillo principal y 90 cm en secundario— y una distancia libre de al menos 120 cm entre dos puestos enfrentados de un bench, contando el fondo de la silla y el paso.</p>
           <p>Esta guía reúne cómo se traduce todo eso en un layout comprable: qué tipo de oficina elegir, cómo calcular los metros cuadrados, qué normas exige la administración de su país y cómo cerrar el proyecto con un proveedor que entregue e instale. Guangdong Hongye Furniture Group Co., Ltd. es una fábrica fundada en 1996, con más de 300.000 m² de planta, más de 1.000 trabajadores cualificados y más de 1.000 proyectos entregados en más de 50 países, incluidos Latinoamérica, Oriente Medio y Europa. Trabajamos con más de 47 marcas hoteleras internacionales como referencia de estándar de producto, no como identificación de cliente, y aplicamos ese mismo criterio a los proyectos de oficina.</p>
         </div>

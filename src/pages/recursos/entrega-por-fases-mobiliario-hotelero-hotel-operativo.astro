@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: pageTitle,
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario hotelero &middot; Instalación &middot; Publicada el 17 de noviembre de 2026</p>
           <h1>Mobiliario hotelero por fases: ventanas de instalación y acopio en hotel operativo</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-17">Publicado el 17 de noviembre de 2026</time>
+          </p>
           <p>Una renovación por alas se decide en dos planos distintos. El primero es el del proyecto: qué se cambia, con qué especificación y con qué presupuesto. El segundo es el de la operación: cuántas habitaciones puede dejar fuera de servicio el hotel cada mes sin perder ingresos. La entrega por fases vive en ese segundo plano, y casi todos los problemas de una instalación en hotel operativo nacen de planificarla con la lógica del primero.</p>
           <p>La conclusión es incómoda pero útil: el plan se diseña desde la ventana de instalación hacia atrás, no desde el contenedor hacia adelante. Quien fija primero las fechas de fábrica y luego busca hueco en el hotel termina pagando almacén, horas extra y retrabajos.</p>
         </div>

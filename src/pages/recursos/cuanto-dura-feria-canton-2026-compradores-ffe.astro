@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Feria de Cantón · Compras FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Cuánto dura la Feria de Cantón y cómo planificar los días de un equipo de compras FF&amp;E</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-11">Publicado el 11 de octubre de 2026</time>
+          </p>
           <p>Cuánto dura la Feria de Cantón es la primera pregunta que se hace un equipo de compras FF&amp;E cuando empieza a planificar el desplazamiento, porque de esa respuesta dependen los días que hay que reservar, las personas que se desplazan y lo que se puede cerrar en una sola estancia en Guangzhou. La respuesta útil para comprar no es la duración total del certamen, sino la duración de la fase que corresponde al producto: la feria se reparte en tres periodos a lo largo de tres semanas, y cada comprador asiste solo al que le corresponde.</p>
           <p>Esta guía convierte esa pregunta en un plan de viaje para un proyecto FF&amp;E: cuántos días necesita un comprador de mobiliario de proyecto, cómo repartir las fases, cómo llegar desde el aeropuerto, dónde alojarse y cómo integrar la visita a fábrica en el mismo desplazamiento. Como referencia de escala, la 139.ª edición recibió a 314.000 compradores internacionales de 220 países y regiones (web oficial de la Feria de Importación y Exportación de China, 2026), y una parte de esas compras es mobiliario de proyecto que después viaja embalado por mar.</p>
           <p>Detrás de este criterio está Hongye Furniture Group, fábrica fundada en 1996 con más de 300.000 m² de planta, más de 1.000 trabajadores y más de 1.000 proyectos entregados en más de 50 países, que sirve a más de 47 marcas hoteleras internacionales y suma ocho certificaciones internacionales entre las que figuran ISO 9001, ISO 14001, BIFMA, GREENGUARD Gold, SGS, CE, CARB P2 y FSC. Produce en Heshan (Jiangmen, Guangdong) con un plazo de producción de 30-45 días desde la muestra aprobada y expone en la 140.ª Feria de Cantón.</p>

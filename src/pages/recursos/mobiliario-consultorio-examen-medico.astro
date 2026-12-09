@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Salud · Consultorios &middot; {publicationDateLabel}</p>
           <h1>Mobiliario de Consultorio de Examen: Distribución, Control de Infecciones y Guía de Especificación</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>El mobiliario de consultorio de examen cubre la camilla, el taburete del clínico, la superficie de trabajo, el lavabo, las sillas del paciente y el almacenaje de la sala de exploración de un consultorio ambulatorio o un departamento de consulta externa de hospital. Se especifica distinto al mobiliario de oficina o de sala de espera porque cada superficie debe resistir la desinfección terminal diaria con químicos de grado hospitalario y apoyar el flujo clínico: examen, documentación, conversación y procedimiento menor.</p>
           <p>Un consultorio mal especificado falla de dos maneras: los materiales absorbentes (madera abierta, tapicería de tela, tablero con cantos crudos) se degradan con la desinfección y albergan patógenos, o el mobiliario correcto está mal distribuido y el clínico camina metros de más en cada paciente. Esta guía desglosa la huella y las zonas, la camilla como ancla, los materiales que pasan la desinfección diaria, la privacidad y los benchmarks de costo por consultorio.</p>
         </div>

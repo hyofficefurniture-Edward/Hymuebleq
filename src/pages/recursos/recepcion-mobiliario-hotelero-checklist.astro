@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: pageTitle,
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario hotelero &middot; Proyectos &middot; Publicada el 14 de noviembre de 2026</p>
           <h1>Recepción de mobiliario hotelero: qué revisar antes de firmar el acta</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-11-14">Publicado el 14 de noviembre de 2026</time>
+          </p>
           <p>La recepción es el momento en que un proyecto de mobiliario deja de ser una promesa de fábrica y se convierte en inventario del hotel. Todo lo que no se detecte en esas horas se convierte después en una discusión sobre responsabilidades, en una habitación fuera de servicio o en una factura adicional de montaje. En 1.000+ proyectos acompañados desde 1996, la diferencia entre una apertura tranquila y una semana de retrasos casi nunca está en la calidad del mueble: está en si alguien revisó con método antes de firmar.</p>
           <p>Esta guía describe el orden de revisión que usamos en obra cuando llega un contenedor con mobiliario de habitaciones, baños, pasillos y áreas comunes. No es una lista para imprimir y marcar sin pensar; es una secuencia con criterio, pensada para que el acta refleje lo que realmente se recibió y para que la lista de pendientes tenga dueño y fecha.</p>
           <p>El orden importa porque la recepción se hace con el reloj en contra. El camión cobra estadía, la cuadrilla espera instrucciones y el hotel quiere ver su planta terminada. Con una secuencia acordada, esas presiones se convierten en rutina; sin ella, se convierten en firmas apresuradas.</p>

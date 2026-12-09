@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Hogar · Interiores a medida &middot; {publicationDateLabel}</p>
           <h1>Vestidor a medida en villas de lujo: reglas de diseño, materiales, ventilación e iluminación</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Si solo recuerda una cifra de este artículo, que sea 90 cm: el ancho libre mínimo para un vestidor a medida de un solo usuario. La mayoría de los problemas que aparecen en villas no vienen del acabado ni del herraje, sino de una habitación dimensionada antes de dibujar los armarios. Con 90 cm usted puede estar de pie y revisar la ropa sin girar el cuerpo; en cuanto un cajón abre hacia el pasillo, ese ancho se pierde, y por eso el cajonero va frente a la entrada o bajo una cómoda. Después vienen las alturas: barra de ropa larga a 168-173 cm del piso, barras de ropa corta a 107-112 cm y a 213 cm en configuración doble, estantes de 30-36 cm de profundidad. La ventilación de un vestidor cerrado la especificamos en 4-6 renovaciones de aire por hora (ACH) y la iluminación de vestidor, en 3000-3500K con CRI 90 o superior.</p>
           <p>El orden de decisión de este artículo es el que usamos en obra: circulación, materiales, ventilación y luz. Son las cuatro partidas que definen si el cuarto sigue funcionando dentro de diez años, y también las más caras de corregir cuando el mueble ya está fabricado. Detrás de las recomendaciones está Fenmi Casa, la marca residencial de Guangdong Hongye Furniture Group Co., Ltd., fundada en 1996, con más de 300.000 m² de planta y más de 1.000 proyectos entregados en más de 50 países.</p>
         </div>

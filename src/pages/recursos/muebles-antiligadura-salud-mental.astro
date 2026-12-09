@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Salud · Seguridad del paciente &middot; {publicationDateLabel}</p>
           <h1>Muebles antiligadura para salud mental: diseño, ensayos y especificación por sala</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>Los muebles antiligadura —llamados ligature-resistant o anti-ligature en los pliegos en inglés— son piezas diseñadas para que no exista ningún punto donde un cordón, una sábana o una prenda puedan formar un lazo con anclaje sostenible. En la práctica eso se traduce en cifras: ningún hueco superior a 3 mm en puntos de pinzamiento, ningún gancho, perilla o cabeza de tornillo expuesta, perfiles inclinados o achaflanados en lugar de bordes horizontales, y herrajes que fallan estructuralmente muy por encima de la carga prevista. En una habitación general un sillón falla si se rompe. En una unidad psiquiátrica falla si tiene un hueco de 25 mm entre el brazo y el bastidor del asiento. Materiales, herrajes, ensayos y sobrecoste se derivan de esa única restricción.</p>
           <p>Esta guía reúne el marco normativo, los números de ensayo, las especificaciones de material y una tabla de especificación sala por sala que puede adjuntar a su cronograma de FF&amp;E. La firma un equipo que fabrica mobiliario contract desde 1996 y opera más de 300.000 m² de planta con más de 1.000 trabajadores cualificados.</p>
         </div>

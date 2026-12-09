@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Interiores · Piedra sinterizada &middot; {publicationDateLabel}</p>
           <h1>Encimeras de piedra sinterizada: ventajas, rendimiento y mantenimiento</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>La piedra sinterizada responde a la pregunta que más escuchamos en proyectos residenciales y de hostelería: ¿qué material aguanta años de uso intenso sin perder el aspecto del primer día? Se trata de una superficie fabricada con minerales naturales —arcillas, feldespato, sílice y pigmentos— prensados a alta presión y horneados a más de 1.200 °C, imitando el proceso geológico que forma la roca natural pero en cuestión de horas. El resultado es una lámina con absorción de agua inferior al 0,1 %, resistencia directa a ollas calientes y una dureza que resiste la rayadura del cuchillo sin pedirle sellados periódicos. A diferencia del cuarzo, no sufre con el calor; a diferencia del mármol, no absorbe vino, café ni aceite. En esta guía le explico qué esperar de las encimeras de piedra sinterizada, dónde tienen sentido, cuándo conviene otra opción y cómo cuidarlas para que duren décadas.</p>
           <p>Preparé este contenido a partir de lo que veo en fábrica y en proyectos reales, porque no todo lo que luce en un catálogo sobrevive a un servicio de catering o a una familia con tres niños. En las siguientes secciones encontrará tablas comparativas, precios orientativos en USD y una rutina de limpieza de dos minutos. Y si su proyecto va más allá de una cocina doméstica, sepa que Guangdong Hongye Furniture Group Co., Ltd. —fundada en 1996, con más de 300.000 m² de planta y más de 1.000 trabajadores cualificados— integra encimeras y mobiliario a medida en más de 1.000 proyectos en más de 50 países.</p>
         </div>

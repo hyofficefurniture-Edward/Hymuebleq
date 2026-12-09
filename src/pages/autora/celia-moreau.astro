@@ -1,0 +1,151 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { celia } from "../../data/authors";
+
+const canonicalPath = "https://hymueble.com/autora/celia-moreau/";
+const pageTitle = "Celia Moreau | Planificadora de Espacios Interiores — Hymueble";
+const pageDescription =
+  "Perfil de Celia Moreau, Planificadora de Espacios Interiores en Hongye Furniture Group: especialización en FF&E hotelero, mobiliario escolar y planificación de espacios.";
+
+const profileJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  mainEntity: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: celia.name,
+    jobTitle: "Planificadora de Espacios Interiores",
+    description: celia.bio,
+    url: canonicalPath,
+    worksFor: {
+      "@type": "Organization",
+      name: "Hongye Furniture Group",
+      url: "https://hymueble.com/",
+    },
+    knowsAbout: celia.knowsAbout,
+    knowsLanguage: ["es", "fr"],
+    sameAs: [`https://${celia.linkedin}`],
+  },
+};
+
+const recent = [
+  { href: "/recursos/camas-de-hospital-altura-barandillas/", title: "Camas de hospital: altura, barandillas y espacio de giro", tag: "Salud" },
+  { href: "/recursos/almacenamiento-aula-escolar-casilleros-2026/", title: "Almacenamiento de aula escolar: casilleros y estanterías K-12", tag: "Educación" },
+  { href: "/recursos/casegoods-muebles-sueltos-hotel/", title: "Casegoods y muebles sueltos en habitaciones de hotel", tag: "Hotelería" },
+  { href: "/recursos/costo-muebles-hotel-por-habitacion-2026-guia/", title: "Costo de muebles de hotel por habitación en 2026", tag: "Presupuesto" },
+  { href: "/recursos/como-elegir-sofa-salon/", title: "Cómo elegir un sofá de salón para uso contract", tag: "Residencial" },
+  { href: "/recursos/certificacion-bifma-guia-comprador-2026-guia/", title: "Certificación BIFMA: guía para el comprador", tag: "Normativa" },
+];
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={canonicalPath}
+  type="website"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(profileJsonLd)}></script>
+
+  <section class="section author-hero">
+    <div class="container author-hero__grid">
+      <div class="author-hero__mark" aria-hidden="true">CM</div>
+      <div>
+        <p class="eyebrow">Autora &middot; Hymueble</p>
+        <h1>Celia Moreau</h1>
+        <p class="author-hero__role">Planificadora de Espacios Interiores | Especialista en Hostelería y Educación &middot; Hongye Furniture Group</p>
+        <p class="author-hero__bio">{celia.bio}</p>
+        <p class="author-hero__links">
+          <a href={`https://${celia.linkedin}`} rel="me nofollow noopener" target="_blank">LinkedIn</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="/recursos/">Todas las guías</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="/contacto/">Hablar con el equipo</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Áreas de especialización</h2>
+      <ul class="author-expertise">
+        {celia.knowsAbout.map((k) => <li>{k}</li>)}
+      </ul>
+
+      <h2>Publicaciones recientes</h2>
+      <ul class="author-posts">
+        {recent.map((p) => (
+          <li>
+            <a href={p.href}>{p.title}</a>
+            <span class="author-posts__tag">{p.tag}</span>
+          </li>
+        ))}
+      </ul>
+
+      <p class="author-note">
+        Todas las guías se revisan con el equipo editorial de Hongye Furniture Group antes de su publicación.
+        Las cifras de proyecto y certificación se confirman contra el expediente de cada proyecto.
+      </p>
+    </div>
+  </section>
+
+  <style>
+    .author-hero { background: var(--bg, #f8f7f4); border-bottom: 1px solid var(--line, #e7e2d9); }
+    .author-hero__grid {
+      display: flex;
+      gap: clamp(20px, 3vw, 40px);
+      align-items: flex-start;
+    }
+    .author-hero__mark {
+      flex: 0 0 auto;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--ink-deep, #101820);
+      color: var(--gold-light, #f1d6aa);
+      font-size: 30px;
+      letter-spacing: .06em;
+      font-weight: 600;
+    }
+    .author-hero h1 { margin: 6px 0 8px; }
+    .author-hero__role { color: var(--muted-strong, #4a5561); font-size: 15px; margin: 0 0 14px; }
+    .author-hero__bio { max-width: 720px; line-height: 1.75; margin: 0 0 16px; }
+    .author-hero__links { font-size: 14px; color: var(--muted, #65717c); }
+    .author-hero__links a { color: var(--cta-dark, #987848); text-decoration: none; }
+    .author-hero__links a:hover { text-decoration: underline; }
+    .author-hero__links span { margin: 0 8px; }
+    .author-expertise {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 36px;
+    }
+    .author-expertise li {
+      border: 1px solid var(--line, #e7e2d9);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13.5px;
+      color: var(--muted-strong, #4a5561);
+    }
+    .author-posts { list-style: none; padding: 0; margin: 0 0 32px; }
+    .author-posts li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line, #e7e2d9);
+    }
+    .author-posts a { color: var(--title, #121a22); text-decoration: none; font-weight: 500; }
+    .author-posts a:hover { color: var(--cta-dark, #987848); }
+    .author-posts__tag { flex: 0 0 auto; font-size: 12px; color: var(--muted, #65717c); text-transform: uppercase; letter-spacing: .08em; }
+    .author-note { max-width: 720px; font-size: 13.5px; color: var(--muted, #65717c); line-height: 1.7; }
+    @media (max-width: 640px) {
+      .author-hero__grid { flex-direction: column; }
+      .author-hero__mark { width: 72px; height: 72px; font-size: 22px; }
+      .author-posts li { flex-direction: column; gap: 4px; }
+    }
+  </style>
+</BaseLayout>

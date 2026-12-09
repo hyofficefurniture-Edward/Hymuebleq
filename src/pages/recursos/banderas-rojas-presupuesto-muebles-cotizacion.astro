@@ -48,9 +48,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -93,6 +96,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía de compra &middot; {publicationDateLabel}</p>
           <h1>5 señales de alerta en un presupuesto de muebles a medida</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>Una cotización es un documento legal, no un argumento de venta. En los registros de proyecto, el 60-70 % de las disputas de compra se originan en líneas de especificación vagas —no en fallos de calidad de la fábrica. Esta es la checklist que un comprador profesional ejecuta antes de firmar cualquier orden de compra.</p>
         </div>
         <figure class="resource-hero-media">

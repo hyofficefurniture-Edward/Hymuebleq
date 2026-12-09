@@ -34,9 +34,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -81,6 +84,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Cumplimiento · Reino Unido &middot; {publicationDateLabel}</p>
           <h1>BS 5852: Pruebas de Tapicería Ignífuga para Proyectos Hoteleros del Reino Unido</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-16">Publicado el 16 de septiembre de 2026</time>
+          </p>
           <p>La BS 5852 es la norma británica que evalúa la resistencia a la ignición de asientos y mobiliario tapizado, desde una silla de comedor hasta un sofá de lobby. Lo que la hace distinta de otras normas de inflamabilidad es que prueba el artículo terminado — tela, espuma, entretela e interliner ensamblados — y no solo los componentes por separado. Un tejido ignífugo sobre una espuma no ignífuga puede fallar la prueba; por eso la norma exige probar la construcción completa.</p>
           <p>Para proyectos hoteleros en el Reino Unido, la BS 5852 se combina con la BS 7176, que clasifica el riesgo del entorno (bajo, medio, alto) y define qué fuentes de ignición debe superar cada mueble. Esta guía desglosa qué hace la prueba, la diferencia entre BS 5852 y BS 7176, qué significa para importar desde Asia y la lista de documentos que debe pedir al fabricante antes de ordenar.</p>
         </div>

@@ -33,9 +33,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -80,6 +83,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario contract · Contrato FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Contrato de FF&amp;E: cómo convertir lo hablado en la Feria de Cantón en cláusulas exigibles</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-10-29">Publicado el 29 de octubre de 2026</time>
+          </p>
           <p>El contrato de FF&amp;E es el documento que convierte lo conversado en un estand de la Feria de Cantón en obligaciones exigibles: qué se fabrica, según qué documentos, cuándo se entrega, cuánto se paga en cada hito y qué ocurre si algo falla. La 140.ª edición celebró su segunda fase, dedicada a la calidad del hogar y al mobiliario, del 23 al 27 de octubre, y entre el 28 y el 30 de octubre el recinto de Guangzhou entra en cambio de exposición antes de la tercera fase, del 31 de octubre al 4 de noviembre (Ministerio de Comercio de China, 2026). Para el comprador, esta ventana de regreso a la oficina es el momento exacto de redactar, mientras las condiciones siguen frescas y la fábrica aún tiene margen para reservar línea de producción.</p>
           <p>Esta guía recorre las cláusulas que un responsable de compras de hotel, oficina, hospital o escuela, un contratista general o un estudio de interiorismo debería fijar por escrito: definición del objeto y de sus anexos, hitos de pago y moneda, documentación técnica que prevalece, plazo de producción y consecuencias del retraso, aceptación de calidad con entrega de certificados, y condiciones de entrega, garantía y resolución de conflictos. Los ejemplos provienen de proyectos reales del grupo y del calendario oficial de la feria.</p>
         </div>

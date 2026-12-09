@@ -36,9 +36,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -83,6 +86,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Proyectos hoteleros · FF&amp;E &middot; {publicationDateLabel}</p>
           <h1>Mobiliario hotelero: guía de compra para proyectos FF&amp;E en Latinoamérica</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-18">Publicado el 18 de septiembre de 2026</time>
+          </p>
           <p>Comprar mobiliario hotelero para un proyecto nuevo o de renovación se resume en tres decisiones: qué categorías FF&amp;E necesita, qué nivel de resistencia contract exige cada espacio y en qué momento del calendario de obra debe cerrar cada pedido. Un hotel de 120 habitaciones mueve habitualmente entre 8.000 y 15.000 USD de FF&amp;E por habitación, y entre un 55 % y un 70 % de esa cifra corresponde a muebles: camas, escritorios, sillones, mesas de lobby y mobiliario de restaurante. Si se equivoca en el orden de compra, pierde 30-90 días de apertura; si se equivoca en la calidad, pierde la operación. Esta guía le muestra cómo hacerlo bien las dos veces.</p>
           <p>He acompañado proyectos de FF&amp;E en América Latina, Oriente Medio y el sudeste asiático, y el patrón se repite: quien planifica la compra de mobiliario en la fase de anteproyecto gasta entre un 15 % y un 25 % menos que quien la deja para después de la obra civil. En Hongye Furniture Group —fundada en 1996, con más de 300.000 m² de planta y más de 1.000 trabajadores cualificados— hemos visto más de 1.000 proyectos y más de 47 marcas hoteleras internacionales pasar por nuestras líneas de producción. Lo que sigue es la versión condensada de lo que aprendimos en el camino, con números concretos y sin maquillaje.</p>
         </div>

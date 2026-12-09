@@ -35,9 +35,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -82,6 +85,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Salud · Control de infecciones &middot; {publicationDateLabel}</p>
           <h1>Mobiliario para sala de espera hospitalaria: guía de control de infecciones</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-17">Publicado el 17 de septiembre de 2026</time>
+          </p>
           <p>Una butaca de sala de espera se desinfecta varias veces más al día que cualquier sillón de un vestíbulo de hotel, y decenas de pacientes la tocan en cada turno. Ese dato sencillo lo condiciona todo: la tela, la costura, la densidad de la espuma, el herraje e incluso el perfil de la pata. La especificación de mobiliario para sala de espera hospitalaria empieza, por tanto, en el material. Si la superficie se elige mal, el tapizado se agrieta, absorbe fluidos y deja de poder limpiarse; en lugar de ocho años de servicio, el conjunto termina reemplazado en dieciocho meses. Si se especifica bien —tela antimicrobiana en zonas de bajo riesgo, vinilo apto para lejía en la espera general y poliuretano integral en urgencias y salud conductual— la misma inversión rinde durante toda la vida útil del centro.</p>
           <p>En esta guía explico, con el lenguaje de quien licita FF&amp;E hospitalario, cómo comparar los tres materiales dominantes, cómo leer los informes de resistencia química que debe exigir al proveedor y cómo integrar el mobiliario en el ICRA (Infection Control Risk Assessment). Hongye Furniture Group, fundada en 1996, fabrica asientos sanitarios con certificación BIFMA, GREENGUARD Gold, FSC y CE en un campus de más de 300.000 m² en Guangdong, con más de 1.000 trabajadores cualificados y proyectos entregados en más de 50 países. Todo lo que sigue aplica igual si compra diez butacas o un paquete completo de 200 puestos.</p>
         </div>

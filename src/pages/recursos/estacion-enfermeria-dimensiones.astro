@@ -26,7 +26,14 @@ const articleJsonLd = {
   "@type": "Article",
   headline: "Estación de enfermería: dimensiones, alturas y flujo de trabajo",
   description: pageDescription,
-  author: { "@type": "Organization", name: "Hymueble", url: "https://hymueble.com/" },
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
   publisher: {
     "@type": "Organization",
     name: "Hymueble",
@@ -67,6 +74,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Mobiliario hospitalario &middot; Salud &middot; Publicada el 3 de diciembre de 2026</p>
           <h1>Estación de enfermería: dimensiones, alturas y flujo de trabajo</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-03">Publicado el 3 de diciembre de 2026</time>
+          </p>
           <p>Una estación de enfermería bien dimensionada responde a tres cifras: encimera de 105–115 cm de altura de trabajo de pie, pasillo de 120–150 cm y una franja rebajada de 85–90 cm accesible desde silla de ruedas. Con esas tres medidas el personal registra datos, prepara medicación y atiende pacientes sin fricciones de circulación.</p>
           <p>Esta guía traduce esas dimensiones al lenguaje del pliego FF&E, para que arquitecto, distribuidor y fabricante firmen los mismos números.</p>
         </div>

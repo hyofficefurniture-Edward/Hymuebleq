@@ -32,9 +32,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -77,6 +80,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía B2B · Educación Superior 2026 &middot; {publicationDateLabel}</p>
           <h1>Mobiliario de Dormitorios Universitarios: Especificaciones, Medidas y Durabilidad para Residencias (2026)</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-09-01">Publicado el 1 de septiembre de 2026</time>
+          </p>
           <p>El mobiliario de dormitorios universitarios es una categoría especializada de mobiliario contract — camas (típicamente twin XL o full), escritorios, armarios/vestidores, estanterías y asientos — diseñada para residencias de alta densidad: debe ser lo bastante durable para años de uso estudiantil, lo bastante eficiente en espacio para habitaciones de 12×14 pies, lo bastante segura para cumplir estándares de responsabilidad del campus y lo bastante reparable para que el campus repare en lugar de reemplazar entre cohortes.</p>
           <p>A diferencia del mobiliario residencial, se especifica para sobrevivir 3-4 generaciones de estudiantes (10-12 años) con pruebas estructurales documentadas, no al ciclo estético de un propietario. Un campus con 5,000 camas rota más de 1,250 estudiantes al año (una rotación anual del 25% es habitual); cada rotación es una prueba de estrés, y por eso los campus compran mobiliario diseñado para la rotación institucional.</p>
         </div>

@@ -47,9 +47,12 @@ const articleJsonLd = {
   headline: pageTitle,
   description: pageDescription,
   author: {
-    "@type": "Organization",
-    name: "Hymueble",
-    url: "https://hymueble.com/",
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
   },
   publisher: {
     "@type": "Organization",
@@ -92,6 +95,11 @@ const faqJsonLd = {
         <div class="resource-hero-copy">
           <p class="eyebrow">Guía de compras &middot; {publicationDateLabel}</p>
           <h1>Compra de FF&E: las 7 etapas que separan un proyecto fluido de una crisis de apertura</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-08-28">Publicado el 28 de agosto de 2026</time>
+          </p>
           <p><strong>La compra de FF&E es el abastecimiento, la especificación, la compra, la entrega y la instalación de muebles, herrajes y equipamiento de un hotel.</strong> Un inmueble de 150 habitaciones suele manejar un presupuesto de <strong>$2.5-6 millones</strong> y una ventana de <strong>16-40 semanas</strong> entre el congelamiento del diseño y la apertura.</p>
         </div>
         <figure class="resource-hero-media">
