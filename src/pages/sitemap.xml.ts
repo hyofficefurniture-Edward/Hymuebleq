@@ -15,6 +15,8 @@ const staticPaths = [
 
   "/recursos/camas-de-hospital-altura-barandillas/",
 
+  "/recursos/proceso-compra-mobiliario-hoteles/",
+
   "/productos-oficina/silla-direccion-hyfk-a2218/",
 
   "/",
