@@ -1,0 +1,275 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Cómo comparar cotizaciones de mobiliario contract: partidas, plazos y criterios";
+const pageDescription = "Compare cotizaciones de mobiliario contract con un método: desglose partidas, normalice plazos y calcule el coste por ciclo de uso antes de firmar el pedido.";
+const keywords = ["comparar cotizaciones mobiliario contract", "cotizaciones de mobiliario contract", "desglose de partidas FF&E", "coste por ciclo de uso", "normalizar plazos cotización"];
+const canonicalPath = "https://hymueble.com/recursos/comparar-cotizaciones-mobiliario-contract/";
+const ogTitle = "Comparar cotizaciones de mobiliario contract: partidas y coste real";
+const ogDescription = "Desglose de tablero, herrajes, acabado y montaje, plazos sobre una base común y coste por ciclo de uso: tres pasos para decidir entre ofertas de mobiliario contract.";
+const pageImage = "/images/esp369-hero.webp";
+const datePublished = "2026-12-12";
+const dateModified = "2026-12-12";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Qué es una cotización de mobiliario contract comparable?", answer: "Es la que desglosa tablero, herraje, acabado y montaje con unidad, cantidad y referencia técnica, y declara los plazos desde una fecha de partida común. Sin esos datos, dos totales parecidos pueden esconder alcances distintos y la decisión se toma sobre la impresión de la oferta, no sobre el proyecto." },
+  { question: "¿Por qué el precio total engaña al comparar ofertas?", answer: "Porque el total mezcla partidas con calidades, alcances y frecuencias de uso diferentes. Un proveedor puede incluir el montaje y otro dejarlo fuera, o cambiar el acabado de referencia sin cambiar el código de producto. Solo el desglose permite ver esas decisiones antes de firmar." },
+  { question: "¿Qué partidas suelen quedar fuera de una oferta?", answer: "Con más frecuencia, la fijación a obra, la nivelación, la retirada de embalaje y el sellado de cantos. También aparecen exclusiones en el acabado, cuando se cotiza un tono distinto del de la muestra. Conviene pedir una lista corta de inclusiones y exclusiones y tacharla en las tres ofertas a la vez." },
+  { question: "¿Cómo se igualan los plazos de tres proveedores?", answer: "Se llevan los tres a la aprobación del plano de taller como fecha de partida y se separan producción, transporte e instalación. Como referencia habitual, la ventana de producción se sitúa en 45–60 días desde esa aprobación; la cifra se aplica igual a las tres ofertas antes de compararlas." },
+  { question: "¿Qué es el coste por ciclo de uso?", answer: "Es el coste declarado de una partida repartido entre su vida útil de referencia, en años o en ciclos según el componente. Sustituye el juicio por precio inicial por una medida comparable entre herrajes, tableros y acabados con frecuencias de uso diferentes, siempre que el dato de vida útil venga de la ficha." },
+  { question: "¿Debo pedir la misma especificación a todos los proveedores?", answer: "Sí. Si la especificación FF&E cambia entre ofertas, la comparativa mide interpretaciones y no decisiones. Conviene enviar la misma lista de partidas, el mismo acabado de referencia y el mismo régimen de uso, y marcar como pendiente cualquier casilla que el proveedor no conteste por escrito." },
+  { question: "¿Qué documentación acompaña a una comparativa de cotizaciones?", answer: "Un desglose por partidas, las fichas técnicas con la referencia exacta de tablero y herraje, el informe de ciclos del modelo ofertado, la muestra de acabado firmada y la fecha de partida acordada. Con esos papeles, el total se puede leer al final como consecuencia de las filas." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Cómo comparar cotizaciones de mobiliario contract: partidas, plazos y criterios",
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/images/esp369-hero.webp",
+  "https://hymueble.com/images/esp369-s2.webp",
+  "https://hymueble.com/images/esp369-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <meta property="og:title" content={ogTitle} />
+  <meta property="og:description" content={ogDescription} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Cotización FF&amp;E &middot; Costes &middot; Publicada el 12 de diciembre de 2026</p>
+          <h1>Cómo comparar cotizaciones de mobiliario contract: partidas, plazos y criterios</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-12">Publicado el 12 de diciembre de 2026</time>
+          </p>
+          <p>Comparar cotizaciones de mobiliario contract bien hechas no consiste en elegir la cifra más baja, sino en convertir tres documentos distintos en una sola base: mismas partidas, mismos plazos y mismo criterio de coste. Esta guía desglosa tablero, herraje, acabado y montaje, normaliza los plazos desde la aprobación de planos y explica cómo repartir el coste por ciclo de uso antes de firmar el pedido.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/images/esp369-hero.webp" alt="Dos cotizaciones de mobiliario contract abiertas sobre una mesa junto a muestras de tablero y herraje, comparativa de ofertas FF&E" width="1347" height="772" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>Dos ofertas solo son comparables cuando partidas, plazos y acabados de referencia se escriben sobre la misma base.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Key Takeaways</h2>
+        <ul class="keypoints-list">
+          <li>Comparar cotizaciones de mobiliario contract exige abrir cada oferta en partidas —tablero, herraje, acabado y montaje— antes de leer el total.</li>
+          <li>Dos totales parecidos dejan de ser comparables en cuanto un proveedor incluye el montaje y otro lo cotiza aparte o cambia el acabado de referencia.</li>
+          <li>Llevar las tres ofertas a una fecha de partida común —la aprobación del plano de taller— evita que una oferta con plazo corto gane por definir menos alcance.</li>
+          <li>El coste por ciclo de uso reparte cada partida entre su vida útil declarada y sustituye el juicio por precio inicial por una medida con criterio de proyecto.</li>
+          <li>Hecho diferencial de fábrica: en Hongye Furniture Group la cotización se entrega con el desglose abierto y cada herraje y acabado queda ligado a su referencia exacta.</li>
+          <li>Pedir tres ofertas sobre la misma especificación FF&amp;E es el único modo de que la comparativa mida decisiones y no interpretaciones.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué partidas debe desglosar una cotización de mobiliario contract?</h2>
+        <p>Una cotización de mobiliario contract comparable debe desglosar al menos cuatro partidas —tablero, herraje, acabado y montaje— con unidad, cantidad y referencia técnica por cada una. Sin ese desglose, dos totales parecidos pueden esconder alcances muy distintos y la decisión se toma sobre la hoja de oferta, no sobre el proyecto que hay que entregar.</p>
+        <p>El error aparece al pedir tres presupuestos con una lista escrita a mano. Un proveedor incluye la fijación a obra; otro la deja fuera; un tercero cambia el canto del tablero sin cambiar el código de producto. En la reunión los tres números se leen igual, pero en obra cada diferencia se convierte en una orden complementaria. Abrir la oferta por partidas permite ver esas decisiones antes de que estén cerradas.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Partida de la cotización</th><th>Dato que debe declararse</th><th>Efecto en la comparación</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Partida de la cotización">Tablero</td><td data-label="Dato que debe declararse">Construcción, espesor y sellado de cantos</td><td data-label="Efecto en la comparación">Define estabilidad y coste de la pieza</td></tr>
+          <tr><td data-label="Partida de la cotización">Herraje</td><td data-label="Dato que debe declararse">Fabricante, modelo y ciclos ensayados</td><td data-label="Efecto en la comparación">Permite comparar vida útil declarada</td></tr>
+          <tr><td data-label="Partida de la cotización">Acabado</td><td data-label="Dato que debe declararse">Referencia de chapa o laminado y número de manos</td><td data-label="Efecto en la comparación">Evita que se cotice un tono distinto</td></tr>
+          <tr><td data-label="Partida de la cotización">Montaje</td><td data-label="Dato que debe declararse">Alcance incluido y exclusiones escritas</td><td data-label="Efecto en la comparación">Impide que el total oculte trabajo posterior</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Cada línea de la tabla se traslada después a una matriz de columnas, una por proveedor. Cuando una casilla queda vacía, la oferta no se descarta: se marca como dato pendiente y se pide por escrito. Lo que no se contesta antes del pedido se contesta después, y entonces ya no es una comparación sino una negociación.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se comparan tablero y herrajes entre dos ofertas?</h2>
+        <p>Para comparar tablero y herrajes entre dos ofertas, se exige la misma referencia técnica: construcción y espesor del tablero, modelo exacto de bisagra o corredera y ciclos declarados. Con esos datos alineados, la diferencia deja de ser un adjetivo y pasa a ser una especificación verificable en la ficha y en la muestra.</p>
+        <p>El tablero se compara por construcción antes que por aspecto. Un derivado de capas cruzadas y una placa homogénea pueden recibir la misma chapa y comportarse distinto frente a la humedad. La <a href="https://www.apawood.org/" rel="noopener" target="_blank">Engineered Wood Association</a> describe esas familias y ayuda a traducir la diferencia a la ficha de cada partida. Lo relevante es que los tres proveedores coticen la misma familia y el mismo espesor.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp369-s2.webp" alt="Paneles de tablero y herrajes de mobiliario contract colocados sobre la mesa de comparación de una oferta, detalle de catálogo" width="1600" height="1084" loading="lazy" decoding="async" />
+          <figcaption>Tablero y herraje se comparan por referencia técnica: cambiar cualquiera de los dos cambia la partida, aunque el mueble parezca el mismo.</figcaption>
+        </figure>
+        <p>En el herraje ocurre algo parecido con los ciclos. La familia de normas <a href="https://www.bifma.org/page/StandardsShortDesc" rel="noopener" target="_blank">ANSI/BIFMA</a> es una referencia habitual para resistencia y durabilidad de componentes; conviene pedir el informe que corresponda al modelo exacto ofertado y comprobar que coincide con la muestra. Sin ese informe, dos bisagras con el mismo acabado solo se pueden comparar por el nombre que figura en la oferta, que es precisamente lo que menos dice de su comportamiento.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Dato a cotejar</th><th>Oferta A</th><th>Oferta B</th><th>Oferta C</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Dato a cotejar">Construcción del tablero</td><td data-label="Oferta A">Según ficha de cada proveedor</td><td data-label="Oferta B">Según ficha de cada proveedor</td><td data-label="Oferta C">Según ficha de cada proveedor</td></tr>
+          <tr><td data-label="Dato a cotejar">Espesor nominal declarado</td><td data-label="Oferta A">Dato de la partida</td><td data-label="Oferta B">Dato de la partida</td><td data-label="Oferta C">Dato de la partida</td></tr>
+          <tr><td data-label="Dato a cotejar">Modelo de herraje</td><td data-label="Oferta A">Referencia exacta</td><td data-label="Oferta B">Referencia exacta</td><td data-label="Oferta C">Referencia exacta</td></tr>
+          <tr><td data-label="Dato a cotejar">Ciclos con informe adjunto</td><td data-label="Oferta A">Sí o pendiente</td><td data-label="Oferta B">Sí o pendiente</td><td data-label="Oferta C">Sí o pendiente</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Por qué normalizar los plazos antes de comparar cotizaciones?</h2>
+        <p>Los plazos se normalizan llevando las tres ofertas a una fecha de partida común —la aprobación del plano de taller— y separando producción, transporte e instalación. Sin esa conversión, una oferta con plazo más corto puede estar simplemente cotizando menos alcance, y la comparativa acaba premiando al proveedor que define menos trabajo en lugar del que mejor responde al proyecto.</p>
+        <p>La fecha de partida es la primera línea que hay que escribir. Una oferta que cuenta desde la firma del contrato y otra desde la aprobación de planos no dicen lo mismo, aunque pongan la misma cifra. Conviene desdoblar la cifra en tres tramos —taller, ruta y obra—, porque cada uno depende de una variable distinta. Como referencia habitual, la ventana de producción se sitúa en 45–60 días desde la aprobación del plano de taller; esa referencia se aplica igual a las tres ofertas.</p>
+        <p>Las condiciones de entrega se leen con el mismo criterio. Los <a href="https://www.iccwbo.org/topics/incoterms-rules/" rel="noopener" target="_blank">Incoterms</a> delimitan qué tramo asume cada parte y evitan que un precio que parece completo esconda un tramo pendiente de asignar; la decisión sobre condiciones de pago pertenece al contrato, no a la tabla de partidas, y conviene remitirla a la página de referencia correspondiente antes que repetir cláusulas en la comparativa.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp369-s3.webp" alt="Cronograma de tres cotizaciones de mobiliario contract alineadas desde la aprobación de planos, con tallos separados para producción, transporte e instalación" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Los plazos solo se comparan si parten del mismo día y separan taller, ruta y obra; la cifra suelta no indica el alcance cotizado.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Tramo del plazo</th><th>Fecha de partida común</th><th>Dato que se exige</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Tramo del plazo">Producción</td><td data-label="Fecha de partida común">Aprobación del plano de taller</td><td data-label="Dato que se exige">Ventana declarada y supuestos</td></tr>
+          <tr><td data-label="Tramo del plazo">Transporte</td><td data-label="Fecha de partida común">Fin del tramo de producción</td><td data-label="Dato que se exige">Alcance según condición de entrega</td></tr>
+          <tr><td data-label="Tramo del plazo">Instalación</td><td data-label="Fecha de partida común">Llegada a obra</td><td data-label="Dato que se exige">Qué incluye y qué queda fuera</td></tr>
+          <tr><td data-label="Tramo del plazo">Condición de pago</td><td data-label="Fecha de partida común">Firma del pedido</td><td data-label="Dato que se exige">Remisión a la cláusula contractual</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Al alinear los tramos, una oferta con plazo aparentemente más largo puede resultar la más completa: incluye la instalación que las otras dos dejaron como opción. Normalizar no es pedir rapidez, sino que las tres cifras signifiquen lo mismo antes de decidir.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se calcula el coste por ciclo de uso de una partida?</h2>
+        <p>El coste por ciclo de uso se calcula repartiendo el coste de la partida entre su vida útil de referencia, en años o en ciclos según el componente. El resultado sustituye el precio inicial por una medida comparable entre herrajes, tableros y acabados con frecuencias distintas, y permite decidir antes de firmar el pedido.</p>
+        <p>La operación es sencilla de escribir y delicada de aplicar: coste de la partida dividido entre la vida útil declarada. Lo delicado está en esa vida útil, que debe venir de la ficha y no de una estimación. Un herraje se mide en ciclos; un acabado, en años bajo el régimen de limpieza previsto; un tablero, en la garantía declarada. Mezclar esas unidades convierte la comparativa en una impresión.</p>
+        <p>La frecuencia de uso corrige la lectura. En una oficina con rotación alta, el cajón y la puerta se accionan muchas veces al día y el herraje pesa más en el coste repartido que en el presupuesto inicial; en una sala de reuniones de uso ocasional, el mismo herraje apenas cambia el resultado. Por eso la comparativa se hace por partida y por zona del proyecto, no con un promedio general que diluya las diferencias.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp369-s4.webp" alt="Herraje de cajón accionado en un banco de ensayo junto a la ficha de ciclos de una cotización de mobiliario contract" width="1564" height="879" loading="lazy" decoding="async" />
+          <figcaption>La vida útil se toma de la ficha de la partida: repartir el coste entre ciclos declarados evita comparar frecuencias de uso distintas.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Partida</th><th>Unidad de vida útil</th><th>Dato que se pide</th><th>Uso en la comparativa</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Partida">Herraje</td><td data-label="Unidad de vida útil">Ciclos de accionamiento</td><td data-label="Dato que se pide">Informe del modelo exacto</td><td data-label="Uso en la comparativa">Coste repartido por frecuencia de uso</td></tr>
+          <tr><td data-label="Partida">Acabado</td><td data-label="Unidad de vida útil">Años de servicio</td><td data-label="Dato que se pide">Régimen de limpieza previsto</td><td data-label="Uso en la comparativa">Coste repartido por zona del proyecto</td></tr>
+          <tr><td data-label="Partida">Tablero</td><td data-label="Unidad de vida útil">Años de garantía</td><td data-label="Dato que se pide">Régimen de uso declarado</td><td data-label="Uso en la comparativa">Comparación entre fichas equivalentes</td></tr>
+          <tr><td data-label="Partida">Montaje</td><td data-label="Unidad de vida útil">Vida de la instalación</td><td data-label="Dato que se pide">Alcance incluido</td><td data-label="Uso en la comparativa">Ajuste del coste total de la partida</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>El coste por ciclo no elimina el presupuesto: lo ordena. Una partida con coste inicial más alto puede quedar por debajo de otra si se reparte entre una vida útil mayor, y esa es la información que el total no muestra. La decisión sigue siendo comercial, pero se toma con las mismas reglas para las tres ofertas.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué incluyen acabado y montaje en la comparativa de ofertas?</h2>
+        <p>En la comparativa, acabado y montaje se tratan como partidas con alcance escrito: el acabado se identifica por referencia de chapa, laminado o barniz y el montaje por lo que incluye —descarga, fijación y nivelación—. Lo que no se escribe en esas dos líneas se acabará pagando fuera de la oferta.</p>
+        <p>El acabado se compara por referencia y por proceso. Un laminado, una chapa y un barniz curado responden distinto al frote y a la limpieza, y cada uno exige una muestra física firmada que quede en el expediente. Cuando el proyecto exige control de emisiones en interiores, una referencia verificable como <a href="https://www.greenguard.org/" rel="noopener" target="_blank">GREENGUARD</a> ayuda a pedir el dato sin convertir la comparativa en una revisión de certificados ajena al alcance del comité. La familia <a href="https://www.iso.org/standard/62085.html" rel="noopener" target="_blank">ISO 9001</a>, por su parte, describe cómo se deja constancia de que un acabado se reproduce igual lote tras lote.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp369-s5.webp" alt="Muestras de acabado y ficha de montaje de una oferta de mobiliario contract sobre la mesa del comité de compras" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Acabado y montaje se clasifican por referencia y por alcance: lo que falta en estas dos líneas aparece después como trabajo no cotizado.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Concepto</th><th>Oferta A</th><th>Oferta B</th><th>Oferta C</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Concepto">Referencia de acabado</td><td data-label="Oferta A">La declarada en ficha</td><td data-label="Oferta B">La declarada en ficha</td><td data-label="Oferta C">La declarada en ficha</td></tr>
+          <tr><td data-label="Concepto">Número de manos</td><td data-label="Oferta A">Dato de la partida</td><td data-label="Oferta B">Dato de la partida</td><td data-label="Oferta C">Dato de la partida</td></tr>
+          <tr><td data-label="Concepto">Montaje incluido</td><td data-label="Oferta A">Descarga, fijación, nivelación</td><td data-label="Oferta B">Según alcance escrito</td><td data-label="Oferta C">Según alcance escrito</td></tr>
+          <tr><td data-label="Concepto">Exclusiones del montaje</td><td data-label="Oferta A">Enumeradas</td><td data-label="Oferta B">Enumeradas</td><td data-label="Oferta C">Enumeradas</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>El montaje merece una lectura literal. «Instalación incluida» no dice si se nivelan los suelos, si se retira el embalaje o si se fija el mueble al muro; cada una de esas acciones cambia el coste real del proyecto. Conviene pedirlas en una lista corta y tacharlas en las tres ofertas a la vez, para que la comparación muestre qué trabajo está dentro y cuál se ha dejado para después. Nuestra guía de <a href="https://hymueble.com/recursos/clausulas-contrato-ffe-feria-canton/">cláusulas contractuales FF&amp;E</a> recoge cómo cerrar esas responsabilidades por escrito sin adelantar contenido de contrato a la tabla de partidas.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>Cómo presentar la comparativa al comité de compras</h2>
+        <p>La comparativa se presenta como una matriz única: una fila por partida y una columna por oferta, con los plazos ya normalizados y el coste por ciclo calculado sobre datos declarados. El comité no necesita tres carpetas de presupuestos, sino una hoja donde cada diferencia tenga una casilla y cada casilla vacía tenga una pregunta pendiente. El orden de lectura va de la partida de mayor peso en el proyecto a la de menor, no del total al detalle.</p>
+        <p>Hongye Furniture Group fabrica mobiliario contract desde 1996 sobre 300.000 m² de plantas propias, con líneas integradas de tapicería, carpintería, metal y acabados. Más de 1.000 proyectos entregados en 50+ países —entre ellos Hilton Tashkent— respaldan una disciplina concreta: la cotización se entrega con el desglose de partidas abierto, cada herraje y acabado queda ligado a su referencia exacta y la muestra aprobada se archiva con la ficha. Como referencia habitual, la ventana de producción se sitúa en 45–60 días desde la aprobación del plano de taller.</p>
+        <p>La matriz se cierra con dos columnas finales: decisión técnica y decisión comercial. La primera responde si la partida cumple la especificación FF&amp;E; la segunda, si el coste repartido y el alcance justifican la elección. Solo entonces se mira el total, y se mira como consecuencia de las filas, no como punto de partida. Quien quiera situar este paso dentro del recorrido completo puede consultar el <a href="https://hymueble.com/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a>, mientras que los criterios de vida útil se detallan en la guía de <a href="https://hymueble.com/recursos/durabilidad-mobiliario-hoteles/">durabilidad contract vs residential</a>.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp369-s6.webp" alt="Sala de reuniones con la matriz de comparación de cotizaciones proyectada y muestras aprobadas sobre la mesa" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La matriz única convierte tres presupuestos en una decisión trazable: el total se lee al final, cuando todas las partidas están cerradas.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Compare su próxima cotización sobre una base común</h3>
+        <p>Envíenos la lista de partidas y la fecha prevista de aprobación de planos: le devolvemos una matriz con tablero, herraje, acabado y montaje desglosados, los plazos alineados desde un mismo origen y el coste por ciclo de uso calculado sobre los datos declarados por cada proveedor.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué es una cotización de mobiliario contract comparable?</strong><br />A: Es la que desglosa tablero, herraje, acabado y montaje con unidad, cantidad y referencia técnica, y declara los plazos desde una fecha de partida común. Sin esos datos, dos totales parecidos pueden esconder alcances distintos y la decisión se toma sobre la impresión de la oferta, no sobre el proyecto.</p>
+        <p><strong>Q: ¿Por qué el precio total engaña al comparar ofertas?</strong><br />A: Porque el total mezcla partidas con calidades, alcances y frecuencias de uso diferentes. Un proveedor puede incluir el montaje y otro dejarlo fuera, o cambiar el acabado de referencia sin cambiar el código de producto. Solo el desglose permite ver esas decisiones antes de firmar.</p>
+        <p><strong>Q: ¿Qué partidas suelen quedar fuera de una oferta?</strong><br />A: Con más frecuencia, la fijación a obra, la nivelación, la retirada de embalaje y el sellado de cantos. También aparecen exclusiones en el acabado, cuando se cotiza un tono distinto del de la muestra. Conviene pedir una lista corta de inclusiones y exclusiones y tacharla en las tres ofertas a la vez.</p>
+        <p><strong>Q: ¿Cómo se igualan los plazos de tres proveedores?</strong><br />A: Se llevan los tres a la aprobación del plano de taller como fecha de partida y se separan producción, transporte e instalación. Como referencia habitual, la ventana de producción se sitúa en 45–60 días desde esa aprobación; la cifra se aplica igual a las tres ofertas antes de compararlas.</p>
+        <p><strong>Q: ¿Qué es el coste por ciclo de uso?</strong><br />A: Es el coste declarado de una partida repartido entre su vida útil de referencia, en años o en ciclos según el componente. Sustituye el juicio por precio inicial por una medida comparable entre herrajes, tableros y acabados con frecuencias de uso diferentes, siempre que el dato de vida útil venga de la ficha.</p>
+        <p><strong>Q: ¿Debo pedir la misma especificación a todos los proveedores?</strong><br />A: Sí. Si la especificación FF&amp;E cambia entre ofertas, la comparativa mide interpretaciones y no decisiones. Conviene enviar la misma lista de partidas, el mismo acabado de referencia y el mismo régimen de uso, y marcar como pendiente cualquier casilla que el proveedor no conteste por escrito.</p>
+        <p><strong>Q: ¿Qué documentación acompaña a una comparativa de cotizaciones?</strong><br />A: Un desglose por partidas, las fichas técnicas con la referencia exacta de tablero y herraje, el informe de ciclos del modelo ofertado, la muestra de acabado firmada y la fecha de partida acordada. Con esos papeles, el total se puede leer al final como consecuencia de las filas.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
