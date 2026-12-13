@@ -19,6 +19,8 @@ const staticPaths = [
 
   "/recursos/comparar-cotizaciones-mobiliario-contract/",
 
+  "/recursos/durabilidad-mobiliario-hoteles/",
+
   "/productos-oficina/silla-direccion-hyfk-a2218/",
 
   "/",

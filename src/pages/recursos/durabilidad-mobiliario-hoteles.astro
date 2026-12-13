@@ -1,0 +1,279 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Mobiliario para hoteles: durabilidad contract vs residential";
+const pageDescription = "Compare la durabilidad del mobiliario para hoteles contract frente al residential: tablero multipliegue, ciclos de herraje, resistencia al desgaste y garantía.";
+const keywords = ["mobiliario para hoteles durabilidad", "mobiliario contract hotelero", "muebles residential para hotel", "tablero multipliegue hoteles", "ciclos de herraje FF&E"];
+const canonicalPath = "https://hymueble.com/recursos/durabilidad-mobiliario-hoteles/";
+const ogTitle = "Durabilidad contract vs residential en mobiliario para hoteles";
+const ogDescription = "Tablero multipliegue, ciclos de bisagra, resistencia al desgaste y garantía: los cuatro criterios que separan el mobiliario contract del residential en un proyecto hotelero.";
+const pageImage = "/images/esp358-hero.webp";
+const datePublished = "2026-12-11";
+const dateModified = "2026-12-11";
+
+const faqItems: { question: string; answer: string }[] = [
+  { question: "¿Qué diferencia el mobiliario contract del residential en un hotel?", answer: "El mobiliario contract se especifica por tablero estable, herrajes con ciclos declarados, superficie ensayada y garantía de uso intensivo. El residential prioriza el coste de material y presupone un uso doméstico leve. En un hotel, la frecuencia de apertura, cierre y limpieza castiga los materiales mucho antes que en una casa." },
+  { question: "¿Por qué el tablero multipliegue dura más que el aglomerado?", answer: "Porque sus capas cruzadas reparten la humedad y conservan el agarre de la tornillería después de varios montajes. El aglomerado es válido en estancias domésticas estables, pero cede antes en cantos y fijaciones cuando hay humedad, limpieza húmeda y desmontajes repetidos, que es el régimen habitual en un hotel." },
+  { question: "¿Cuántos ciclos debe soportar una bisagra de hotel?", answer: "Como referencia habitual, el herraje contract se ensaya entre 50.000 y 100.000 ciclos, frente a 10.000–30.000 ciclos en uso doméstico, según fabricante y norma aplicable. Lo importante es pedir el informe del modelo exacto ofertado y comprobarlo sobre la pieza montada, no solo en el papel." },
+  { question: "¿Cómo se mide la resistencia al desgaste de una superficie?", answer: "Con un ensayo de abrasión que devuelve un resultado numérico de ciclos soportados, como el método ASTM D4060 en revestimientos. La ficha debe declarar el método y el resultado en cantos y frentes, que son las zonas de mayor contacto, en lugar de describir el acabado solo con adjetivos." },
+  { question: "¿Qué cubre la garantía contract y qué no?", answer: "Declara por escrito duración, exclusiones y procedimiento de reclamación bajo un régimen de uso intensivo. No cubre, salvo que se indique, el desgaste doméstico ni las sustituciones sin orden. Conviene guardarla con la muestra aprobada, porque esa referencia física es la que resuelve una reclamación en la recepción." },
+  { question: "¿Puedo instalar mobiliario residential en un hotel?", answer: "Solo en zonas de uso muy limitado y con garantía que lo admita por escrito. En habitaciones, pasillos y restaurantes, el régimen de limpieza y ocupación recomienda especificación contract: la diferencia aparece en herrajes, cantos y superficies, y se paga en reposiciones anticipadas." },
+  { question: "¿Qué documentación pido para comparar dos ofertas por durabilidad?", answer: "Cuatro documentos: ficha de tablero con construcción y espesor, informe de ciclos del herraje del modelo ofertado, resultado del ensayo de abrasión de la superficie y texto de garantía con régimen de uso. Sin esos cuatro papeles, dos ofertas con el mismo aspecto no son comparables." },
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Mobiliario para hoteles: durabilidad contract vs residential",
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/images/esp358-hero.webp",
+  "https://hymueble.com/images/esp358-s2.webp",
+  "https://hymueble.com/images/esp358-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <meta property="og:title" content={ogTitle} />
+  <meta property="og:description" content={ogDescription} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario hotelero &middot; FF&amp;E &middot; Publicada el 11 de diciembre de 2026</p>
+          <h1>Mobiliario para hoteles: durabilidad contract vs residential</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-11">Publicado el 11 de diciembre de 2026</time>
+          </p>
+          <p>Especificar mobiliario para hoteles durabilidad exige mirar más allá del acabado: un mueble contract y uno residential pueden parecerse en la sala de muestras y comportarse muy distinto después de dos temporadas de alta ocupación. Este texto compara tablero multipliegue frente a aglomerado, ciclos de herraje, resistencia al desgaste superficial y garantía, con criterios que el comité puede trasladar al pliego FF&amp;E sin depender de percepciones.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/images/esp358-hero.webp" alt="Habitación de hotel con cabezero tapizado, escritorio y minibar de líneas contract, escena de catálogo de mobiliario para hoteles" width="1347" height="772" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>La sala de muestras enseña el acabado; la durabilidad se decide en el tablero, el herraje y la superficie que no se ven a primera vista.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Key Takeaways</h2>
+        <ul class="keypoints-list">
+          <li>La durabilidad del mobiliario para hoteles se decide con cuatro criterios —tablero, herraje, superficie y garantía—, no con el acabado que se ve en la sala de muestras.</li>
+          <li>El tablero multipliegue tolera mejor la humedad y el recolocado de tornillería que el aglomerado, que sigue siendo la opción habitual en mobiliario residential.</li>
+          <li>Los herrajes contract se ensayan comúnmente entre 50.000 y 100.000 ciclos, frente a 10.000–30.000 ciclos en uso doméstico, según fabricante y norma aplicable.</li>
+          <li>La resistencia superficial se declara con un ensayo de abrasión y un resultado numérico, no con adjetivos como "rústico" o "alta resistencia".</li>
+          <li>La garantía contract describe por escrito el régimen de uso intensivo y sus exclusiones; la garantía residential presupone un régimen doméstico y no cubre el desgaste hotelero.</li>
+          <li>Criterio diferencial de fábrica: en Hongye Furniture Group el herraje se ensaya sobre la pieza real y la ficha de resistencia se archiva en el expediente del proyecto, no solo en el catálogo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué diferencia la durabilidad contract de la residential en mobiliario para hoteles?</h2>
+        <p>En mobiliario para hoteles, la durabilidad contract se define por tableros de multipliegue, herrajes ensayados a decenas de miles de ciclos y acabados resistentes al desgaste, mientras que el mueble residential se diseña para un uso doméstico mucho más leve; la garantía refleja esa diferencia de partida.</p>
+        <p>La distinción no es de aspecto. Un escritorio contract y uno residential pueden compartir chapa y color y, sin embargo, apoyarse en estructuras distintas: el primero lleva un tablero estable y una fijación pensada para desmontajes repetidos; el segundo prioriza el coste de material y una instalación que no se prevé mover. En un hotel, la pieza se abre, se cierra y se limpia varias veces al día por cada huésped, y esa frecuencia es la que castiga los materiales.</p>
+        <p>El comité de compras suele pedir la comparación en una tabla de cuatro líneas —material del tablero, ciclos declarados del herraje, resultado del ensayo de abrasión y cobertura de la garantía— antes de mirar la fotografía de la habitación tipo. Sin esas cuatro líneas, la conversación se queda en el tono de la chapa y en la impresión que deja la muestra montada, que es precisamente lo que menos predice el comportamiento en obra.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Criterio de durabilidad</th><th>Especificación contract</th><th>Especificación residential habitual</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Criterio de durabilidad">Tablero</td><td data-label="Especificación contract">Multipliegue o derivado de alta estabilidad</td><td data-label="Especificación residential habitual">Aglomerado o MDF de uso doméstico</td></tr>
+          <tr><td data-label="Criterio de durabilidad">Herraje</td><td data-label="Especificación contract">Ciclos declarados y ensayados</td><td data-label="Especificación residential habitual">Ciclos no declarados en la ficha</td></tr>
+          <tr><td data-label="Criterio de durabilidad">Superficie</td><td data-label="Especificación contract">Ensayo de abrasión con resultado numérico</td><td data-label="Especificación residential habitual">Acabado descrito solo por su aspecto</td></tr>
+          <tr><td data-label="Criterio de durabilidad">Garantía</td><td data-label="Especificación contract">Régimen de uso intensivo por escrito</td><td data-label="Especificación residential habitual">Régimen doméstico, sin uso hotelero</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>La comparación se hace sobre la misma base: mismas unidades, mismo acabado de referencia y mismo régimen de uso. Pedir la ficha técnica de cada partida, y no solo el precio de la pieza, es lo que permite decidir con criterio de proyecto y no con una impresión de showroom.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué tablero resiste mejor en un hotel: multipliegue o aglomerado?</h2>
+        <p>Para uso hotelero, el tablero multipliegue es la opción más estable: sus capas cruzadas reparten la humedad y mantienen la tornillería después de varios montajes, mientras que el aglomerado es la referencia habitual en mobiliario residential y cede antes en cantos y fijaciones. La elección se justifica por el ciclo de vida de la pieza, no por su aspecto inicial.</p>
+        <p>El aglomerado funciona bien en una casa cuando la estancia es estable y el mueble no se desmonta. En un hotel ocurre lo contrario: cambios de humedad entre plantas, limpieza con producto húmedo y manipulación frecuente de puertas y cajones. En ese entorno, un tablero de capas cruzadas conserva mejor el agarre del tornillo y la planaridad del canto, que es donde primero se delata un derivado de baja densidad.</p>
+        <p>La especificación no se agota en el tipo de tablero. Conviene fijar el espesor nominal, el sellado de cantos y el sistema de fijación, porque un buen tablero mal sellado absorbe humedad por el canto y pierde ventaja. La <a href="https://www.apawood.org/" rel="noopener" target="_blank">Engineered Wood Association</a> describe las familias de productos de madera engineered y ayuda a entender por qué la construcción por capas responde distinto que una placa homogénea; esa referencia técnica se traduce después en la ficha de cada partida.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp358-s2.webp" alt="Paneles de tablero multipliegue apilados en el área de carpintería de una fábrica de mobiliario hotelero, imagen de catálogo" width="1178" height="1600" loading="lazy" decoding="async" />
+          <figcaption>El tablero se decide antes del acabado: la construcción por capas es la que sostiene la tornillería en un mueble sometido a montajes repetidos.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Característica del tablero</th><th>Multipliegue contract</th><th>Aglomerado residential</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Característica del tablero">Comportamiento ante humedad</td><td data-label="Multipliegue contract">Estable, con capas cruzadas</td><td data-label="Aglomerado residential">Más sensible en cantos</td></tr>
+          <tr><td data-label="Característica del tablero">Recolocado de tornillería</td><td data-label="Multipliegue contract">Mantiene el agarre tras varios montajes</td><td data-label="Aglomerado residential">Pierde agarre con reprocesos</td></tr>
+          <tr><td data-label="Característica del tablero">Sellado de cantos</td><td data-label="Multipliegue contract">Obligatorio en toda la ficha</td><td data-label="Aglomerado residential">A menudo solo decorativo</td></tr>
+          <tr><td data-label="Característica del tablero">Uso recomendado</td><td data-label="Multipliegue contract">Casegoods y zonas de alto tránsito</td><td data-label="Aglomerado residential">Estancias domésticas estables</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>En el catálogo de <a href="https://hymueble.com/recursos/mobiliario-hotelero-habitacion/" rel="noopener" target="_blank">mobiliario para habitación de hotel</a> se ven las partidas donde esta diferencia se aplica: cabezero, escritorio y armario comparten criterio de tablero porque comparten el mismo régimen de uso diario.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuántos ciclos debe soportar el herraje del mobiliario para hoteles?</h2>
+        <p>El herraje contract de un hotel se especifica por ciclos declarados: como referencia habitual, las bisagras y correderas de uso intensivo se ensayan entre 50.000 y 100.000 ciclos, frente a 10.000–30.000 en mobiliario residential, según fabricante y norma aplicable. Pedir esa cifra, y no solo el nombre del herraje, separa una ficha verificable de una promesa.</p>
+        <p>El ciclo cuenta una apertura y un cierre completos. En una habitación ocupada, el armario y el cajón se accionan muchas veces al día y el desgaste aparece primero en la holgura de la bisagra y en el juego de la corredera; cuando el herraje cede, la puerta desalinea y el canto del tablero empieza a golpear. Por eso la durabilidad percibida por el huésped depende más del herraje que del acabado de la chapa.</p>
+        <p>La familia de normas <a href="https://www.bifma.org/page/StandardsShortDesc" rel="noopener" target="_blank">ANSI/BIFMA</a> es la referencia comercial más citada para resistencia y durabilidad de asientos y componentes; conviene pedir el ensayo que respalda cada partida y comprobar que el informe corresponde al modelo exacto ofertado. Nuestra disciplina de fábrica añade un paso: el herraje se monta y se acciona sobre la pieza real antes de cerrar la muestra, aunque el certificado ya exista en papel.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp358-s3.webp" alt="Detalle de una bisagra metálica sometida a ensayo repetido de apertura en un banco de herrajes de mobiliario hotelero" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>El ensayo se hace sobre la pieza montada: la cifra de ciclos solo tiene valor si corresponde al herraje y al tablero que se van a entregar.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Componente</th><th>Referencia de ciclos</th><th>Qué se comprueba en el ensayo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Componente">Bisagra de armario</td><td data-label="Referencia de ciclos">50.000–100.000 ciclos (habitual contract)</td><td data-label="Qué se comprueba en el ensayo">Desalineación y holgura tras el recorrido</td></tr>
+          <tr><td data-label="Componente">Corredera de cajón</td><td data-label="Referencia de ciclos">50.000–100.000 ciclos (habitual contract)</td><td data-label="Qué se comprueba en el ensayo">Juego lateral y suavidad de cierre</td></tr>
+          <tr><td data-label="Componente">Herraje residential</td><td data-label="Referencia de ciclos">10.000–30.000 ciclos (según fabricante)</td><td data-label="Qué se comprueba en el ensayo">Adecuación a uso doméstico, no a hotel</td></tr>
+          <tr><td data-label="Componente">Criterio de aceptación</td><td data-label="Referencia de ciclos">Informe del modelo exacto ofertado</td><td data-label="Qué se comprueba en el ensayo">Coincidencia con la ficha de la muestra</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>La tabla anterior se traslada al pliego como una línea por partida. Si un proveedor no declara ciclos, la comparación se hace imposible: dos herrajes con el mismo aspecto pueden tener una vida útil muy distinta y esa diferencia solo aparece después de la instalación.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se mide la resistencia al desgaste de la superficie?</h2>
+        <p>La resistencia al desgaste se mide con un ensayo de abrasión que devuelve un número de ciclos soportados y se declara en la ficha junto al acabado; en mobiliario para hoteles ese dato sustituye a adjetivos como "rústico". Sin ensayo, la superficie se juzga solo por su aspecto el día de la aprobación.</p>
+        <p>El desgaste hotelero no es uniforme. El canto del escritorio, la repisa de la mesilla y el frente del minibar reciben más contacto que el centro de la chapa, y la limpieza diaria añade un abrasivo suave que acaba con los acabados poco curados. Un laminado de alta presión y un barniz bien curado responden distinto: el primero resiste mejor el frote repetido, el segundo permite reparaciones locales con más facilidad.</p>
+        <p>El ensayo de abrasión más citado en revestimientos es el método <a href="https://www.astm.org/d4060-19.html" rel="noopener" target="_blank">ASTM D4060</a>, que mide pérdida de masa bajo abrasión controlada; no es el único método aplicable a mobiliario, pero sirve para pedir un resultado comparable entre dos ofertas. La documentación del proceso, por su parte, se apoya en la <a href="https://www.iso.org/standard/62085.html" rel="noopener" target="_blank">familia ISO 9001</a>, que describe cómo se deja constancia de que un acabado se reproduce igual lote tras lote.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp358-s4.webp" alt="Superficie de un escritorio hotelero con cantos y frentes de chapa bajo luz rasante, imagen de catálogo de acabados contract" width="1564" height="879" loading="lazy" decoding="async" />
+          <figcaption>El desgaste se concentra en cantos y frentes: por eso la ficha declara el acabado de esas zonas y no solo el tono general de la chapa.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Zona de la pieza</th><th>Tipo de desgaste</th><th>Dato que debe declarar la ficha</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Zona de la pieza">Canto del escritorio</td><td data-label="Tipo de desgaste">Frote repetido y humedad</td><td data-label="Dato que debe declarar la ficha">Método de ensayo y resultado</td></tr>
+          <tr><td data-label="Zona de la pieza">Frente de cajón</td><td data-label="Tipo de desgaste">Contacto de manos y limpieza</td><td data-label="Dato que debe declarar la ficha">Tipo de acabado y curado</td></tr>
+          <tr><td data-label="Zona de la pieza">Repisa de mesilla</td><td data-label="Tipo de desgaste">Objetos y producto de limpieza</td><td data-label="Dato que debe declarar la ficha">Resistencia declarada del laminado</td></tr>
+          <tr><td data-label="Zona de la pieza">Zona central de chapa</td><td data-label="Tipo de desgaste">Desgaste leve</td><td data-label="Dato que debe declarar la ficha">Referencia de acabado firmada</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Cuando el proyecto exige además comportamiento frente al fuego en tapicería, la referencia es la normativa de destino —por ejemplo <a href="https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101" rel="noopener" target="_blank">NFPA 101</a>— y el comité pide el certificado aplicable sin que el pliego de mobiliario intente sustituir al arquitecto en ese cálculo.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué cubre la garantía del mobiliario contract frente al residential?</h2>
+        <p>La garantía contract cubre el uso intensivo propio de un hotel y declara por escrito su duración, sus exclusiones y el procedimiento de reclamación; la garantía residential presupone un uso doméstico y normalmente excluye el desgaste por tránsito intenso. En la comparativa de ofertas, esa diferencia pesa más que la fotografía de la muestra porque define quién asume la reposición.</p>
+        <p>Una garantía útil responde a tres preguntas concretas: cuánto dura, qué incluye y cómo se activa. Conviene leer si cubre piezas, mano de obra y desplazamiento, y si exige conservar la muestra aprobada como referencia. En mobiliario hotelero, la garantía que no nombra el régimen de uso es ambigua: un mismo texto puede interpretarse como doméstico o como contract según quien lo lea, y esa ambigüedad se paga en la recepción.</p>
+        <p>El procedimiento también cuenta. Una garantía con plazo extenso pero sin canal de reclamación definido es difícil de ejecutar cuando el hotel ya está en operación. Nuestra guía de <a href="https://hymueble.com/recursos/clausulas-contrato-ffe-feria-canton/" rel="noopener" target="_blank">cláusulas contractuales FF&amp;E</a> recoge cómo cerrar responsabilidades y tolerancias antes del primer camión; aquí basta con decir que la garantía se archiva junto al acta de muestras, no en un correo suelto.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp358-s5.webp" alt="Documento de especificación y ficha de garantía apoyados sobre la mesa de una habitación de hotel terminada" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La garantía se guarda con la muestra aprobada: sin esa referencia física, reclamar una pieza desgastada se convierte en una discusión de interpretación.</figcaption>
+        </figure>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Cláusula de garantía</th><th>Contract hotelero</th><th>Residential habitual</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Cláusula de garantía">Régimen de uso</td><td data-label="Contract hotelero">Uso intensivo declarado</td><td data-label="Residential habitual">Uso doméstico presupuesto</td></tr>
+          <tr><td data-label="Cláusula de garantía">Exclusiones</td><td data-label="Contract hotelero">Escritas y numeradas</td><td data-label="Residential habitual">Referidas al uso normal del hogar</td></tr>
+          <tr><td data-label="Cláusula de garantía">Procedimiento</td><td data-label="Contract hotelero">Canal y plazos de reclamación</td><td data-label="Residential habitual">No siempre detallado</td></tr>
+          <tr><td data-label="Cláusula de garantía">Referencia de comparación</td><td data-label="Contract hotelero">Muestra aprobada en el expediente</td><td data-label="Residential habitual">Ficha de catálogo</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Al pedir tres garantías redactadas de forma distinta, conviene convertirlas a esta tabla antes de compararlas. Lo que parece una cobertura similar suele esconder exclusiones distintas, y solo la lectura en paralelo permite decidir con criterio de proyecto.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Cómo especificar durabilidad en el pliego FF&amp;E</h2>
+        <p>La durabilidad se especifica antes de pedir ofertas: el pliego debe nombrar el tablero por su construcción, el herraje por sus ciclos ensayados, la superficie por su método de ensayo y la garantía por su régimen de uso. Con esas cuatro líneas cerradas, dos proveedores cotizan lo mismo y la comparativa deja de depender de adjetivos. Sin ellas, la decisión se toma sobre la impresión que deja una muestra bien iluminada.</p>
+        <p>Hongye Furniture Group fabrica mobiliario hotelero desde 1996 sobre 300.000 m² de plantas propias, con líneas integradas de tapicería, carpintería, metal y acabados. Más de 1.000 proyectos entregados en 50+ países —entre ellos Hilton Tashkent— respaldan una disciplina concreta: el herraje se ensaya sobre la pieza real, la ficha de resistencia se archiva en el expediente y la muestra aprobada se guarda hasta la recepción. Como ventana típica, la producción se sitúa en 45–60 días desde la aprobación del plano de taller.</p>
+        <p>Para completar el recorrido, nuestra guía del <a href="https://hymueble.com/recursos/proceso-compra-mobiliario-hoteles/" rel="noopener" target="_blank">proceso de compra de mobiliario para hoteles</a> ordena las fases que enmarcan esta comparación, y el <a href="https://hymueble.com/catalogo/hotel/" rel="noopener" target="_blank">catálogo de mobiliario para hoteles</a> sirve como índice de partidas sobre las que aplicar los cuatro criterios anteriores. La especificación manda; la fotografía acompaña.</p>
+        <figure class="article-inline-figure">
+          <img src="/images/esp358-s6.webp" alt="Pasillo de hotel con mobiliario contract instalado y en uso, mostrando cantos y herrajes después de tránsito continuo" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>La durabilidad se confirma en el uso real: el pasillo y la habitación terminada son el lugar donde tablero, herraje y superficie demuestran la especificación.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h3>Especifique la durabilidad de su proyecto hotelero</h3>
+        <p>Envíenos la lista de partidas y el régimen de uso previsto por zona: devolvemos la ficha de tablero, los ciclos de herraje y el texto de garantía aplicables a cada pieza, sobre la misma base que luego bajará al pliego FF&amp;E.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué diferencia el mobiliario contract del residential en un hotel?</strong><br />A: El mobiliario contract se especifica por tablero estable, herrajes con ciclos declarados, superficie ensayada y garantía de uso intensivo. El residential prioriza el coste de material y presupone un uso doméstico leve. En un hotel, la frecuencia de apertura, cierre y limpieza castiga los materiales mucho antes que en una casa.</p>
+        <p><strong>Q: ¿Por qué el tablero multipliegue dura más que el aglomerado?</strong><br />A: Porque sus capas cruzadas reparten la humedad y conservan el agarre de la tornillería después de varios montajes. El aglomerado es válido en estancias domésticas estables, pero cede antes en cantos y fijaciones cuando hay humedad, limpieza húmeda y desmontajes repetidos, que es el régimen habitual en un hotel.</p>
+        <p><strong>Q: ¿Cuántos ciclos debe soportar una bisagra de hotel?</strong><br />A: Como referencia habitual, el herraje contract se ensaya entre 50.000 y 100.000 ciclos, frente a 10.000–30.000 ciclos en uso doméstico, según fabricante y norma aplicable. Lo importante es pedir el informe del modelo exacto ofertado y comprobarlo sobre la pieza montada, no solo en el papel.</p>
+        <p><strong>Q: ¿Cómo se mide la resistencia al desgaste de una superficie?</strong><br />A: Con un ensayo de abrasión que devuelve un resultado numérico de ciclos soportados, como el método ASTM D4060 en revestimientos. La ficha debe declarar el método y el resultado en cantos y frentes, que son las zonas de mayor contacto, en lugar de describir el acabado solo con adjetivos.</p>
+        <p><strong>Q: ¿Qué cubre la garantía contract y qué no?</strong><br />A: Declara por escrito duración, exclusiones y procedimiento de reclamación bajo un régimen de uso intensivo. No cubre, salvo que se indique, el desgaste doméstico ni las sustituciones sin orden. Conviene guardarla con la muestra aprobada, porque esa referencia física es la que resuelve una reclamación en la recepción.</p>
+        <p><strong>Q: ¿Puedo instalar mobiliario residential en un hotel?</strong><br />A: Solo en zonas de uso muy limitado y con garantía que lo admita por escrito. En habitaciones, pasillos y restaurantes, el régimen de limpieza y ocupación recomienda especificación contract: la diferencia aparece en herrajes, cantos y superficies, y se paga en reposiciones anticipadas.</p>
+        <p><strong>Q: ¿Qué documentación pido para comparar dos ofertas por durabilidad?</strong><br />A: Cuatro documentos: ficha de tablero con construcción y espesor, informe de ciclos del herraje del modelo ofertado, resultado del ensayo de abrasión de la superficie y texto de garantía con régimen de uso. Sin esos cuatro papeles, dos ofertas con el mismo aspecto no son comparables.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
