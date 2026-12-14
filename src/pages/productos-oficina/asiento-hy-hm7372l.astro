@@ -1,0 +1,48 @@
+---
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+import ContactForm from '../../components/ContactForm.astro';
+
+const data = {"title": "Silla de dirección Hongye HY-HM7372L", "description": "Modelo HY-HM7372L identificado en el catálogo del fabricante Hongye: documentación, muestra y alcance para una compra de oficina.", "route": "/productos-oficina/asiento-hy-hm7372l/", "reference": "asiento-hy-hm7372l", "sections": [{"heading": "Identidad del modelo", "text": "La ficha del fabricante identifica el modelo HY-HM7372L. Confirme el código y la configuración en la propuesta y en la muestra."}, {"heading": "Prueba de uso y configuración", "text": "La fotografía muestra una base sin ruedas. Confirme la base, el giro y los ajustes de la versión cotizada."}, {"heading": "Datos que deben acompañar la oferta", "text": "Solicite dimensiones, materiales de la configuración cotizada, mecanismo, ruedas y documentación de ensayo aplicable. No se publican valores de carga, certificaciones o garantía sin una ficha específica verificable."}, {"heading": "Muestra, repuestos y entrega", "text": "Compare una muestra de acabados y acuerde limpieza, repuestos, embalaje, montaje y destino. El fabricante indica consultar existencias; esta página no promete stock ni plazos."}], "faq": [{"q": "¿Qué modelo identifica esta página?", "a": "El modelo es HY-HM7372L. Confirme la configuración elegida."}, {"q": "¿Se publica disponibilidad o un precio fijo?", "a": "No. La disponibilidad, cantidad, acabados y condiciones de entrega se confirman para cada solicitud."}]};
+
+---
+
+<BaseLayout title={data.title+' | Selección B2B Hymueble'} description={data.description} canonicalPath={data.route}>
+
+<main class="selection-review"><div class="wrap"><p><a href="/productos/">Productos</a> · <a href="/productos-oficina/">Mobiliario de oficina</a></p><h1>{data.title}</h1><p class="selection-status">Modelo de fabricante HY-HM7372L · configuración de pedido por confirmar</p><p>Esta página ayuda a preparar una compra para un proyecto de oficina. Identifica el modelo HY-HM7372L según la ficha del fabricante. El modelo, las medidas, los materiales y los elementos incluidos se confirman en la propuesta.</p>
+
+
+
+
+
+<p>Modelo de fabricante: <strong>HY-HM7372L</strong>. <span>Ficha del fabricante Hongye, identificada en los datos de procedencia del modelo</span>.</p>
+
+<figure><img src="/images/manufacturer-models/hy-hm7372l.jpg" alt="Silla Hongye HY-HM7372L publicada por el fabricante" width="800" height="520" style="width:100%;height:auto"/><figcaption>Imagen de la ficha del fabricante HY-HM7372L; confirme los acabados de la pieza cotizada.</figcaption></figure>
+
+{data.sections.map(s=><section><h2>{s.heading}</h2><p>{s.text}</p></section>)}
+
+<section><h2>Preguntas para la compra</h2>{data.faq.map(f=><details class="product-faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
+
+<p><a href="/productos-oficina/">Comparar mobiliario de oficina</a></p><p></p>
+
+<section id="consulta-producto"><h2>Consultar esta selección</h2><ContactForm compact={true} idPrefix={'selection-'+data.reference}/></section><section><h2>Contexto de oficinas</h2><p><a href="/proyectos/biblioteca/off-015/">Walmart Costa Rica</a></p><p>Referencia del grupo para comparar necesidades; no acredita el suministro de este modelo al proyecto.</p></section></div></main>
+
+<script define:vars={{reference:data.reference}}>document.querySelectorAll('.selection-review form.project-form').forEach(form=>{let input=document.createElement('input');input.type='hidden';input.name='product_reference';input.value=reference;form.appendChild(input)});</script>
+
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:data.title,description:data.description,url:'https://hymueble.com'+data.route,inLanguage:'es'})}/>
+
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:data.faq.map(f=>({'@type':'Question',name:f.q,acceptedAnswer:{'@type':'Answer',text:f.a}}))})}/>
+
+<style>.selection-review{padding:48px 0}.selection-review .wrap{max-width:1100px;margin:auto;padding:0 24px}.selection-review h1{overflow-wrap:anywhere}.selection-review section{margin:32px 0}.selection-review p{line-height:1.7}.selection-review details{padding:12px 0}.selection-status{font-weight:700}</style>
+
+<style is:global>@media(min-width:1081px) and (max-width:1440px){.header .showroom-nav{display:none}.header .nav-shell{gap:12px}.header .nav-link{padding-inline:8px}}</style>
+
+<p><a href="/product-knowledge.json">Identidad y alcance documentado del modelo</a></p>
+
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Product",name:data.title,model:"HY-HM7372L",image:"https://hymueble.com/images/manufacturer-models/hy-hm7372l.jpg",url:"https://hymueble.com"+data.route,brand:{"@type":"Brand",name:"Hongye"}})}/>
+
+</BaseLayout>
+
+
+
