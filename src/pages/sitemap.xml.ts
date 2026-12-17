@@ -46,6 +46,7 @@ const staticPaths = ["/productos-oficina/asiento-hyfk-a2262/","/productos-oficin
   "/recursos/",
 
   "/recursos/blog/",
+  "https://hymueble.com/recursos/normativa-ignifuga-mobiliario-contract/",
   "https://hymueble.com/recursos/mobiliario-contract-vs-residencial/",
 
   "https://hymueble.com/recursos/estacion-enfermeria-dimensiones/",

@@ -1,0 +1,486 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Mobiliario contract ignífugo: normas, ensayos y certificados";
+const pageDescription = "Mobiliario contract ignífugo: qué norma exigir (BS 5852, BS 7176, EN 1021, CAL TB 117), qué ensayo pedir y qué certificado verificar antes de comprar.";
+const ogTitle = "Mobiliario contract ignífugo: normas, ensayos y certificados";
+const ogDescription = "Norma de ignición, categoría de riesgo y ensayo del conjunto: lo que el pliego debe exigir antes de adjudicar mobiliario contract ignífugo.";
+const keywords = ["mobiliario contract ignífugo", "mobiliario ignífugo hostelería", "normas ignífugas tapizados", "BS 5852 crib 5", "ensayo ignífugo sofás contract"];
+const canonicalPath = "https://hymueble.com/recursos/normativa-ignifuga-mobiliario-contract/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hym-391-hero.webp";
+const datePublished = "2026-12-17";
+const dateModified = "2026-12-17";
+
+const faqItems: { question: string; answer: string }[] = [
+    { question: "¿Un tejido con certificación ignífuga equivale a un sofá ignífugo?", answer: "No. El certificado del tejido describe un material aislado; el comportamiento del sofá depende de la combinación de tejido, entretela, espuma y estructura. El pliego debe pedir el informe del conjunto para que la decisión tenga base técnica." },
+    { question: "¿Qué diferencia hay entre EN 1021 y BS 5852 crib 5?", answer: "La EN 1021 es una norma europea de foco reducido (cigarrillo y cerilla), orientada a mobiliario doméstico y de oficina. La BS 5852 con crib 5 emplea una fuente de mayor energía, cinco cribas de madera, y se aplica a conjuntos en proyectos contract de mayor riesgo." },
+    { question: "¿Por qué se ensaya el conjunto y no solo la espuma?", answer: "Porque la cubierta y la entretela modifican el proceso de ignición. Una espuma que supera el ensayo sola puede fallar cuando se cubre con un tejido determinado, y esa combinación es precisamente la que se instala en la habitación." },
+    { question: "¿El certificado de lote sirve para toda la producción?", answer: "No. El informe describe una composición concreta de una fecha determinada. Si cambia la espuma, la entretela o el acabado, el resultado deja de ser aplicable y debe repetirse el ensayo sobre la nueva combinación." },
+    { question: "¿Quién o cómo se verifica el laboratorio que emite el informe?", answer: "El comprador debe pedir el nombre del laboratorio y la fecha del informe, y comprobar que el documento cita la norma, la fuente de ignición y los componentes. Un informe genérico, sin laboratorio ni fecha, no es verificable en la adjudicación." },
+    { question: "¿Cambia la categoría de riesgo dentro de un mismo hotel?", answer: "Sí. La BS 7176 fija categorías por uso de la sala: media para habitaciones, alta para vestíbulos y restaurantes, muy alta para salas de eventos. Especificar una sola categoría para todo el edificio suele encarecer las habitaciones o dejar corto el vestíbulo." },
+    { question: "¿Puedo pedir el certificado después de la muestra previa?", answer: "Es posible, pero no conviene. Si el ensayo del conjunto determina qué espuma y qué entretela pueden usarse, conocer el resultado después obliga a cambiar de proveedor o de diseño. El lugar del certificado es el pliego, antes de adjudicar." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: pageTitle,
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hym-391-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-391-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-391-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario contract &middot; Igni&iacute;fugo &middot; Publicada el 17 de diciembre de 2026</p>
+          <h1>Mobiliario contract ignífugo: normas, ensayos y certificados</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-17">Publicado el 17 de diciembre de 2026</time>
+          </p>
+          <p>Mobiliario contract ignífugo es aquel cuyo conjunto tapizado supera un ensayo de ignición definido por norma y puede demostrarlo con un informe trazable al lote. Antes de adjudicar, el comprador debe fijar tres cosas en el pliego: qué norma aplica, qué categoría de riesgo tiene cada zona y qué documento debe acompañar cada suministro. Esta guía ordena esas tres decisiones.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-hero.webp" alt="Vestíbulo de hotel con butacas tapizadas de uso intensivo en horario de tarde" width="1524" height="990" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>Fig 1. Un vestíbulo con tráfico continuo concentra el mayor riesgo de ignición del proyecto y suele marcar la categoría de riesgo exigida al resto del mobiliario tapizado.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list"><li>«Ignífugo» no es una cualidad del tejido: es el resultado de un ensayo sobre el conjunto (tejido, espuma, entretela y estructura) frente a una norma concreta.</li><li>La norma se elige por mercado: EN 1021-1/-2 en la Unión Europea, BS 5852 crib 5 y BS 7176 en Reino Unido, CAL TB 117-2013 en Estados Unidos.</li><li>Exigir el ensayo del tejido por separado no protege al comprador: el pliego debe pedir el informe del conjunto.</li><li>La categoría de riesgo de BS 7176 (baja, media, alta, muy alta) se decide por el uso de la sala, no por el precio del modelo.</li><li>El certificado válido nombra la norma, la fuente de ignición, la composición ensayada, el laboratorio y la fecha; sin esos cinco datos es una declaración comercial.</li><li>Hongye Furniture Group archiva la ficha de ensayo de tejidos y espumas por lote en pedidos contract, desde líneas internas de tapicería, carpintería, metal y acabado.</li><li>Una cláusula ignífuga bien redactada se redacta antes de la adjudicación, no como corrección en la muestra previa.</li></ul>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué significa ignífugo en mobiliario contract y qué no significa?</h2>
+        <p>Ignífugo, en mobiliario contract, significa que una probeta del conjunto superó un ensayo de ignición normalizado y que el resultado quedó documentado. No significa que el mueble no arda ni que el tejido sea incombustible. La palabra suele usarse en el mercado como adjetivo comercial; en el pliego conviene sustituirla por la referencia exacta del ensayo y de la norma.</p>
+        <p>La diferencia es práctica. Un tejido puede superar el ensayo de cigarrillo y fallar frente a una llama abierta; una espuma tratada puede pasar sola y no pasar cuando se cubre con una entretela determinada. El comportamiento real del mueble depende de la combinación. Por eso la norma británica BS 5852 hace referencia expresa al conjunto y por eso conviene desconfiar de cualquier ficha que muestre solo el resultado del tejido.</p>
+        <p>Existen además tres términos que se confunden con frecuencia y que conviene separar:</p>
+        <p class="bullet-line">&mdash; <strong>Resistente a la ignición:</strong> supera un foco de baja energía, como un cigarrillo o una cerilla.</p>
+        <p class="bullet-line">&mdash; <strong>Resistente a llama abierta:</strong> supera un foco mayor, como un quemador o una criba de madera.</p>
+        <p class="bullet-line">&mdash; <strong>No combustible:</strong> categoría de materiales de construcción; no se aplica a un sofá tapizado.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué norma de ignición debe figurar en el pliego?</h2>
+        <p>La norma que debe figurar en el pliego depende del país de instalación: EN 1021-1 y EN 1021-2 en la Unión Europea, BS 5852 con crib 5 y BS 7176 en Reino Unido, y CAL TB 117-2013 en Estados Unidos. Cuando el proyecto se destina a varios mercados conviene declarar cada norma por separado, sin traducir un resultado a la norma de otro país.</p>
+        <p>Varios operadores hoteleros internacionales añaden además sus propios requisitos internos, con frecuencia más estrictos que la norma local para zonas públicas. En el <a href="/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a> esa exigencia se fija antes de solicitar muestras, porque condiciona el tejido y la espuma que el fabricante puede ofrecer.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Norma</th><th>Mercado de referencia</th><th>Qué ensaya</th><th>Objeto del ensayo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Norma">EN 1021-1</td><td data-label="Mercado de referencia">Unión Europea</td><td data-label="Qué ensaya">Cigarrillo</td><td data-label="Objeto del ensayo">Tejido o conjunto decorativo</td></tr>
+          <tr><td data-label="Norma">EN 1021-2</td><td data-label="Mercado de referencia">Unión Europea</td><td data-label="Qué ensaya">Cerilla o llama equivalente</td><td data-label="Objeto del ensayo">Tejido o conjunto decorativo</td></tr>
+          <tr><td data-label="Norma">BS 5852 crib 5</td><td data-label="Mercado de referencia">Reino Unido, exportación</td><td data-label="Qué ensaya">Fuente de 5 cribas de madera</td><td data-label="Objeto del ensayo">Conjunto completo, con espuma y entretela</td></tr>
+          <tr><td data-label="Norma">BS 7176</td><td data-label="Mercado de referencia">Reino Unido</td><td data-label="Qué ensaya">Categoría de riesgo por uso</td><td data-label="Objeto del ensayo">Especificación del conjunto por tipo de sala</td></tr>
+          <tr><td data-label="Norma">CAL TB 117-2013</td><td data-label="Mercado de referencia">Estados Unidos</td><td data-label="Qué ensaya">Cigarrillo y quemador abierto</td><td data-label="Objeto del ensayo">Componentes de relleno y coberturas</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Las normas públicas son consultables en las sedes de sus organismos: <a href="https://www.bsigroup.com/">BSI</a> publica las BS y <a href="https://www.cencenelec.eu/">CEN</a> armoniza las EN. Los requisitos de California se recogen en la documentación del fabricante y en la guía del organismo estatal competente, el <a href="https://bhgs.dca.ca.gov/">Bureau of Household Goods and Services</a>. Pedir al proveedor la referencia exacta de la norma que declara es la primera verificación del expediente.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-s2.webp" alt="Suite de hotel con butacas y luminarias de pared en tonos claros" width="967" height="688" loading="lazy" decoding="async" />
+          <figcaption>Fig 2. En una suite el mobiliario tapizado comparte categoría de riesgo medio: la exigencia es menor que en el vestíbulo, pero debe figurar en el pliego zona por zona.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Por qué hay que ensayar el conjunto y no solo el tejido?</h2>
+        <p>Porque el conjunto es lo que arde. El ensayo del conjunto —tejido, entretela, espuma y estructura— es el único que reproduce la situación real de un sofá en uso. Un informe de tejido suelto, por sí solo, no dice nada sobre el comportamiento del asiento terminado; un informe de conjunto, con la composición descrita, permite al comprador comparar propuestas.</p>
+        <p>La BS 5852 lo refleja al exigir que el ensayo se realice sobre una probeta que reproduce la construcción del asiento. Cuando el proveedor cambia de espuma o de entretela entre la muestra y la producción, el resultado anterior deja de ser válido. Por eso las fichas técnicas de tapicería de los pedidos contract se archivan por lote: cada lote se ensaya y se inspecciona antes del embalaje de exportación.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Aspecto</th><th>Ensayo de tejido aislado</th><th>Ensayo del conjunto</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Aspecto">Qué se ensaya</td><td data-label="Ensayo de tejido aislado">Una muestra de tela o material</td><td data-label="Ensayo del conjunto">Tejido, entretela, espuma y estructura</td></tr>
+          <tr><td data-label="Aspecto">Qué cubre</td><td data-label="Ensayo de tejido aislado">Ignición del tejido</td><td data-label="Ensayo del conjunto">Comportamiento del asiento</td></tr>
+          <tr><td data-label="Aspecto">Trazabilidad</td><td data-label="Ensayo de tejido aislado">Referencia de artículo</td><td data-label="Ensayo del conjunto">Descripción de la construcción</td></tr>
+          <tr><td data-label="Aspecto">Cuándo se invalida</td><td data-label="Ensayo de tejido aislado">Rara vez</td><td data-label="Ensayo del conjunto">Al cambiar cualquier componente</td></tr>
+          <tr><td data-label="Aspecto">Utilidad en licitación</td><td data-label="Ensayo de tejido aislado">Informativa</td><td data-label="Ensayo del conjunto">Decisoria</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>En la práctica, el comprador recibe dos documentos distintos y debe saber cuál es cuál. La ficha de ensayo del conjunto es la que viaja al expediente de adjudicación; la del tejido sirve para preseleccionar muestras. Una propuesta que solo presenta informes de tejido deja sin verificar la mitad del riesgo.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-s3.webp" alt="Banco de laboratorio con probeta de tejido tapizado sometida a llama piloto para ensayo de ignición" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 3. El ensayo del conjunto reproduce la construcción del asiento: tejido, entretela, espuma y estructura se queman como una sola pieza.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se elige la categoría de riesgo de BS 7176 para cada zona?</h2>
+        <p>La categoría de BS 7176 se elige por el uso y la ocupación de la sala: baja para espacios poco ocupados, media para habitaciones de hotel, alta para zonas con concurrencia y muy alta para áreas con riesgo elevado. La categoría fija el nivel de ensayo que se debe exigir y no depende del presupuesto del proyecto.</p>
+        <p>La lógica es simple: cuanto más gente pasa por la estancia y menos supervisión existe, mayor es la probabilidad de que un foco de ignición aparezca. El dormitorio de hotel es un espacio controlado, con una o dos personas y por descanso nocturno; un vestíbulo, un bar o un salón de banquetes concentran personas, textiles y fuentes de calor a la vez.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Zona del proyecto</th><th>Ocupación típica</th><th>Categoría BS 7176 recomendada</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Zona del proyecto">Habitación de hotel</td><td data-label="Ocupación típica">Dos personas, uso controlado</td><td data-label="Categoría BS 7176 recomendada">Media</td></tr>
+          <tr><td data-label="Zona del proyecto">Office o sala de reuniones</td><td data-label="Ocupación típica">Grupo reducido, supervisión</td><td data-label="Categoría BS 7176 recomendada">Media</td></tr>
+          <tr><td data-label="Zona del proyecto">Vestíbulo y lounge</td><td data-label="Ocupación típica">Público, tráfico continuo</td><td data-label="Categoría BS 7176 recomendada">Alta</td></tr>
+          <tr><td data-label="Zona del proyecto">Bar y restaurante</td><td data-label="Ocupación típica">Concurrencia y servicio</td><td data-label="Categoría BS 7176 recomendada">Alta</td></tr>
+          <tr><td data-label="Zona del proyecto">Sala de banquetes y eventos</td><td data-label="Ocupación típica">Alta ocupación temporal</td><td data-label="Categoría BS 7176 recomendada">Muy alta</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Aplicar la misma categoría a todo el proyecto es el error más común. Si se elige la categoría alta para toda la obra, el coste sube innecesariamente en las habitaciones; si se elige la media para todo, el vestíbulo queda por debajo de lo que su uso demanda. Después de combinar esa clasificación, conviene revisar la <a href="/recursos/durabilidad-mobiliario-hoteles/">durabilidad del mobiliario de hoteles</a> para no sobrecargar las zonas con un tejido adecuado a la ignición pero insuficiente para el roce diario.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-s4.webp" alt="Sala de estar de lounge de hotel con butacas y mesas dispuestas frente a las ventanas" width="1068" height="618" loading="lazy" decoding="async" />
+          <figcaption>Fig 4. Las zonas de lounge se especifican con la categoría de riesgo alta; las butacas que las ocupan deben estar ensayadas como conjunto, no solo el tejido.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué certificado debe acompañar a cada suministro?</h2>
+        <p>El certificado válido debe nombrar cinco datos: la norma aplicada, la fuente de ignición, la composición exacta ensayada, el laboratorio que emite y la fecha del informe. Si falta uno de los cinco, el documento no permite reconstruir qué se ensayó, y por tanto no sirve para el expediente.</p>
+        <p>Además del certificado conviene exigir la ficha de ensayo completa. Es habitual que el certificado resuma el resultado como «conforme» sin indicar la combinación de materiales. La ficha completa describe el espesor de la espuma, la presencia de entretela y la estructura; aquí es donde el comprador puede comparar dos ofertas con criterio. Por eso los pedidos contract se ensayan por lote y se documentan antes de la inspección de exportación.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Documento</th><th>Qué debe contener</th><th>Quién lo emite</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Documento">Certificado de conformidad</td><td data-label="Qué debe contener">Norma, fuente de ignición, resultado</td><td data-label="Quién lo emite">Laboratorio o fabricante acreditado</td></tr>
+          <tr><td data-label="Documento">Informe de ensayo</td><td data-label="Qué debe contener">Composición ensayada, método, fecha</td><td data-label="Quién lo emite">Laboratorio de ensayo</td></tr>
+          <tr><td data-label="Documento">Ficha de lote</td><td data-label="Qué debe contener">Referencia, componentes, fecha de producción</td><td data-label="Quién lo emite">Fabricante</td></tr>
+          <tr><td data-label="Documento">Declaración de componentes</td><td data-label="Qué debe contener">Barrera, espuma, adhesivo, acabado</td><td data-label="Quién lo emite">Proveedor del conjunto</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>En proyectos con varios edificios, conviene pedir el expediente completo por habitación tipo antes de la auditoría de fabricación y no después. La <a href="/recursos/comparar-cotizaciones-mobiliario-contract/">comparación de cotizaciones de mobiliario contract</a> es el momento adecuado: una oferta más económica que no incluye el ensayo del conjunto no es comparable con la que sí lo incluye.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-s5.webp" alt="Corte de cojín de sofá contract que muestra espuma ignífuga, entretela y tejido exterior por capas" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 5. El corte muestra las tres capas que el informe de ensayo debe describir: espuma, entretela y tejido exterior, con su espesor y referencia.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se redacta la cláusula ignífuga del pliego?</h2>
+        <p>La cláusula debe nombrar la norma, la categoría de riesgo por zona, el ensayo exigido, el documento de acreditación y la consecuencia de no presentarla. Debe ocupar una partida propia del pliego y no una nota al pie de la especificación técnica.</p>
+        <p>Un ejemplo de redacción por zonas: «Los conjuntos tapizados destinados a las zonas clasificadas como de riesgo alto según BS 7176 deberán superar la BS 5852 con fuente de ignición crib 5 y acreditarse mediante informe de ensayo del conjunto. El fabricante deberá presentar, junto con cada lote, la ficha de trazabilidad de tejido, entretela y espuma». Redactar tres o cuatro líneas como esta evita discusiones después de la adjudicación.</p>
+        <p>El pliego también debe cerrar los errores más frecuentes de especificación: indicar únicamente el nombre del tejido en la partida, aceptar un certificado que no nombra la norma o que la nombra sin la fuente de ignición, o cambiarse de proveedor de espuma sin volver a ensayar el conjunto. Cada uno de esos tres errores deja la protección contra la ignición en una promesa comercial.</p>
+        <p>Por eso conviene redactar el pliego con la comparación entre <a href="/recursos/mobiliario-contract-vs-residencial/">mobiliario contract y residencial</a> ya hecha y traducida al lenguaje de la documentación. Después de cada adjudicación y antes de la producción, la lista de comprobación debería recorrer: norma citada, fuente de ignición, composición descrita, laboratorio, fecha y referencia de lote.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-391-s6.webp" alt="Lobby de hotel contemporáneo con butacas tapizadas de contrato iluminadas con luz natural" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 6. Un vestíbulo de hotel terminado con butacas de contrato: cada pieza instalada debería poder rastrearse hasta su informe de ensayo y su lote.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Solicite la ficha de ensayo ignífugo para su proyecto</h2>
+        <p>Indique el país de instalación, el uso de cada zona y la norma que exige su operadora, y nuestro equipo le devolverá la combinación de tejido, espuma y entretela disponible en Hongye Furniture Group junto con la ficha de ensayo del conjunto por lote. La compañía, fundada en 1996, reúne líneas internas de tapicería, carpintería, metal y acabado, con 300.000 m² de superficie de producción y más de 1.000 proyectos entregados en 50+ países; el plazo habitual de producción es de 45–60 días una vez aprobados los planos. Para ver cómo se documentan estos requisitos, consulte la guía de <a href="/recursos/mobiliario-contract-vs-residencial/">mobiliario contract vs residencial</a> o escriba a nuestro equipo de proyectos.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Un tejido con certificación ignífuga equivale a un sofá ignífugo?</strong><br />No. El certificado del tejido describe un material aislado; el comportamiento del sofá depende de la combinación de tejido, entretela, espuma y estructura. El pliego debe pedir el informe del conjunto para que la decisión tenga base técnica.</p>
+        <p><strong>Q: ¿Qué diferencia hay entre EN 1021 y BS 5852 crib 5?</strong><br />La EN 1021 es una norma europea de foco reducido (cigarrillo y cerilla), orientada a mobiliario doméstico y de oficina. La BS 5852 con crib 5 emplea una fuente de mayor energía, cinco cribas de madera, y se aplica a conjuntos en proyectos contract de mayor riesgo.</p>
+        <p><strong>Q: ¿Por qué se ensaya el conjunto y no solo la espuma?</strong><br />Porque la cubierta y la entretela modifican el proceso de ignición. Una espuma que supera el ensayo sola puede fallar cuando se cubre con un tejido determinado, y esa combinación es precisamente la que se instala en la habitación.</p>
+        <p><strong>Q: ¿El certificado de lote sirve para toda la producción?</strong><br />No. El informe describe una composición concreta de una fecha determinada. Si cambia la espuma, la entretela o el acabado, el resultado deja de ser aplicable y debe repetirse el ensayo sobre la nueva combinación.</p>
+        <p><strong>Q: ¿Quién o cómo se verifica el laboratorio que emite el informe?</strong><br />El comprador debe pedir el nombre del laboratorio y la fecha del informe, y comprobar que el documento cita la norma, la fuente de ignición y los componentes. Un informe genérico, sin laboratorio ni fecha, no es verificable en la adjudicación.</p>
+        <p><strong>Q: ¿Cambia la categoría de riesgo dentro de un mismo hotel?</strong><br />Sí. La BS 7176 fija categorías por uso de la sala: media para habitaciones, alta para vestíbulos y restaurantes, muy alta para salas de eventos. Especificar una sola categoría para todo el edificio suele encarecer las habitaciones o dejar corto el vestíbulo.</p>
+        <p><strong>Q: ¿Puedo pedir el certificado después de la muestra previa?</strong><br />Es posible, pero no conviene. Si el ensayo del conjunto determina qué espuma y qué entretela pueden usarse, conocer el resultado después obliga a cambiar de proveedor o de diseño. El lugar del certificado es el pliego, antes de adjudicar.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+
+  .comparison-guide {
+    --article-ink: #121a22;
+    --article-muted: #596672;
+    --article-gold: #987848;
+    --article-line: #e7e2d9;
+    --article-warm: #f8f7f4;
+  }
+
+  .comparison-guide img {
+    height: auto;
+  }
+
+  .comparison-guide .article-hero {
+    padding-block: clamp(64px, 6vw, 96px);
+    background: linear-gradient(180deg, #fff 0%, #f8f7f4 100%);
+  }
+
+  .comparison-guide .article-hero .resource-hero-grid {
+    grid-template-columns: minmax(0, .88fr) minmax(480px, 1.12fr);
+    gap: clamp(42px, 5vw, 78px);
+  }
+
+  .comparison-guide .article-section {
+    padding-block: clamp(68px, 6vw, 88px);
+  }
+
+  .comparison-guide .article-prose {
+    width: min(840px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-prose--wide {
+    width: min(980px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section h3 {
+    margin: 24px 0 10px;
+  }
+
+  .comparison-guide .article-hero h1,
+  .comparison-guide .article-section h2,
+  .comparison-guide .article-section h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .comparison-guide .article-section p,
+  .comparison-guide .article-section li {
+    color: var(--article-muted);
+    line-height: 1.74;
+  }
+
+  .comparison-guide .article-section p {
+    margin: 0 0 18px;
+  }
+
+  .comparison-guide .article-section ol:not(.compact-list),
+  .comparison-guide .article-section ul:not(.compact-list) {
+    padding-left: 22px;
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section ol li,
+  .comparison-guide .article-section ul li {
+    margin-bottom: 12px;
+  }
+
+  .comparison-guide .article-section strong {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table {
+    margin: 28px 0;
+    overflow-x: auto;
+  }
+
+  .comparison-guide .methodology-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .comparison-guide .methodology-table thead th {
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--article-gold);
+    color: var(--article-ink);
+    font-weight: 800;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .comparison-guide .methodology-table tbody td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--article-line);
+    color: var(--article-muted);
+    vertical-align: top;
+  }
+
+  .comparison-guide .methodology-table tbody td:first-child {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table tbody tr:nth-child(even) {
+    background: var(--article-warm);
+  }
+
+  .comparison-guide .faq-item {
+    padding: 24px 0;
+    border-top: 1px solid var(--article-line);
+    border-bottom: 0;
+  }
+
+  .comparison-guide .faq-item h3 {
+    margin: 0 0 10px;
+  }
+
+  .comparison-guide .faq-item p {
+    display: block;
+    margin: 0;
+  }
+
+  .comparison-guide .brand-signature {
+    padding-block: clamp(34px, 4vw, 50px);
+    border-top: 1px solid var(--article-line);
+  }
+
+  @media (max-width: 900px) {
+    .comparison-guide .article-hero .resource-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .comparison-guide .article-hero,
+    .comparison-guide .article-section {
+      padding-block: 52px;
+    }
+
+    .comparison-guide .article-hero .resource-hero-grid,
+    .comparison-guide .article-prose,
+    .comparison-guide .article-prose--wide,
+    .comparison-guide .brand-signature .container {
+      width: calc(100% - 32px);
+    }
+
+    .comparison-guide .article-hero p:not(.eyebrow),
+    .comparison-guide .article-section p,
+    .comparison-guide .article-section li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .comparison-guide .methodology-table {
+      overflow: hidden;
+    }
+
+    .comparison-guide .methodology-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table table,
+    .comparison-guide .methodology-table tbody,
+    .comparison-guide .methodology-table tr,
+    .comparison-guide .methodology-table td {
+      display: block;
+      width: 100%;
+    }
+
+    .comparison-guide .methodology-table tr {
+      padding: 15px 0;
+      border-top: 1px solid var(--article-line);
+    }
+
+    .comparison-guide .methodology-table tr:first-child {
+      border-top: 0;
+    }
+
+    .comparison-guide .methodology-table td {
+      padding: 3px 16px;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table td:first-child {
+      margin-bottom: 5px;
+      color: var(--article-ink);
+      font-weight: 800;
+    }
+
+    .comparison-guide .methodology-table td[data-label]::before {
+      display: block;
+      margin: 7px 0 2px;
+      color: var(--article-gold);
+      content: attr(data-label);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+  }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+  .article-byline { margin: .5rem 0 1rem; font-size: .92rem; color: var(--article-muted, #5b6773); }
+  .article-byline a { color: inherit; text-decoration: underline; }
+  .article-byline__sep { margin: 0 .45rem; }
+</style>
