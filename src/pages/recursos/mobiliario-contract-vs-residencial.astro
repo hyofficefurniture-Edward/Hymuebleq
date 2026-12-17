@@ -1,0 +1,499 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Mobiliario contract vs residencial: diferencias y normas";
+const pageDescription = "Mobiliario contract vs residencial: tres criterios verificables (normas, intensidad de uso y ciclo de vida) para clasificar su proyecto antes de comprar.";
+const ogTitle = "Mobiliario contract vs residencial: guía de clasificación";
+const ogDescription = "Compare mobiliario contract y residencial con criterios objetivos: normas BIFMA y EN 1729, intensidad de uso y ciclo de vida. Decida antes de especificar.";
+const keywords = ["mobiliario contract vs residencial", "mobiliario contract", "mobiliario residencial", "normas BIFMA mobiliario", "clasificación de mobiliario hotelero"];
+const canonicalPath = "https://hymueble.com/recursos/mobiliario-contract-vs-residencial/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hym-380-hero.webp";
+const datePublished = "2026-12-17";
+const dateModified = "2026-12-17";
+
+const faqItems: { question: string; answer: string }[] = [
+    { question: "¿Qué es el mobiliario contract?", answer: "Es mobiliario destinado a uso colectivo e intensivo que se especifica contra una norma sectorial, se documenta con ensayos y se planifica dentro de un ciclo de vida. No define un estilo, sino un régimen de responsabilidad: la pieza debe resistir la intensidad prevista y contar con documentación verificable antes de la compra." },
+    { question: "¿Puede usarse mobiliario residencial en un hotel?", answer: "Puede usarse en zonas de uso bajo, como determinadas áreas privadas de back office, pero no en vestíbulos ni salones con tráfico continuo. La decisión depende de la intensidad y de la norma aplicable, no del acabado. Si la pieza carece de ensayos declarados, la categoría residencial resulta insuficiente para un espacio público." },
+    { question: "¿Qué norma BIFMA aplica a los asientos de vestíbulo?", answer: "ANSI/BIFMA X5.4 es la referencia para asientos de vestíbulo, sala de espera y áreas públicas, mientras que X5.1 cubre sillas de oficina y X5.5 las superficies de trabajo. Conviene pedir al fabricante el informe de ensayo correspondiente y comprobar que la referencia citada coincida con el uso real de la pieza." },
+    { question: "¿Es obligatoria la certificación GREENGUARD en mobiliario contract?", answer: "No es obligatoria en todas las licitaciones, pero sí es la referencia más extendida para acreditar bajas emisiones en interiores. En hoteles, aulas y oficinas suele exigirse como parte de la especificación. Si el pliego la pide, su ausencia invalida la oferta; si no la pide, sigue siendo un criterio útil de comparación." },
+    { question: "¿Cómo se decide la categoría en un proyecto mixto?", answer: "Se decide por zonas, no por edificio. Las áreas públicas y de alta rotación se clasifican como contract; las estancias de uso privado, como residenciales; las habitaciones de hotel admiten un criterio compartido según el caso. Cada zona debe quedar asociada a un criterio dominante y a una norma de referencia en la documentación." },
+    { question: "¿La durabilidad define por sí sola si una pieza es contract?", answer: "No. La durabilidad es una consecuencia del uso previsto y del ensayo, pero no basta para clasificar una pieza. Dos muebles resistentes pueden pertenecer a categorías distintas si uno se entrega con documentación normativa y plan de sustitución y el otro se vende como producto de consumo privado." },
+    { question: "¿Qué documento debo pedir antes de firmar la orden de compra?", answer: "Tres: la ficha técnica con la norma de ensayo declarada, la certificación de emisiones y la declaración de uso previsto por pieza. Esos documentos permiten verificar que la clasificación contract o residencial corresponde al destino real de cada zona y evitan discusiones posteriores durante la entrega." }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: pageTitle,
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hym-380-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-380-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-380-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario contract &middot; Clasificaci&oacute;n &middot; Publicada el 17 de diciembre de 2026</p>
+          <h1>Mobiliario contract vs residencial: diferencias y normas</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-17">Publicado el 17 de diciembre de 2026</time>
+          </p>
+          <p>Mobiliario contract vs residencial no es una cuestión de estilo, sino de clasificación técnica. Para un proyecto hotelero o de oficina en LATAM, la decisión correcta depende de tres criterios comprobables: la familia de normas aplicable, la intensidad de uso prevista y el ciclo de vida esperado. Esta guía entrega esos criterios antes de que firme la orden.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-hero.webp" alt="Salón de hotel con sillones de uso intensivo y acabados homogéneos, ejemplo de mobiliario contract vs residencial" width="1535" height="1015" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>Fig 1. Un vestíbulo con tráfico continuo ilustra por qué la intensidad de uso, y no el estilo, decide la categoría del mobiliario.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list"><li>La frontera entre mobiliario contract y residencial se define por uso, norma y ciclo de vida, no por la apariencia de la pieza.</li><li>Tres criterios verificables bastan para clasificar su proyecto antes de emitir la orden de compra.</li><li>Las familias ANSI/BIFMA y EN 1729 cubren oficina y colegio; GREENGUARD verifica emisiones en interiores.</li><li>En Hongye Furniture Group el mobiliario contract se produce en líneas propias de tapicería, carpintería, metal y acabado, con ensayo por lote.</li><li>La intensidad de uso separa un salón privado de un vestíbulo hotelero con tráfico continuo.</li><li>El ciclo de vida del mobiliario contract se evalúa por coste total de propiedad, no solo por precio de compra.</li><li>Un proyecto mixto se clasifica por zonas: áreas públicas como contract, habitaciones con criterio compartido.</li></ul>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué diferencia al mobiliario contract del residencial?</h2>
+        <p>La diferencia entre mobiliario contract y residencial está en el uso y la verificabilidad: el primero se especifica para uso colectivo intensivo bajo normas concretas, mientras que el segundo se adquiere para un hogar con uso privado y vida esperada más corta. La apariencia de ambos puede coincidir; la documentación técnica que los respalda, no. Un mismo modelo de silla puede comercializarse en los dos canales. Lo que cambia no es el dibujo, sino el destino de la pieza y los ensayos que demuestran que resistirá ese destino.</p>
+        <p>En licitaciones de hotel y oficina, la palabra contract no describe un estilo: describe un régimen de responsabilidad. Quien especifica mobiliario contract acepta que la pieza será evaluada contra una norma, instalada en un espacio de alta rotación y sustituida según un plan. El mobiliario residencial responde, en cambio, a una decisión privada de compra y a un ritmo de uso mucho menor.</p>
+        <p>Para clasificar un proyecto sin ambigüedad conviene aplicar tres pruebas, y hacerlo en este orden:</p>
+        <p class="bullet-line">&mdash; <strong>Familia de normas aplicable:</strong> ¿existe una norma sectorial que cubra la pieza?</p>
+        <p class="bullet-line">&mdash; <strong>Intensidad de uso prevista:</strong> ¿quién la utiliza y cuántas veces al día?</p>
+        <p class="bullet-line">&mdash; <strong>Ciclo de vida esperado:</strong> ¿qué coste total y qué plan de sustitución se prevén?</p>
+        <p>Si las tres respuestas apuntan a uso colectivo, el proyecto es contract. Si apuntan a uso privado, es residencial. Cuando conviven las dos situaciones, la clasificación se hace por zonas y no por edificio completo.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué familia de normas corresponde al mobiliario contract?</h2>
+        <p>La familia de normas del mobiliario contract depende del sector: ANSI/BIFMA cubre mobiliario de oficina y asientos públicos, EN 1729 regula sillas y mesas escolares, GREENGUARD evalúa emisiones interiores y APA define la calidad de los paneles de madera empleados en la fabricación. Ninguna de estas normas describe estética; todas describen desempeño medible. Preguntar por la norma correcta es la forma más rápida de verificar si un proveedor trabaja en modo contract.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Familia de normas</th><th>Aplicación típica</th><th>Qué verifica</th><th>Organismo de referencia</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Familia de normas">ANSI/BIFMA X5.1, X5.4, X5.5</td><td data-label="Aplicación típica">Oficina y asientos públicos</td><td data-label="Qué verifica">Estabilidad, resistencia y ciclos de uso</td><td data-label="Organismo de referencia"><a href="https://www.bifma.org/">ANSI/BIFMA</a></td></tr>
+          <tr><td data-label="Familia de normas">EN 1729 (partes 1 y 2)</td><td data-label="Aplicación típica">Sillas y mesas escolares</td><td data-label="Qué verifica">Dimensiones funcionales y seguridad</td><td data-label="Organismo de referencia"><a href="https://www.cencenelec.eu/">CEN</a></td></tr>
+          <tr><td data-label="Familia de normas">GREENGUARD Gold</td><td data-label="Aplicación típica">Interiores de hoteles, aulas y oficinas</td><td data-label="Qué verifica">Emisiones de compuestos orgánicos volátiles</td><td data-label="Organismo de referencia"><a href="https://greenguard.org/">GREENGUARD</a></td></tr>
+          <tr><td data-label="Familia de normas">APA PS 1 / PS 2</td><td data-label="Aplicación típica">Paneles de madera engineered</td><td data-label="Qué verifica">Resistencia y contenido de formaldehído</td><td data-label="Organismo de referencia"><a href="https://www.apawood.org/">APA</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Conviene leer los tres niveles de la familia. ANSI/BIFMA X5.1 ensaya sillas de oficina, X5.4 se enfoca en asientos de vestíbulo y sala de espera, y X5.5 cubre mesas y superficies de trabajo; son referencias publicadas por el organismo y consultables en su sede. EN 1729, del comité europeo de normalización, fija dimensiones funcionales y requisitos de seguridad para mobiliario escolar. GREENGUARD, programa de UL, certifica bajas emisiones, un punto relevante en habitaciones de hotel y aulas. APA publica estándares para paneles derivados de la madera.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-s2.webp" alt="Silla de oficina en ensayo de resistencia sobre banco de laboratorio, mobiliario contract certificado BIFMA" width="1240" height="827" loading="lazy" decoding="async" />
+          <figcaption>Fig 2. El ensayo por ciclos es la prueba que convierte una silla en mobiliario contract verificable frente a una norma.</figcaption>
+        </figure>
+        <p>La existencia de una norma no obliga a emplearla en toda pieza, pero sí obliga a declarar qué se ensayó y qué no. En una licitación, esa declaración es la que separa una oferta verificable de una promesa comercial.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se estima la intensidad de uso antes de especificar?</h2>
+        <p>La intensidad de uso se estima cruzando tres variables observables y repetibles: el número de personas que tocan la pieza a lo largo del día, la duración de cada uso y la presencia de tráfico con carga o cambios de turno en el espacio. Son datos que se observan en el propio espacio y que no exigen medir cada ciclo individual para llegar a una clasificación fiable. Un vestíbulo hotelero y una sala de juntas corporativa concentran más ciclos diarios que un salón de vivienda, y esa diferencia basta para cambiar de categoría.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Escenario</th><th>Intensidad habitual</th><th>Perfil de usuario</th><th>Categoría recomendada</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Escenario">Vestíbulo de hotel</td><td data-label="Intensidad habitual">Alta</td><td data-label="Perfil de usuario">Público continuo</td><td data-label="Categoría recomendada">Contract</td></tr>
+          <tr><td data-label="Escenario">Sala de reuniones corporativa</td><td data-label="Intensidad habitual">Media-alta</td><td data-label="Perfil de usuario">Usuarios rotativos</td><td data-label="Categoría recomendada">Contract</td></tr>
+          <tr><td data-label="Escenario">Habitación de hotel</td><td data-label="Intensidad habitual">Media</td><td data-label="Perfil de usuario">Huéspedes temporales</td><td data-label="Categoría recomendada">Contract o mixto</td></tr>
+          <tr><td data-label="Escenario">Salón de vivienda privada</td><td data-label="Intensidad habitual">Baja</td><td data-label="Perfil de usuario">Usuarios fijos</td><td data-label="Categoría recomendada">Residencial</td></tr>
+          <tr><td data-label="Escenario">Comedor de vivienda privada</td><td data-label="Intensidad habitual">Baja-media</td><td data-label="Perfil de usuario">Grupo estable</td><td data-label="Categoría recomendada">Residencial</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>En proyectos hoteleros, la intensidad no es uniforme. El vestíbulo, el bar y las zonas de circulación reciben el mayor número de ciclos; las habitaciones presentan un uso medio; y las áreas de back office, un uso bajo. Clasificar por zona evita sobre-especificar habitaciones y sub-especificar el vestíbulo. En oficinas, el criterio equivalente distingue puestos compartidos de despachos privados. Un puesto compartido por tres turnos acumula en una semana el uso que un despacho individual reparte entre meses, y esa diferencia se refleja en la decisión de especificación. Antes de cerrar la lista, recorra el proyecto estancia por estancia y anote a cuántas personas sirve cada pieza y en qué franja horaria. Ese recorrido, aunque sencillo, suele cambiar la categoría de varias partidas y evita discusiones con el proveedor cuando la obra ya está avanzada.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-s3.webp" alt="Vestíbulo hotelero con tráfico peatonal intenso y asientos de espera, intensidad de uso en mobiliario contract" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 3. La rotación de usuarios en el vestíbulo explica por qué esa zona se clasifica como contract y la habitación no.</figcaption>
+        </figure>
+        <p>Una vez estimada la intensidad, el paso siguiente pertenece al análisis de durabilidad: puede consultar nuestro texto sobre <a href="/recursos/durabilidad-mobiliario-hoteles/">durabilidad del mobiliario de hoteles</a> para profundizar en ensayos de ciclos y desgaste, que aquí solo se nombran como criterio de clasificación.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué cambia en el ciclo de vida del mobiliario contract?</h2>
+        <p>En el ciclo de vida, la diferencia es la métrica: el mobiliario contract se evalúa por coste total de propiedad durante varios años de servicio, mientras que el residencial suele decidirse por el precio inicial y se sustituye cuando el propietario lo decide. Cambia también quién documenta el fin de servicio y quién asume la reparación, porque en el primer caso hay un plan y en el segundo no.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Criterio</th><th>Mobiliario contract</th><th>Mobiliario residencial</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Criterio">Horizonte de servicio</td><td data-label="Mobiliario contract">Largo, según el proyecto</td><td data-label="Mobiliario residencial">Medio, uso privado</td></tr>
+          <tr><td data-label="Criterio">Métrica económica</td><td data-label="Mobiliario contract">Coste total de propiedad</td><td data-label="Mobiliario residencial">Precio de compra</td></tr>
+          <tr><td data-label="Criterio">Momento de sustitución</td><td data-label="Mobiliario contract">Plan de mantenimiento</td><td data-label="Mobiliario residencial">Decisión del propietario</td></tr>
+          <tr><td data-label="Criterio">Documentación exigible</td><td data-label="Mobiliario contract">Ensayos y certificaciones</td><td data-label="Mobiliario residencial">Ficha comercial</td></tr>
+          <tr><td data-label="Criterio">Reparabilidad</td><td data-label="Mobiliario contract">Diseño para sustituir piezas</td><td data-label="Mobiliario residencial">Variable según modelo</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>El coste total incluye adquisición, instalación, mantenimiento, reparaciones y retirada. En un contrato de hotel, una pieza que requiere sustitución anticipada interrumpe la operación y genera un coste indirecto; por eso el plan de mantenimiento forma parte de la especificación contract desde el inicio. En una vivienda, esa interrupción no existe y el reemplazo responde a criterios estéticos o de uso.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-s4.webp" alt="Comparativa visual de mobiliario contract en hotel y mobiliario residencial en vivienda, ciclo de vida" width="1240" height="726" loading="lazy" decoding="async" />
+          <figcaption>Fig 4. La distancia entre los dos escenarios se mide en años de servicio y en documentación, no en el precio inicial.</figcaption>
+        </figure>
+        <p>El ciclo de vida también incluye la documentación de emisiones: una certificación <a href="https://greenguard.org/">GREENGUARD</a> simplifica la aceptación de piezas en interiores sensibles. Para comparar cómo se refleja todo esto en una oferta, remitimos a <a href="/recursos/comparar-cotizaciones-mobiliario-contract/">comparar cotizaciones de mobiliario contract</a>; en este artículo no entramos en cifras de presupuesto.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Matriz de decisión: cuándo especificar mobiliario contract o residencial</h2>
+        <p>La matriz de decisión asigna la categoría según el destino de cada zona: vestíbulos, oficinas y aulas se especifican como contract; salones y comedores privados, como residenciales; las habitaciones de hotel admiten un criterio mixto en función del uso previsto por el operador. La tabla siguiente cruza tipo de proyecto, criterio dominante y norma de referencia para que la clasificación quede documentada antes de la orden de compra.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Tipo de proyecto</th><th>Categoría dominante</th><th>Criterio principal</th><th>Norma de referencia</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Tipo de proyecto">Hotel, vestíbulos y salones</td><td data-label="Categoría dominante">Contract</td><td data-label="Criterio principal">Intensidad de uso</td><td data-label="Norma de referencia">ANSI/BIFMA X5.4</td></tr>
+          <tr><td data-label="Tipo de proyecto">Oficina corporativa</td><td data-label="Categoría dominante">Contract</td><td data-label="Criterio principal">Familia de normas</td><td data-label="Norma de referencia">ANSI/BIFMA X5.1 / X5.5</td></tr>
+          <tr><td data-label="Tipo de proyecto">Colegio o escuela</td><td data-label="Categoría dominante">Contract</td><td data-label="Criterio principal">Familia de normas</td><td data-label="Norma de referencia">EN 1729</td></tr>
+          <tr><td data-label="Tipo de proyecto">Vivienda privada</td><td data-label="Categoría dominante">Residencial</td><td data-label="Criterio principal">Uso y ciclo de vida</td><td data-label="Norma de referencia">GREENGUARD para emisiones</td></tr>
+          <tr><td data-label="Tipo de proyecto">Proyecto mixto hotel-vivienda</td><td data-label="Categoría dominante">Por zona</td><td data-label="Criterio principal">Criterio por área</td><td data-label="Norma de referencia">Según el área</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>Lea la matriz como una herramienta de encuadre, no como una lista cerrada. Un edificio puede albergar las cinco filas a la vez. Lo importante es que cada fila quede asociada a un criterio verificable y a una norma, de modo que el proveedor pueda responder por esa zona concreta y no por una categoría genérica.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-s5.webp" alt="Plano de proyecto hotelero con zonas señaladas para mobiliario contract y residencial, criterios de clasificación" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 5. La matriz se aplica por estancias: cada zona recibe su criterio y su norma dentro de un mismo proyecto.</figcaption>
+        </figure>
+        <p>En proyectos de hotel con presencia internacional, como el Hilton Tashkent, esta separación por zonas permite mantener un lenguaje de especificación uniforme entre vestíbulo, salones y habitaciones. La experiencia en obra demuestra que cuando el vestíbulo y la habitación se tratan con un único criterio, alguien acaba pagando por una sobre-especificación en un sitio y por una reposición anticipada en el otro. La matriz evita ese desequilibrio desde la fase de diseño.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>Verificación con el fabricante y errores frecuentes</h2>
+        <p>La verificación con el fabricante se resume en una petición concreta y documentada: la ficha técnica con la norma de ensayo declarada, la certificación de emisiones vigente y la declaración de uso previsto por pieza, tres papeles que conviene pedir por escrito antes de cualquier compromiso. Sin esos tres documentos, la etiqueta contract no demuestra nada. Los errores más habituales aparecen cuando se clasifica por catálogo o por precio en lugar de por destino, y se repiten en licitaciones donde nadie pidió la documentación antes de cerrar la lista.</p>
+<div class="methodology-table">
+        <table>
+        <thead>
+          <tr><th>Señal de alerta</th><th>Riesgo para el proyecto</th><th>Cómo corregirlo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Señal de alerta">Especificar por catálogo sin ensayos</td><td data-label="Riesgo para el proyecto">Pieza no apta para uso intensivo</td><td data-label="Cómo corregirlo">Solicitar informe de ensayo</td></tr>
+          <tr><td data-label="Señal de alerta">Aplicar un único criterio a todas las zonas</td><td data-label="Riesgo para el proyecto">Sobre- o sub-especificación</td><td data-label="Cómo corregirlo">Clasificar por estancia</td></tr>
+          <tr><td data-label="Señal de alerta">Comparar solo el precio de compra</td><td data-label="Riesgo para el proyecto">Coste de sustitución oculto</td><td data-label="Cómo corregirlo">Evaluar coste total</td></tr>
+          <tr><td data-label="Señal de alerta">Ignorar emisiones en interiores</td><td data-label="Riesgo para el proyecto">Incumplimiento de la especificación</td><td data-label="Cómo corregirlo">Pedir certificación GREENGUARD</td></tr>
+        </tbody>
+      </table>
+    </div>
+        <p>El orden en que se solicitan esos documentos pertenece al proceso de compra, que se describe en <a href="/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a>. Aquí basta con retener que la verificación es anterior a la orden y que una respuesta incompleta es ya una señal de alerta.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-380-s6.webp" alt="Inspector revisando fichas técnicas y certificaciones de mobiliario contract antes de la orden de compra" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 6. La verificación documental previa evita que la clasificación por zonas quede solo en el papel.</figcaption>
+        </figure>
+        <p>Como referencia de capacidad, Hongye Furniture Group opera desde 1996, dispone de más de 300.000 m² de superficie de producción, ha entregado más de 1.000 proyectos en más de 50 países y trabajado con más de 47 marcas hoteleras internacionales. En la línea contract, las piezas se producen en talleres propios de tapicería, carpintería, metal y acabado, con un periodo de producción habitual de 45–60 días según el proyecto.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Solicite la revisión de su lista FF&amp;E</h2>
+        <p>Envíenos su lista FF&amp;E y clasificaremos cada zona por norma, intensidad de uso y ciclo de vida, con una recomendación de especificación antes de que emita la orden de compra.</p>
+      </div>
+    </section>
+
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué es el mobiliario contract?</strong><br />Es mobiliario destinado a uso colectivo e intensivo que se especifica contra una norma sectorial, se documenta con ensayos y se planifica dentro de un ciclo de vida. No define un estilo, sino un régimen de responsabilidad: la pieza debe resistir la intensidad prevista y contar con documentación verificable antes de la compra.</p>
+        <p><strong>Q: ¿Puede usarse mobiliario residencial en un hotel?</strong><br />Puede usarse en zonas de uso bajo, como determinadas áreas privadas de back office, pero no en vestíbulos ni salones con tráfico continuo. La decisión depende de la intensidad y de la norma aplicable, no del acabado. Si la pieza carece de ensayos declarados, la categoría residencial resulta insuficiente para un espacio público.</p>
+        <p><strong>Q: ¿Qué norma BIFMA aplica a los asientos de vestíbulo?</strong><br />ANSI/BIFMA X5.4 es la referencia para asientos de vestíbulo, sala de espera y áreas públicas, mientras que X5.1 cubre sillas de oficina y X5.5 las superficies de trabajo. Conviene pedir al fabricante el informe de ensayo correspondiente y comprobar que la referencia citada coincida con el uso real de la pieza.</p>
+        <p><strong>Q: ¿Es obligatoria la certificación GREENGUARD en mobiliario contract?</strong><br />No es obligatoria en todas las licitaciones, pero sí es la referencia más extendida para acreditar bajas emisiones en interiores. En hoteles, aulas y oficinas suele exigirse como parte de la especificación. Si el pliego la pide, su ausencia invalida la oferta; si no la pide, sigue siendo un criterio útil de comparación.</p>
+        <p><strong>Q: ¿Cómo se decide la categoría en un proyecto mixto?</strong><br />Se decide por zonas, no por edificio. Las áreas públicas y de alta rotación se clasifican como contract; las estancias de uso privado, como residenciales; las habitaciones de hotel admiten un criterio compartido según el caso. Cada zona debe quedar asociada a un criterio dominante y a una norma de referencia en la documentación.</p>
+        <p><strong>Q: ¿La durabilidad define por sí sola si una pieza es contract?</strong><br />No. La durabilidad es una consecuencia del uso previsto y del ensayo, pero no basta para clasificar una pieza. Dos muebles resistentes pueden pertenecer a categorías distintas si uno se entrega con documentación normativa y plan de sustitución y el otro se vende como producto de consumo privado.</p>
+        <p><strong>Q: ¿Qué documento debo pedir antes de firmar la orden de compra?</strong><br />Tres: la ficha técnica con la norma de ensayo declarada, la certificación de emisiones y la declaración de uso previsto por pieza. Esos documentos permiten verificar que la clasificación contract o residencial corresponde al destino real de cada zona y evitan discusiones posteriores durante la entrega.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+
+  .comparison-guide {
+    --article-ink: #121a22;
+    --article-muted: #596672;
+    --article-gold: #987848;
+    --article-line: #e7e2d9;
+    --article-warm: #f8f7f4;
+  }
+
+  .comparison-guide img {
+    height: auto;
+  }
+
+  .comparison-guide .article-hero {
+    padding-block: clamp(64px, 6vw, 96px);
+    background: linear-gradient(180deg, #fff 0%, #f8f7f4 100%);
+  }
+
+  .comparison-guide .article-hero .resource-hero-grid {
+    grid-template-columns: minmax(0, .88fr) minmax(480px, 1.12fr);
+    gap: clamp(42px, 5vw, 78px);
+  }
+
+  .comparison-guide .article-section {
+    padding-block: clamp(68px, 6vw, 88px);
+  }
+
+  .comparison-guide .article-prose {
+    width: min(840px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-prose--wide {
+    width: min(980px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section h3 {
+    margin: 24px 0 10px;
+  }
+
+  .comparison-guide .article-hero h1,
+  .comparison-guide .article-section h2,
+  .comparison-guide .article-section h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .comparison-guide .article-section p,
+  .comparison-guide .article-section li {
+    color: var(--article-muted);
+    line-height: 1.74;
+  }
+
+  .comparison-guide .article-section p {
+    margin: 0 0 18px;
+  }
+
+  .comparison-guide .article-section ol:not(.compact-list),
+  .comparison-guide .article-section ul:not(.compact-list) {
+    padding-left: 22px;
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section ol li,
+  .comparison-guide .article-section ul li {
+    margin-bottom: 12px;
+  }
+
+  .comparison-guide .article-section strong {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table {
+    margin: 28px 0;
+    overflow-x: auto;
+  }
+
+  .comparison-guide .methodology-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .comparison-guide .methodology-table thead th {
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--article-gold);
+    color: var(--article-ink);
+    font-weight: 800;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .comparison-guide .methodology-table tbody td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--article-line);
+    color: var(--article-muted);
+    vertical-align: top;
+  }
+
+  .comparison-guide .methodology-table tbody td:first-child {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table tbody tr:nth-child(even) {
+    background: var(--article-warm);
+  }
+
+  .comparison-guide .faq-item {
+    padding: 24px 0;
+    border-top: 1px solid var(--article-line);
+    border-bottom: 0;
+  }
+
+  .comparison-guide .faq-item h3 {
+    margin: 0 0 10px;
+  }
+
+  .comparison-guide .faq-item p {
+    display: block;
+    margin: 0;
+  }
+
+  .comparison-guide .brand-signature {
+    padding-block: clamp(34px, 4vw, 50px);
+    border-top: 1px solid var(--article-line);
+  }
+
+  @media (max-width: 900px) {
+    .comparison-guide .article-hero .resource-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .comparison-guide .article-hero,
+    .comparison-guide .article-section {
+      padding-block: 52px;
+    }
+
+    .comparison-guide .article-hero .resource-hero-grid,
+    .comparison-guide .article-prose,
+    .comparison-guide .article-prose--wide,
+    .comparison-guide .brand-signature .container {
+      width: calc(100% - 32px);
+    }
+
+    .comparison-guide .article-hero p:not(.eyebrow),
+    .comparison-guide .article-section p,
+    .comparison-guide .article-section li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .comparison-guide .methodology-table {
+      overflow: hidden;
+    }
+
+    .comparison-guide .methodology-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table table,
+    .comparison-guide .methodology-table tbody,
+    .comparison-guide .methodology-table tr,
+    .comparison-guide .methodology-table td {
+      display: block;
+      width: 100%;
+    }
+
+    .comparison-guide .methodology-table tr {
+      padding: 15px 0;
+      border-top: 1px solid var(--article-line);
+    }
+
+    .comparison-guide .methodology-table tr:first-child {
+      border-top: 0;
+    }
+
+    .comparison-guide .methodology-table td {
+      padding: 3px 16px;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table td:first-child {
+      margin-bottom: 5px;
+      color: var(--article-ink);
+      font-weight: 800;
+    }
+
+    .comparison-guide .methodology-table td[data-label]::before {
+      display: block;
+      margin: 7px 0 2px;
+      color: var(--article-gold);
+      content: attr(data-label);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+  }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+  .article-byline { margin: .5rem 0 1rem; font-size: .92rem; color: var(--article-muted, #5b6773); }
+  .article-byline a { color: inherit; text-decoration: underline; }
+  .article-byline__sep { margin: 0 .45rem; }
+</style>
