@@ -1,0 +1,501 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Mantenimiento de mobiliario contract: limpieza y vida útil";
+const pageDescription = "Plan de mantenimiento del mobiliario contract por zona y material: frecuencias de limpieza, productos por acabado, umbrales de reparación y vida útil.";
+const ogTitle = "Mantenimiento de mobiliario contract: limpieza y vida útil";
+const ogDescription = "Frecuencias de limpieza por zona, productos admitidos por acabado, umbrales de reparación y vida útil orientativa del mobiliario contract en un proyecto FF&E.";
+const keywords = ["mantenimiento mobiliario contract", "limpieza mobiliario contract", "vida útil mobiliario contract", "plan de mantenimiento mobiliario hotelero", "limpieza tapicería contract"];
+const canonicalPath = "https://hymueble.com/recursos/mantenimiento-mobiliario-contract/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hym-402-hero.webp";
+const datePublished = "2026-12-22";
+const dateModified = "2026-12-22";
+
+const faqItems: { question: string; answer: string }[] = [
+    { question: "¿Cada cuánto se debe hacer limpieza profunda del mobiliario contract?", answer: "Depende de la zona: cada 3–6 meses en vestíbulo, lounge, restaurante y salas de eventos; cada 6–12 meses en habitación; cada 10–12 meses en oficina y sala de reuniones. El calendario se ajusta con la ocupación, pero no conviene estirar la inspección." },
+    { question: "¿Qué producto se puede usar sobre barniz o laca?", answer: "Limpiador neutro diluido según la ficha y paño de microfibra ligeramente húmedo, con secado inmediato. Se evitan disolventes, alcohol, limpiacristales con amoníaco y estropajos, porque ablandan la película de acabado y dejan un velo difícil de recuperar." },
+    { question: "¿Es mejor reparar o reponer una silla de contract?", answer: "Se repara si el problema está en la rueda, el herraje o el tapizado del asiento y la estructura está sana. Se repone si el eje está deformado, el bastidor cruje o el tornillo ya no agarra; la tabla de reparación y reposición ordena la decisión." },
+    { question: "¿Quién debe ejecutar el mantenimiento?", answer: "La limpieza rutinaria corresponde a housekeeping; la limpieza profunda de tapicería y laca, a personal formado; la inspección preventiva y el ajuste de herrajes, a facility. El proveedor aporta fichas, formación y repuestos, y suele ser el interlocutor del retapizado." },
+    { question: "¿Cuánta vida útil tiene el mobiliario contract?", answer: "De forma orientativa, 5–7 años las butacas de zona pública, 5–8 años las sillas de comedor, 8–12 años las camas y tableros de trabajo, y 10–15 años los casegoods de habitación. La limpieza adecuada, el retapizado intermedio y la reposición de herrajes alargan la cifra." },
+    { question: "¿Los daños por limpieza afectan a la garantía?", answer: "Es habitual que la garantía excluya los daños derivados de productos o métodos distintos de los indicados en la ficha. Un velo en la laca por un limpiacristal alcalino, o un cerco en un tejido S por agua, suelen tratarse como uso incorrecto." },
+    { question: "¿Se puede retapizar una pieza sin repetir el ensayo ignífugo?", answer: "No conviene. Al cambiar tejido, entretela o espuma se crea un conjunto nuevo y el ensayo anterior deja de describirlo. Si el pliego exige una norma de ignición, la reposición debe acreditar el ensayo del conjunto antes de instalarse." },
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: pageTitle,
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hym-402-hero.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-402-s2.webp",
+  "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-402-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario contract &middot; Mantenimiento &middot; Publicada el 22 de diciembre de 2026</p>
+          <h1>Mantenimiento de mobiliario contract: limpieza y vida útil</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-22">Publicado el 22 de diciembre de 2026</time>
+          </p>
+          <p>El mantenimiento de mobiliario contract posterior a la entrega se planifica en tres capas: limpieza rutinaria, mantenimiento preventivo y criterios de reposición por zona y material. Esta guía reúne frecuencias típicas, productos por acabado, umbrales de reparación y vida útil orientativa para el gestor de facility.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-hero.webp" alt="Vestíbulo de hotel recién entregado con butacas tapizadas claras, mesa auxiliar de piedra y alfombra de paso" width="1600" height="1131" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>Fig 1. El vestíbulo concentra el tráfico y marca la frecuencia más exigente: limpieza profunda cada 3–6 meses e inspección cada 3 meses.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list"><li>El mantenimiento del mobiliario contract posterior a la entrega se organiza en tres capas: limpieza rutinaria, mantenimiento preventivo y umbral de reposición.</li><li>La tapicería se limpia según el código de su ficha (W, S, WS o X); el método equivocado daña más que la suciedad que se retira.</li><li>La frecuencia depende de la zona: limpieza profunda cada 3–6 meses en vestíbulo y restaurante, y cada 6–12 meses en habitación.</li><li>Barniz, laca, HPL y metal admiten limpiadores neutros y microfibra; alcohol, disolventes, abrasivos y ácidos quedan fuera de la rutina.</li><li>La reparación se decide por componente y la reposición por umbral escrito; la vida útil orientativa va de 5–7 años en butacas de zona pública a 10–15 años en casegoods de habitación.</li><li>Diferencial de fábrica: Hongye Furniture Group archiva por lote la ficha de acabado y tejido con su código de limpieza y producto recomendado, emitida por sus líneas internas de tapicería, carpintería, metal y acabado.</li></ul>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se organiza el mantenimiento del mobiliario contract después de la entrega?</h2>
+        <p>El mantenimiento del mobiliario contract después de la entrega se organiza en tres capas con responsable y frecuencia propias: limpieza rutinaria a cargo de housekeeping, mantenimiento preventivo con inspecciones de facility y reposición decidida con umbrales por componente. Cada pieza instalada necesita una ficha con referencia, acabado, tejido, código de limpieza y fecha de instalación.</p>
+        <p>La primera capa es diaria: aspirar, pasar paño húmedo y secar. La segunda evita sustituciones: revisar herrajes, ajustar bisagras, comprobar ruedas y medir la recuperación de los cojines según el calendario de cada zona. La tercera se activa cuando el daño supera un umbral documentado.</p>
+        <p>El plan se redacta antes de que llegue el mobiliario: en la recepción se comprueba que cada partida tiene ficha, código de limpieza y referencia de lote. Pida al proveedor la ficha por tipología y un cuadro de repuestos con herrajes, ruedas y tapas.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Zona del proyecto</th><th>Limpieza rutinaria</th><th>Limpieza profunda</th><th>Inspección preventiva</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Zona del proyecto">Habitación de hotel</td><td data-label="Limpieza rutinaria">Diaria: superficies, aspirado y cristales</td><td data-label="Limpieza profunda">Cada 6–12 meses</td><td data-label="Inspección preventiva">Cada 6 meses</td></tr>
+              <tr><td data-label="Zona del proyecto">Vestíbulo, lounge y pasillo</td><td data-label="Limpieza rutinaria">Diaria: superficies, tapicería y juntas</td><td data-label="Limpieza profunda">Cada 3–6 meses</td><td data-label="Inspección preventiva">Cada 3 meses</td></tr>
+              <tr><td data-label="Zona del proyecto">Restaurante y bar</td><td data-label="Limpieza rutinaria">Diaria: superficies y perfil de mesas</td><td data-label="Limpieza profunda">Cada 3–6 meses</td><td data-label="Inspección preventiva">Cada 3 meses</td></tr>
+              <tr><td data-label="Zona del proyecto">Sala de banquetes y eventos</td><td data-label="Limpieza rutinaria">Después de cada evento</td><td data-label="Limpieza profunda">Cada 3–6 meses</td><td data-label="Inspección preventiva">Cada 3 meses</td></tr>
+              <tr><td data-label="Zona del proyecto">Oficina y sala de reuniones</td><td data-label="Limpieza rutinaria">Diaria o semanal según ocupación</td><td data-label="Limpieza profunda">Cada 10–12 meses</td><td data-label="Inspección preventiva">Cada 10–12 meses</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La tabla es orientativa y se ajusta con la ocupación: un vestíbulo de rotación alta admite acortar el intervalo de limpieza profunda; una sala de reuniones de uso esporádico puede quedarse en el tramo largo. La inspección, en cambio, no conviene estirarla: ajustar una bisagra es menos costoso que un cajón descolgado en temporada.</p>
+        <p>La frecuencia no compensa un tejido poco resistente; para valorar ese factor antes de adjudicar, consulte la guía de <a href="/recursos/durabilidad-mobiliario-hoteles/">durabilidad del mobiliario para hoteles</a>.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-s2.webp" alt="Carrito de limpieza con paños de microfibra por colores, dos botellas numeradas y una ficha plastificada de códigos" width="1600" height="1131" loading="lazy" decoding="async" />
+          <figcaption>Fig 2. Paños separados por código, dosificación marcada y la ficha de la pieza a la vista evitan mezclar productos entre zonas.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se limpia cada tapizado contract según su código?</h2>
+        <p>La tapicería contract se limpia según el código de su ficha, que fija el método para cada tejido: W admite producto acuoso, S exige disolvente, WS acepta ambos y X se limita a aspiración o cepillado. El código describe la fibra y el acabado, no la mancha; el método equivocado puede dejar un cerco permanente.</p>
+        <p>Los códigos son práctica habitual en fichas de tejidos contract y siguen la lógica de los profesionales de la limpieza de tapicería, cuyas guías publica <a href="https://www.iicrc.org/">IICRC</a>. En Europa es frecuente que el fabricante describa el método con palabras; en ambos casos manda la instrucción del lote.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Código</th><th>Método habitual</th><th>Producto orientativo</th><th>Tejidos donde suele aparecer</th><th>Error frecuente y consecuencia</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Código">W</td><td data-label="Método habitual">Acuoso: espuma o extracción</td><td data-label="Producto orientativo">Limpiador neutro diluido según ficha</td><td data-label="Tejidos donde suele aparecer">Poliéster y tejidos técnicos</td><td data-label="Error frecuente y consecuencia">Exceso de agua: cerco y deformación de la espuma</td></tr>
+              <tr><td data-label="Código">S</td><td data-label="Método habitual">En seco con disolvente</td><td data-label="Producto orientativo">Disolvente no acuoso, aplicación profesional</td><td data-label="Tejidos donde suele aparecer">Lana, terciopelo y rayón</td><td data-label="Error frecuente y consecuencia">Agua: corona en el contorno y encogimiento</td></tr>
+              <tr><td data-label="Código">WS</td><td data-label="Método habitual">Acuoso o con disolvente</td><td data-label="Producto orientativo">El producto más suave que autorice la ficha</td><td data-label="Tejidos donde suele aparecer">Mezclas de lana y sintéticos</td><td data-label="Error frecuente y consecuencia">Producto alcalino: viraje de color y tacto áspero</td></tr>
+              <tr><td data-label="Código">X</td><td data-label="Método habitual">Solo aspiración o cepillado</td><td data-label="Producto orientativo">Sin líquido salvo que la ficha lo autorice</td><td data-label="Tejidos donde suele aparecer">Tejidos delicados y sedas finas</td><td data-label="Error frecuente y consecuencia">Cualquier líquido: marcas irreversibles en el pelo</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Dos reglas ordenan la limpieza: trabajar de arriba abajo y de fuera hacia dentro, y secar sin forzar. Un tapizado W húmedo durante horas desarrolla olor y transmite humedad al canto; la ventilación cruzada y el secado en horizontal, con un tiempo habitual en torno a 24–48 horas antes de volver al servicio, lo evitan. La extracción se reserva a los intervalos de la primera tabla.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-s3.webp" alt="Etiqueta de código de limpieza W cosida al tapizado de una butaca contract junto a la costura del asiento" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 3. La etiqueta indica el código del tejido: sobre un W, el producto acuoso neutro es correcto; sobre un S, el mismo producto abre un cerco.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué producto de limpieza admite cada acabado del mobiliario contract?</h2>
+        <p>Cada acabado admite un producto distinto: barniz, laca, HPL y metal admiten limpiadores neutros con pH en torno a 7 y paño de microfibra ligeramente húmedo, mientras que el alcohol, los disolventes, los abrasivos y los ácidos se retiran de la rutina del mobiliario contract de madera, laca y piedra. La ficha del fabricante prevalece sobre la costumbre del equipo de limpieza.</p>
+        <p>La razón está en la película que protege la superficie: el barniz y la laca son capas finas que dan brillo y sellan la chapa. Un disolvente o un limpiacristal con amoníaco las ablandan, dejan un velo blanquecino y abren paso a la humedad por el canto; los estropajos eliminan el brillo en silencio y el tono se nota meses después.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Acabado</th><th>Producto habitual</th><th>Aplicación</th><th>Evitar</th><th>Señal temprana de daño</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Acabado">Barniz o laca sobre chapa</td><td data-label="Producto habitual">Limpiador neutro según ficha</td><td data-label="Aplicación">Microfibra húmeda y secado inmediato</td><td data-label="Evitar">Disolventes, alcohol, amoníaco, estropajos</td><td data-label="Señal temprana de daño">Velo blanquecino y tacto pegajoso</td></tr>
+              <tr><td data-label="Acabado">Melamina o laminado HPL</td><td data-label="Producto habitual">Limpiador neutro o jabón suave</td><td data-label="Aplicación">Paño húmedo; secar el canto</td><td data-label="Evitar">Acetona, estropajos, vapor en cantos</td><td data-label="Señal temprana de daño">Canto elevado, rayas e hinchazón</td></tr>
+              <tr><td data-label="Acabado">Metal con pintura en polvo</td><td data-label="Producto habitual">Limpiador neutro</td><td data-label="Aplicación">Paño húmedo, aclarar y secar</td><td data-label="Evitar">Cítricos concentrados, clorados, estropajos</td><td data-label="Señal temprana de daño">Desconchón en aristas y tornillería</td></tr>
+              <tr><td data-label="Acabado">Aluminio anodizado o acero</td><td data-label="Producto habitual">Limpiador neutro; paño y secado</td><td data-label="Aplicación">Microfibra en el sentido del satinado</td><td data-label="Evitar">Ácidos, cloruros, lanas metálicas</td><td data-label="Señal temprana de daño">Opacidad y huellas permanentes</td></tr>
+              <tr><td data-label="Acabado">Cuero</td><td data-label="Producto habitual">Jabón neutro específico para cuero</td><td data-label="Aplicación">Espuma sobre paño, retirar y nutrir según ficha</td><td data-label="Evitar">Alcohol, disolventes, siliconas</td><td data-label="Señal temprana de daño">Cuarteado y pérdida de color</td></tr>
+              <tr><td data-label="Acabado">Piedra natural o de ingeniería</td><td data-label="Producto habitual">Limpiador neutro</td><td data-label="Aplicación">Paño húmedo, secado y retirada de derrames</td><td data-label="Evitar">Vinagre, ácidos, anticales</td><td data-label="Señal temprana de daño">Pérdida de brillo y manchas mates</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Los acabados se ensayan frente a líquidos fríos y calor húmedo con métodos como la EN 12720 y la EN 12721, de <a href="https://www.cencenelec.eu/">CEN</a>; por eso un derrame de alcohol o de limpiador concentrado puede marcar la superficie en minutos. Dosificar según ficha y retirar el producto antes de que seque rinde más que repetir la pasada.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-s4.webp" alt="Paño de microfibra aplicando limpiador neutro sobre el barniz de un escritorio con dosificador graduado" width="1600" height="1131" loading="lazy" decoding="async" />
+          <figcaption>Fig 4. El mismo limpiador neutro sirve para barniz, HPL y metal; entre acabados cambian la concentración y el tiempo de contacto.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuándo conviene reparar una pieza y cuándo reponerla?</h2>
+        <p>Conviene reparar cuando el daño se limita a un componente reemplazable —herraje, rueda, tapa o cojín— y la estructura está sana; conviene reponerla cuando falla el soporte, cuando la avería se repite en un ejercicio o cuando el recambio ya no existe. La decisión se toma con umbrales por componente, no con la impresión de una visita.</p>
+        <p>Una bisagra, una rueda o un tope se cambian por piezas estándar del proveedor y la pieza vuelve al servicio el mismo día. El límite está en el tablero o el bastidor: un canto separado, un tablero hinchado o una unión que cruje son daños del soporte, y un parche no devuelve la rigidez que exige un cajón.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Componente</th><th>Señal de desgaste</th><th>Acción de reparación</th><th>Cuándo reponer</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Componente">Bisagra o corredera</td><td data-label="Señal de desgaste">Holgura, ruido, cierre incompleto</td><td data-label="Acción de reparación">Ajuste o cambio del herraje</td><td data-label="Cuándo reponer">El alojamiento está dañado y el tornillo no agarra</td></tr>
+              <tr><td data-label="Componente">Rueda o base de silla</td><td data-label="Señal de desgaste">Rodadura dura, freno que no retiene</td><td data-label="Acción de reparación">Sustitución de rueda o casquillo</td><td data-label="Cuándo reponer">Eje deformado o base agrietada</td></tr>
+              <tr><td data-label="Componente">Cojín y espuma</td><td data-label="Señal de desgaste">Asiento hundido, recuperación lenta</td><td data-label="Acción de reparación">Rotación de cojines y retapizado parcial</td><td data-label="Cuándo reponer">Pérdida de recuperación del 20–25 % de la altura de uso</td></tr>
+              <tr><td data-label="Componente">Tejido de asiento</td><td data-label="Señal de desgaste">Manchas no recuperables, costura deshilachada</td><td data-label="Acción de reparación">Limpieza profunda o retapizado</td><td data-label="Cuándo reponer">Desgaste en más de la cuarta parte de la superficie visible</td></tr>
+              <tr><td data-label="Componente">Tablero o canto</td><td data-label="Señal de desgaste">Hinchazón, canto separado</td><td data-label="Acción de reparación">Sellado de canto y refuerzo de fijación</td><td data-label="Cuándo reponer">La hinchazón afecta al cierre del cajón</td></tr>
+              <tr><td data-label="Componente">Bastidor o unión de madera</td><td data-label="Señal de desgaste">Crujido, holgura en la esquina</td><td data-label="Acción de reparación">Encolado y refuerzo de escuadra</td><td data-label="Cuándo reponer">Grieta que atraviesa la sección o larguero roto</td></tr>
+              <tr><td data-label="Componente">Superficie o encimera</td><td data-label="Señal de desgaste">Arañazos, velo, desconchón</td><td data-label="Acción de reparación">Pulido o reparación local según ficha</td><td data-label="Cuándo reponer">El desconchón expone el sustrato</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>El criterio práctico: si la reparación usa repuesto estándar y devuelve la pieza a su función, se repara; si exige desmontar el tablero o sustituir la estructura, se repone. Pedir en el pliego un cuadro de repuestos por tipología, dentro del <a href="/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a>, hace viable la primera opción durante toda la vida del proyecto.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-s5.webp" alt="Bisagra de armario contract con holgura en el tornillo, ajustada con destornillador sobre el canto del tablero" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 5. Una bisagra con holgura: el herraje se cambia mientras el tablero sujeta el tornillo; cuando el alojamiento cede, cambia la decisión.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuánta vida útil tiene el mobiliario contract por zona?</h2>
+        <p>La vida útil orientativa que tiene el mobiliario contract por zona va de 5–7 años en butacas y sofás de zona pública a 10–15 años en casegoods de habitación, como escritorios, armarios y mesillas; entre ambos extremos quedan las sillas de comedor, las camas y los tableros de trabajo. La cifra depende más del uso que del catálogo.</p>
+        <p>La distinción útil es entre vida estructural y vida superficial. Un escritorio conserva tablero y herrajes más de una década mientras su barniz se renueva, y una butaca de vestíbulo necesita retapizado antes de que la estructura ceda. Planificar por capas —tapizado, mecanismo y soporte— renueva lo que se gasta sin sustituir lo que resiste.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Clase de mobiliario</th><th>Zona típica</th><th>Vida útil orientativa</th><th>Intervención que la alarga</th><th>Señal de fin de ciclo</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Clase de mobiliario">Butacas y sofás tapizados</td><td data-label="Zona típica">Vestíbulo, lounge y bar</td><td data-label="Vida útil orientativa">5–7 años</td><td data-label="Intervención que la alarga">Retapizado a mitad de ciclo</td><td data-label="Señal de fin de ciclo">Asiento hundido generalizado y reposabrazos gastados</td></tr>
+              <tr><td data-label="Clase de mobiliario">Sillas de comedor y de reunión</td><td data-label="Zona típica">Restaurante y sala de reuniones</td><td data-label="Vida útil orientativa">5–8 años</td><td data-label="Intervención que la alarga">Ruedas, herrajes o tapizado del asiento</td><td data-label="Señal de fin de ciclo">Holgura generalizada en las uniones</td></tr>
+              <tr><td data-label="Clase de mobiliario">Camas y cabeceros tapizados</td><td data-label="Zona típica">Habitación</td><td data-label="Vida útil orientativa">8–12 años</td><td data-label="Intervención que la alarga">Retapizado del cabecero</td><td data-label="Señal de fin de ciclo">Hundimiento del cabecero</td></tr>
+              <tr><td data-label="Clase de mobiliario">Escritorio, armario y mesilla</td><td data-label="Zona típica">Habitación</td><td data-label="Vida útil orientativa">10–15 años</td><td data-label="Intervención que la alarga">Ajuste de herrajes, sellado de cantos y cambio de tapas</td><td data-label="Señal de fin de ciclo">Tablero hinchado o cajones que no cierran tras el ajuste</td></tr>
+              <tr><td data-label="Clase de mobiliario">Mesas de office y tableros de trabajo</td><td data-label="Zona típica">Oficina y sala de reuniones</td><td data-label="Vida útil orientativa">8–12 años</td><td data-label="Intervención que la alarga">Sustitución de cantos y barnizado superficial</td><td data-label="Señal de fin de ciclo">Desgaste que cruza el canto</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Lo que acorta la vida no es solo el uso: el exceso de agua, los productos alcalinos sobre tejidos y lacas, el sol directo junto a ventanales y la humedad en los cantos son las causas más habituales de sustitución prematura. La diferencia de partida entre una pieza contract y una residencial se explica en <a href="/recursos/mobiliario-contract-vs-residencial/">mobiliario contract frente a residencial</a>; el plan solo conserva la calidad que eligió el pliego.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-402-s6.webp" alt="Butaca de lounge con el asiento hundido junto a una butaca nueva en una zona de paso de hotel" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 6. Una butaca nueva frente a otra con el asiento hundido: el hundimiento generalizado sitúa la pieza en el tramo de 5–7 años.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se mide el desgaste y qué umbral obliga a reponer?</h2>
+        <p>El desgaste se mide con una lista de inspección por componente y un registro por pieza: holgura de herrajes, recuperación de la espuma, superficie de tejido gastada, planeidad del tablero y estabilidad del bastidor. Un umbral escrito obliga a reponer cuando el daño afecta a la pieza como conjunto; el mantenimiento preventivo solo corrige lo que aún es un componente.</p>
+        <p>No hacen falta instrumentos especiales: una cinta para la altura de asiento, el tacto para el cojín y una foto fechada bastan. La resistencia del tejido se declara según el método Martindale de la norma <a href="https://www.iso.org/standards.html">ISO 12947-2</a>, y <a href="https://www.bifma.org/">BIFMA</a> publica recomendaciones de limpieza y cuidado de superficies; ambos datos fijan expectativas, no sustituyen la inspección visual.</p>
+        <p>El registro debe ser auditable: una ficha por habitación tipo o por partida, con fecha, componente, acción y foto, revisada según la inspección de la primera tabla. Cuando una zona acumula varias piezas por encima del umbral, la reposición se planifica por lote.</p>
+        <p>Si la acción es un retapizado, la pieza vuelve a ser un conjunto nuevo a efectos de seguridad: tejido, entretela y espuma deben acreditar otra vez el ensayo de ignición del pliego. La guía de <a href="/recursos/normativa-ignifuga-mobiliario-contract/">normativa ignífuga de mobiliario contract</a> detalla el documento que debe pedirse en cada reposición de tapizado.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Solicite las fichas de mantenimiento de su pedido</h2>
+        <p>Solicite las fichas de mantenimiento de su pedido: indique la tipología y la zona de cada partida y le enviaremos la ficha de acabado y tejido con su código de limpieza, el cuadro de repuestos y una tabla de mantenimiento por zona. Hongye Furniture Group, fundada en 1996, reúne líneas internas de tapicería, carpintería, metal y acabado, con 300.000 m² de producción y más de 1.000 proyectos entregados en 50+ países, como Hilton Tashkent; el plazo habitual de producción es de 45–60 días con planos aprobados. Para completar el plan, consulte <a href="/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a> o escriba a nuestro equipo.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Cada cuánto se debe hacer limpieza profunda del mobiliario contract?</strong><br />Depende de la zona: cada 3–6 meses en vestíbulo, lounge, restaurante y salas de eventos; cada 6–12 meses en habitación; cada 10–12 meses en oficina y sala de reuniones. El calendario se ajusta con la ocupación, pero no conviene estirar la inspección.</p>
+        <p><strong>Q: ¿Qué producto se puede usar sobre barniz o laca?</strong><br />Limpiador neutro diluido según la ficha y paño de microfibra ligeramente húmedo, con secado inmediato. Se evitan disolventes, alcohol, limpiacristales con amoníaco y estropajos, porque ablandan la película de acabado y dejan un velo difícil de recuperar.</p>
+        <p><strong>Q: ¿Es mejor reparar o reponer una silla de contract?</strong><br />Se repara si el problema está en la rueda, el herraje o el tapizado del asiento y la estructura está sana. Se repone si el eje está deformado, el bastidor cruje o el tornillo ya no agarra; la tabla de reparación y reposición ordena la decisión.</p>
+        <p><strong>Q: ¿Quién debe ejecutar el mantenimiento?</strong><br />La limpieza rutinaria corresponde a housekeeping; la limpieza profunda de tapicería y laca, a personal formado; la inspección preventiva y el ajuste de herrajes, a facility. El proveedor aporta fichas, formación y repuestos, y suele ser el interlocutor del retapizado.</p>
+        <p><strong>Q: ¿Cuánta vida útil tiene el mobiliario contract?</strong><br />De forma orientativa, 5–7 años las butacas de zona pública, 5–8 años las sillas de comedor, 8–12 años las camas y tableros de trabajo, y 10–15 años los casegoods de habitación. La limpieza adecuada, el retapizado intermedio y la reposición de herrajes alargan la cifra.</p>
+        <p><strong>Q: ¿Los daños por limpieza afectan a la garantía?</strong><br />Es habitual que la garantía excluya los daños derivados de productos o métodos distintos de los indicados en la ficha. Un velo en la laca por un limpiacristal alcalino, o un cerco en un tejido S por agua, suelen tratarse como uso incorrecto.</p>
+        <p><strong>Q: ¿Se puede retapizar una pieza sin repetir el ensayo ignífugo?</strong><br />No conviene. Al cambiar tejido, entretela o espuma se crea un conjunto nuevo y el ensayo anterior deja de describirlo. Si el pliego exige una norma de ignición, la reposición debe acreditar el ensayo del conjunto antes de instalarse.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+
+  .comparison-guide {
+    --article-ink: #121a22;
+    --article-muted: #596672;
+    --article-gold: #987848;
+    --article-line: #e7e2d9;
+    --article-warm: #f8f7f4;
+  }
+
+  .comparison-guide img {
+    height: auto;
+  }
+
+  .comparison-guide .article-hero {
+    padding-block: clamp(64px, 6vw, 96px);
+    background: linear-gradient(180deg, #fff 0%, #f8f7f4 100%);
+  }
+
+  .comparison-guide .article-hero .resource-hero-grid {
+    grid-template-columns: minmax(0, .88fr) minmax(480px, 1.12fr);
+    gap: clamp(42px, 5vw, 78px);
+  }
+
+  .comparison-guide .article-section {
+    padding-block: clamp(68px, 6vw, 88px);
+  }
+
+  .comparison-guide .article-prose {
+    width: min(840px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-prose--wide {
+    width: min(980px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section h3 {
+    margin: 24px 0 10px;
+  }
+
+  .comparison-guide .article-hero h1,
+  .comparison-guide .article-section h2,
+  .comparison-guide .article-section h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .comparison-guide .article-section p,
+  .comparison-guide .article-section li {
+    color: var(--article-muted);
+    line-height: 1.74;
+  }
+
+  .comparison-guide .article-section p {
+    margin: 0 0 18px;
+  }
+
+  .comparison-guide .article-section ol:not(.compact-list),
+  .comparison-guide .article-section ul:not(.compact-list) {
+    padding-left: 22px;
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section ol li,
+  .comparison-guide .article-section ul li {
+    margin-bottom: 12px;
+  }
+
+  .comparison-guide .article-section strong {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table {
+    margin: 28px 0;
+    overflow-x: auto;
+  }
+
+  .comparison-guide .methodology-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .comparison-guide .methodology-table thead th {
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--article-gold);
+    color: var(--article-ink);
+    font-weight: 800;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .comparison-guide .methodology-table tbody td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--article-line);
+    color: var(--article-muted);
+    vertical-align: top;
+  }
+
+  .comparison-guide .methodology-table tbody td:first-child {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table tbody tr:nth-child(even) {
+    background: var(--article-warm);
+  }
+
+  .comparison-guide .faq-item {
+    padding: 24px 0;
+    border-top: 1px solid var(--article-line);
+    border-bottom: 0;
+  }
+
+  .comparison-guide .faq-item h3 {
+    margin: 0 0 10px;
+  }
+
+  .comparison-guide .faq-item p {
+    display: block;
+    margin: 0;
+  }
+
+  .comparison-guide .brand-signature {
+    padding-block: clamp(34px, 4vw, 50px);
+    border-top: 1px solid var(--article-line);
+  }
+
+  @media (max-width: 900px) {
+    .comparison-guide .article-hero .resource-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .comparison-guide .article-hero,
+    .comparison-guide .article-section {
+      padding-block: 52px;
+    }
+
+    .comparison-guide .article-hero .resource-hero-grid,
+    .comparison-guide .article-prose,
+    .comparison-guide .article-prose--wide,
+    .comparison-guide .brand-signature .container {
+      width: calc(100% - 32px);
+    }
+
+    .comparison-guide .article-hero p:not(.eyebrow),
+    .comparison-guide .article-section p,
+    .comparison-guide .article-section li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .comparison-guide .methodology-table {
+      overflow: hidden;
+    }
+
+    .comparison-guide .methodology-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table table,
+    .comparison-guide .methodology-table tbody,
+    .comparison-guide .methodology-table tr,
+    .comparison-guide .methodology-table td {
+      display: block;
+      width: 100%;
+    }
+
+    .comparison-guide .methodology-table tr {
+      padding: 15px 0;
+      border-top: 1px solid var(--article-line);
+    }
+
+    .comparison-guide .methodology-table tr:first-child {
+      border-top: 0;
+    }
+
+    .comparison-guide .methodology-table td {
+      padding: 3px 16px;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table td:first-child {
+      margin-bottom: 5px;
+      color: var(--article-ink);
+      font-weight: 800;
+    }
+
+    .comparison-guide .methodology-table td[data-label]::before {
+      display: block;
+      margin: 7px 0 2px;
+      color: var(--article-gold);
+      content: attr(data-label);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+  }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+  .article-byline { margin: .5rem 0 1rem; font-size: .92rem; color: var(--article-muted, #5b6773); }
+  .article-byline a { color: inherit; text-decoration: underline; }
+  .article-byline__sep { margin: 0 .45rem; }
+</style>
