@@ -217,6 +217,82 @@
       ],
       "relatedCase": "https://hymueble.com/proyectos/biblioteca/off-015/",
       "caseRelationship": "comparisoncontext only;not supplyproof"
+    },
+    {
+      "id": "hysd-zy8579",
+      "model": "HYSD-ZY8579",
+      "entityType": "manufacturer-model",
+      "title": "Silla de reuniones Hongye HYSD-ZY8579",
+      "url": "https://hymueble.com/productos-oficina/asiento-hysd-zy8579/",
+      "manufacturerSource": "https://www.hyofficefurniture.com/premium-executive-meeting-chair-with-silent-wheels.html",
+      "description": "Modelo HYSD-ZY8579 identificado en el catálogo del fabricante Hongye: documentación, muestra y alcance para una compra de oficina.",
+      "sections": [
+        {
+          "heading": "Identidad del modelo",
+          "text": "La ficha del fabricante identifica el modelo HYSD-ZY8579. Confirme el código y la configuración en la propuesta y en la muestra."
+        },
+        {
+          "heading": "Prueba de uso y configuración",
+          "text": "La ficha indica brazos fijos y regulación de altura e inclinación. Compruebe el paso bajo la mesa con los brazos fijos y pruebe las ruedas sobre el pavimento previsto."
+        },
+        {
+          "heading": "Datos que deben acompañar la oferta",
+          "text": "Solicite dimensiones, materiales de la configuración cotizada, mecanismo, ruedas y documentación de ensayo aplicable. No se publican valores de carga, certificaciones o garantía sin una ficha específica verificable."
+        },
+        {
+          "heading": "Muestra, repuestos y entrega",
+          "text": "Compare una muestra de acabados y acuerde limpieza, repuestos, embalaje, montaje y destino. Confirme disponibilidad y plazos para el pedido."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué modelo identifica esta página?",
+          "a": "El modelo es HYSD-ZY8579. Confirme la configuración elegida."
+        },
+        {
+          "q": "¿Se publica disponibilidad o un precio fijo?",
+          "a": "No. La disponibilidad, cantidad, acabados y condiciones de entrega se confirman para cada solicitud."
+        }
+      ],
+      "image": "/images/manufacturer-models/hysd-zy8579.png"
+    },
+    {
+      "id": "hysd-zy8577h",
+      "model": "HYSD-ZY8577H",
+      "entityType": "manufacturer-model",
+      "title": "Silla de dirección con reposacabezas Hongye HYSD-ZY8577H",
+      "url": "https://hymueble.com/productos-oficina/asiento-hysd-zy8577h/",
+      "manufacturerSource": "https://www.hyofficefurniture.com/high-back-executive-office-chair-with-headrest.html",
+      "description": "Modelo HYSD-ZY8577H identificado en el catálogo del fabricante Hongye: documentación, muestra y alcance para una compra de oficina.",
+      "sections": [
+        {
+          "heading": "Identidad del modelo",
+          "text": "La ficha del fabricante identifica el modelo HYSD-ZY8577H. Confirme el código y la configuración en la propuesta y en la muestra."
+        },
+        {
+          "heading": "Prueba de uso y configuración",
+          "text": "La ficha muestra un respaldo alto con reposacabezas integrado y una base giratoria. Verifique con una muestra la posición del reposacabezas y el espacio para girar junto al escritorio."
+        },
+        {
+          "heading": "Datos que deben acompañar la oferta",
+          "text": "Solicite dimensiones, materiales de la configuración cotizada, mecanismo, ruedas y documentación de ensayo aplicable. No se publican valores de carga, certificaciones o garantía sin una ficha específica verificable."
+        },
+        {
+          "heading": "Muestra, repuestos y entrega",
+          "text": "Compare una muestra de acabados y acuerde limpieza, repuestos, embalaje, montaje y destino. Confirme disponibilidad y plazos para el pedido."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué modelo identifica esta página?",
+          "a": "El modelo es HYSD-ZY8577H. Confirme la configuración elegida."
+        },
+        {
+          "q": "¿Se publica disponibilidad o un precio fijo?",
+          "a": "No. La disponibilidad, cantidad, acabados y condiciones de entrega se confirman para cada solicitud."
+        }
+      ],
+      "image": "/images/manufacturer-models/hysd-zy8577h.png"
     }
   ]
 }

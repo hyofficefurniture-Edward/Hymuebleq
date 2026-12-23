@@ -8,7 +8,7 @@ import { categories, hotelCatalog, projects } from "../data/site";
 
 
 
-const staticPaths = ["/productos-oficina/asiento-hyfk-a2262/","/productos-oficina/asiento-hyof-arico-a/","/productos-oficina/asiento-hy-hm7372l/","/productos-oficina/asiento-hy-hma702/",
+const staticPaths = ["/productos-oficina/asiento-hysd-zy8579/","/productos-oficina/asiento-hysd-zy8577h/","/productos-oficina/asiento-hyfk-a2262/","/productos-oficina/asiento-hyof-arico-a/","/productos-oficina/asiento-hy-hm7372l/","/productos-oficina/asiento-hy-hma702/",
 "/autora/celia-moreau/",
 "/productos-oficina/silla-direccion-hysd-zy8573h/",
 "/productos-oficina/silla-direccion-hysd-zy8578h/",

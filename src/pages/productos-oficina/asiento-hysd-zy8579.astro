@@ -1,0 +1,48 @@
+---
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+import ContactForm from '../../components/ContactForm.astro';
+
+const data = {"title": "Silla de reuniones Hongye HYSD-ZY8579", "description": "Modelo HYSD-ZY8579 identificado en el catálogo del fabricante Hongye: documentación, muestra y alcance para una compra de oficina.", "route": "/productos-oficina/asiento-hysd-zy8579/", "reference": "asiento-hysd-zy8579", "sections": [{"heading": "Identidad del modelo", "text": "La ficha del fabricante identifica el modelo HYSD-ZY8579. Confirme el código y la configuración en la propuesta y en la muestra."}, {"heading": "Prueba de uso y configuración", "text": "La ficha indica brazos fijos y regulación de altura e inclinación. Compruebe el paso bajo la mesa con los brazos fijos y pruebe las ruedas sobre el pavimento previsto."}, {"heading": "Datos que deben acompañar la oferta", "text": "Solicite dimensiones, materiales de la configuración cotizada, mecanismo, ruedas y documentación de ensayo aplicable. No se publican valores de carga, certificaciones o garantía sin una ficha específica verificable."}, {"heading": "Muestra, repuestos y entrega", "text": "Compare una muestra de acabados y acuerde limpieza, repuestos, embalaje, montaje y destino. Confirme disponibilidad y plazos para el pedido."}], "faq": [{"q": "¿Qué modelo identifica esta página?", "a": "El modelo es HYSD-ZY8579. Confirme la configuración elegida."}, {"q": "¿Se publica disponibilidad o un precio fijo?", "a": "No. La disponibilidad, cantidad, acabados y condiciones de entrega se confirman para cada solicitud."}]};
+
+---
+
+<BaseLayout title={data.title+' | Selección B2B Hymueble'} description={data.description} canonicalPath={data.route}>
+
+<main class="selection-review"><div class="wrap"><p><a href="/productos/">Productos</a> · <a href="/productos-oficina/">Mobiliario de oficina</a></p><h1>{data.title}</h1><p class="selection-status">Modelo de fabricante HYSD-ZY8579 · configuración de pedido por confirmar</p><p>Esta página ayuda a preparar una compra para un proyecto de oficina. Identifica el modelo HYSD-ZY8579 según la ficha del fabricante. El modelo, las medidas, los materiales y los elementos incluidos se confirman en la propuesta.</p>
+
+
+
+
+
+<p>Modelo de fabricante: <strong>HYSD-ZY8579</strong>. <a href="https://www.hyofficefurniture.com/premium-executive-meeting-chair-with-silent-wheels.html">Ficha del fabricante Hongye</a>.</p>
+
+<figure><img src="/images/manufacturer-models/hysd-zy8579.png" alt="Silla Hongye HYSD-ZY8579 publicada por el fabricante" width="800" height="800" style="width:100%;height:auto"/><figcaption>Imagen de la ficha del fabricante HYSD-ZY8579; confirme los acabados de la pieza cotizada.</figcaption></figure>
+
+{data.sections.map(s=><section><h2>{s.heading}</h2><p>{s.text}</p></section>)}
+
+<section><h2>Preguntas para la compra</h2>{data.faq.map(f=><details class="product-faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}</section>
+
+<p><a href="/productos-oficina/">Comparar mobiliario de oficina</a></p><p></p>
+
+<section id="consulta-producto"><h2>Consultar esta selección</h2><ContactForm compact={true} idPrefix={'selection-'+data.reference}/></section><section><h2>Contexto de oficinas</h2><p><a href="/proyectos/biblioteca/off-015/">Walmart Costa Rica</a></p><p>Referencia del grupo para comparar necesidades; no acredita el suministro de este modelo al proyecto.</p></section></div></main>
+
+<script define:vars={{reference:data.reference}}>document.querySelectorAll('.selection-review form.project-form').forEach(form=>{let input=document.createElement('input');input.type='hidden';input.name='product_reference';input.value=reference;form.appendChild(input)});</script>
+
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:data.title,description:data.description,url:'https://hymueble.com'+data.route,inLanguage:'es'})}/>
+
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:data.faq.map(f=>({'@type':'Question',name:f.q,acceptedAnswer:{'@type':'Answer',text:f.a}}))})}/>
+
+<style>.selection-review{padding:48px 0}.selection-review .wrap{max-width:1100px;margin:auto;padding:0 24px}.selection-review h1{overflow-wrap:anywhere}.selection-review section{margin:32px 0}.selection-review p{line-height:1.7}.selection-review details{padding:12px 0}.selection-status{font-weight:700}</style>
+
+<style is:global>@media(min-width:1081px) and (max-width:1440px){.header .showroom-nav{display:none}.header .nav-shell{gap:12px}.header .nav-link{padding-inline:8px}}</style>
+
+<p><a href="/product-knowledge.json">Identidad y alcance documentado del modelo</a></p>
+
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Product",name:data.title,model:"HYSD-ZY8579",image:"https://hymueble.com/images/manufacturer-models/hysd-zy8579.png",url:"https://hymueble.com"+data.route,brand:{"@type":"Brand",name:"Hongye"}})}/>
+
+</BaseLayout>
+
+
+
