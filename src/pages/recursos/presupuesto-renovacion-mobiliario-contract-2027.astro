@@ -1,0 +1,498 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Presupuesto de renovación de mobiliario contract para 2027";
+const pageDescription = "Elabore el presupuesto de renovación de mobiliario contract para 2027: partidas de coste, prioridad de reposición por ciclo de vida y documentos de aprobación.";
+const ogTitle = "Presupuesto de renovación de mobiliario contract para 2027: costes y prioridades";
+const ogDescription = "Partidas de coste, vida útil orientativa, orden de reposición por ciclo de vida y documentación de soporte para cerrar el presupuesto de renovación de 2027.";
+const keywords = ["presupuesto renovación mobiliario contract", "presupuesto de reposición de mobiliario FF&E", "coste de renovación contract 2027", "prioridad de reposición por ciclo de vida", "CapEx mobiliario contract"];
+const canonicalPath = "https://hymueble.com/recursos/presupuesto-renovacion-mobiliario-contract-2027/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hym-413-hero.webp";
+const datePublished = "2026-12-24";
+const dateModified = "2026-12-24";
+
+const faqItems: { question: string; answer: string }[] = [
+    { question: "¿Qué incluye el presupuesto de renovación de mobiliario contract?", answer: "Incluye cuatro partidas: reposición de piezas completas, retapizado y acabados, herrajes y repuestos, y logística con desmontaje y montaje. Se añade un remanente para contingencias de obra. Los pesos son orientativos y se ajustan con el inventario y el alcance de cada proyecto." },
+    { question: "¿Cómo se prioriza la reposición cuando el presupuesto es limitado?", answer: "Se ordena por ciclo de vida y criticidad: primero seguridad y circulación, después zonas públicas al final de su vida útil, luego habitaciones por lotes y por último acabados preventivos. Así se resuelve lo que afecta a la operación antes de renovar lo que aún conserva función." },
+    { question: "¿Cada cuánto hay que reponer el mobiliario contract?", answer: "Como referencia orientativa, 5–7 años en butacas y sofás de zona pública, 5–8 años en sillas de comedor, 8–12 años en camas y tableros de trabajo, y 10–15 años en casegoods de habitación. La ocupación y el mantenimiento desplazan esos tramos, que se confirman con el registro de estado." },
+    { question: "¿Es más económico retapizar que sustituir una butaca?", answer: "Retapizar suele ser la opción intermedia cuando el bastidor está firme y el desgaste se concentra en tejido y espuma. La sustitución corresponde al soporte agotado. Al retapizar, el conjunto nuevo debe acreditar otra vez el ensayo de ignición si el pliego lo exige." },
+    { question: "¿Qué documentos necesita el comité para aprobar el presupuesto?", answer: "Cuatro: inventario por zona, registro de estado fechado con fotografía, especificación FF&E de las partidas a reponer y cuadro de repuestos del proveedor. Con ese paquete, cada línea de coste tiene origen verificable y la aprobación no depende de estimaciones verbales." },
+    { question: "¿Conviene concentrar toda la renovación en un solo trimestre?", answer: "No suele ser lo más práctico en un establecimiento en operación. La distribución por trimestres y por zonas de menor ocupación permite escalonar las sustituciones, mantener la actividad y repartir el gasto, dejando los acabados preventivos para las ventanas de mantenimiento." },
+    { question: "¿Se puede fijar ya la fecha de entrega de los lotes de 2027?", answer: "No conviene prometerla antes de aprobar planos y especificaciones. La ventana habitual de producción es de 45–60 días con planos aprobados, cifra útil para ordenar el calendario interno, pero la fecha de entrega se confirma una vez cerrada la especificación FF&E de cada partida." },
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: pageTitle,
+  description: pageDescription,
+  author: {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    name: "Celia Moreau",
+    url: "https://hymueble.com/autora/celia-moreau/",
+    jobTitle: "Planificadora de Espacios Interiores",
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymueble.com/" },
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Hymueble",
+    logo: { "@type": "ImageObject", url: "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp" },
+  },
+  image: ["https://hymueble.com/assets/hymueble/recursos/blog/images/hym-413-hero.webp", "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-413-s2.webp", "https://hymueble.com/assets/hymueble/recursos/blog/images/hym-413-s5.webp"],
+  datePublished,
+  dateModified,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalPath },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario contract &middot; Presupuesto &middot; Publicada el 24 de diciembre de 2026</p>
+          <h1>Presupuesto de renovación de mobiliario contract para 2027</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-24">Publicado el 24 de diciembre de 2026</time>
+          </p>
+          <p>Cerrar el ejercicio es el momento de ordenar el presupuesto de renovación de mobiliario contract para el año siguiente. Esta guía desglosa las partidas de coste, fija el orden de reposición por ciclo de vida y enumera la documentación que permite al director de facility y al comité de compras aprobar un presupuesto de reposición de mobiliario contract sin revisar el alcance a mitad de 2027.</p>
+        </div>
+        <figure class="resource-hero-media">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-hero.webp" alt="Sala de reuniones de un edificio corporativo con mesas y sillas contract en uso, base visual para planificar la renovación anual" width="1564" height="879" loading="eager" decoding="async" fetchpriority="high" />
+          <figcaption>Fig 1. El inventario por zona es el punto de partida: la renovación anual se calcula sobre piezas instaladas y su estado, no sobre un catálogo.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list"><li>El presupuesto de renovación de mobiliario contract se construye por partidas y por zona, no como un importe global: reposición de piezas, retapizado y acabados, herrajes y repuestos, y logística con montaje.</li><li>El orden de reposición responde al ciclo de vida y a la criticidad operativa, de modo que la seguridad y las zonas públicas preceden a las habitaciones y a los acabados preventivos.</li><li>La vida útil orientativa va de 5–7 años en butacas de zona pública a 10–15 años en casegoods de habitación, según la ficha de proyecto y la ocupación real.</li><li>Reparar, retapizar o sustituir son tres líneas distintas del mismo presupuesto: conviene decidirlo por componente antes de cerrar el ejercicio.</li><li>Al cierre del año, el presupuesto de reposición para el año nuevo se reparte por trimestres y por zonas de menor ocupación, sin fijar fechas de entrega concretas.</li><li>Diferencial de fábrica: Hongye Furniture Group archiva por lote la ficha de vida útil y el cuadro de repuestos, con las alternativas de intervención redactadas por sus líneas internas de tapicería, carpintería, metal y acabado.</li></ul>
+      </div>
+    </section>
+<section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué partidas forman el presupuesto de renovación de mobiliario contract para 2027?</h2>
+        <p>El presupuesto de renovación de mobiliario contract para 2027 se reparte habitualmente en cuatro partidas: reposición de piezas completas, retapizado y acabados, herrajes y repuestos, y logística con montaje. Los pesos son orientativos y cambian según el estado del inventario y el alcance de obra de cada proyecto.</p>
+        <p>La primera partida recoge las piezas que llegan al fin de su vida estructural y se sustituyen íntegras. La segunda agrupa retapizados, barnizados y reparaciones de superficie, que renuevan el aspecto sin desmontar el soporte. La tercera reserva bisagras, correderas, ruedas y tapas para alargar la vida de lo que ya está instalado. La cuarta contempla desmontaje, transporte, montaje y coordinación con el edificio, un bloque que suele subestimarse cuando se compara solo el coste de la pieza.</p>
+        <p>Conviene abrir una línea específica para contingencias de obra, porque una renovación por zonas puede destapar humedades en cantos o herrajes descatalogados al retirar la primera partida. El reparto se documenta en la especificación FF&E y se revisa con el inventario cerrado, no al revés.</p>
+        <p>También ayuda separar lo que es inversión de capital de lo que corresponde a gasto corriente. La reposición de una pieza entera y el retapizado de un conjunto se tratan como inversión en el activo, mientras que los consumibles de limpieza y los ajustes rutinarios pertenecen al presupuesto de explotación. Mezclar ambos conceptos en una sola cifra dificulta seguir la ejecución trimestre a trimestre y comparar lo previsto con lo realmente sustituido.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Partida de coste</th><th>Alcance incluido</th><th>Peso habitual en el presupuesto de renovación de mobiliario contract</th><th>Documento que lo justifica</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Partida de coste">Reposición de piezas completas</td><td data-label="Alcance incluido">Sustitución de unidades al fin de su ciclo</td><td data-label="Peso habitual en el presupuesto de renovación de mobiliario contract">50–60 %</td><td data-label="Documento que lo justifica">Inventario por zona y acta de estado</td></tr>
+              <tr><td data-label="Partida de coste">Retapizado, barnizado y acabados</td><td data-label="Alcance incluido">Renovación de tapizado, cantos y superficies</td><td data-label="Peso habitual en el presupuesto de renovación de mobiliario contract">15–20 %</td><td data-label="Documento que lo justifica">Ficha de acabado y tejido por lote</td></tr>
+              <tr><td data-label="Partida de coste">Herrajes, ruedas y repuestos</td><td data-label="Alcance incluido">Bisagras, correderas, casquillos y tapas</td><td data-label="Peso habitual en el presupuesto de renovación de mobiliario contract">5–10 %</td><td data-label="Documento que lo justifica">Cuadro de repuestos del proveedor</td></tr>
+              <tr><td data-label="Partida de coste">Logística, desmontaje y montaje</td><td data-label="Alcance incluido">Retirada, transporte, instalación y coordinación</td><td data-label="Peso habitual en el presupuesto de renovación de mobiliario contract">15–20 %</td><td data-label="Documento que lo justifica">Plan de obra y acceso del edificio</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Los porcentajes son rangos orientativos, según el alcance de cada proyecto, y pueden solaparse cuando la renovación combina obra civil con reposición de mobiliario. Lo relevante para el comité no es acertar el reparto exacto, sino que cada línea tenga un documento de origen y un responsable.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-s2.webp" alt="Despiece ordenado de herrajes, ruedas y tapas sobre una mesa de trabajo junto a la ficha de repuestos de una partida contract" width="772" height="665" loading="lazy" decoding="async" />
+          <figcaption>Fig 2. El cuadro de repuestos convierte la tercera partida en una línea verificable: cada componente lleva referencia y destino por zona.</figcaption>
+        </figure>
+      </div>
+    </section>
+<section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se ordena la reposición por ciclo de vida y prioridad?</h2>
+        <p>La reposición se ordena por ciclo de vida y criticidad operativa, no solo por antigüedad: primero lo que compromete la seguridad o la función, después las zonas públicas al final de su vida útil, luego las habitaciones por lotes y por último los acabados preventivos. El criterio se escribe en el pliego antes de adjudicar.</p>
+        <p>El ciclo de vida se lee por capas —tapizado, mecanismo y soporte— porque una misma pieza envejece a tres velocidades. Una butaca de vestíbulo agota el tejido y la espuma mucho antes de que ceda el bastidor; un escritorio conserva el tablero durante años mientras el barniz y los cantos piden atención. Ordenar por capas evita sustituir estructuras que todavía sirven y permite concentrar el gasto donde se pierde función.</p>
+        <p>La criticidad operativa decide el orden entre zonas con el mismo desgaste. En un vestíbulo o un pasillo, una pieza inestable afecta al tránsito y a la imagen del establecimiento desde el primer día; en una habitación, el problema puede aislarse y resolverse por lote sin cerrar el resto del ala. Esa diferencia se refleja en la prioridad del presupuesto y en la secuencia de obra.</p>
+        <p>Una forma prudente de validar la priorización antes de comprometer el ejercicio completo es reservar una zona piloto: una habitación tipo o un tramo de pasillo donde se prueba la alternativa elegida —reparación, retapizado o sustitución— y se comprueba cómo responde al uso diario. El resultado ajusta las cantidades del resto de lotes y evita repetir una decisión equivocada en toda la planta.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Prioridad</th><th>Criterio de ciclo de vida</th><th>Zonas habituales</th><th>Tratamiento presupuestario</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Prioridad">P1</td><td data-label="Criterio de ciclo de vida">Seguridad, estabilidad o pérdida de función</td><td data-label="Zonas habituales">Pasillos, vestíbulo, zonas de circulación</td><td data-label="Tratamiento presupuestario">Reposición inmediata o refuerzo estructural</td></tr>
+              <tr><td data-label="Prioridad">P2</td><td data-label="Criterio de ciclo de vida">Fin de vida útil en tapizado y espuma</td><td data-label="Zonas habituales">Lounge, restaurante, bar</td><td data-label="Tratamiento presupuestario">Retapizado o sustitución por lote</td></tr>
+              <tr><td data-label="Prioridad">P3</td><td data-label="Criterio de ciclo de vida">Desgaste concentrado por ocupación</td><td data-label="Zonas habituales">Habitaciones y salas de reuniones</td><td data-label="Tratamiento presupuestario">Reposición escalonada por alas o plantas</td></tr>
+              <tr><td data-label="Prioridad">P4</td><td data-label="Criterio de ciclo de vida">Acabados y herrajes aún recuperables</td><td data-label="Zonas habituales">Casegoods y mobiliario de oficina</td><td data-label="Tratamiento presupuestario">Mantenimiento preventivo y repuestos</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Las frecuencias de limpieza y los umbrales de reparación que sostienen estas prioridades se desarrollan en la guía de <a href="/recursos/mantenimiento-mobiliario-contract/">mantenimiento de mobiliario contract</a>; aquí basta con trasladar su resultado a una columna de prioridad. Para justificar por qué una clase de pieza entra antes que otra, conviene apoyarse en los criterios de <a href="/recursos/durabilidad-mobiliario-hoteles/">durabilidad del mobiliario para hoteles</a>.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-s3.webp" alt="Pasillo de hotel con butacas de zona pública junto a una zona de paso, ilustrando la prioridad P1 por tránsito continuo" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 3. La prioridad P1 se asigna por exposición al tránsito: una butaca inestable en un pasillo se resuelve antes que un desgaste equivalente en una habitación.</figcaption>
+        </figure>
+      </div>
+    </section>
+<section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué vida útil orientativa se usa para calibrar el presupuesto de 2027?</h2>
+        <p>La vida útil orientativa del mobiliario contract va de 5–7 años en butacas y sofás de zona pública a 10–15 años en casegoods de habitación, con 5–8 años en sillas de comedor y 8–12 años en camas y tableros de trabajo. Estos tramos, tomados de la ficha de proyecto, calibran el calendario de 2027.</p>
+        <p>Los tramos son referencias de planificación, no promesas: la ocupación, la limpieza y la exposición a la humedad desplazan el momento real de la reposición. Un vestíbulo de rotación alta puede necesitar retapizado antes del tramo medio, mientras que una sala de reuniones de uso esporádico alarga la vida del tapizado. Por eso el presupuesto anual se ajusta con el registro de estado y no solo con el año de instalación.</p>
+        <p>La resistencia del tejido se declara con ensayos comparables, como el método Martindale de la norma <a href="https://www.iso.org/standards.html">ISO 12947-2</a>, y la de herrajes y componentes con referencias como las de <a href="https://www.bifma.org/page/StandardsShortDesc">BIFMA</a>. Esos datos fijan expectativas de partida y permiten comparar ofertas sobre una base común, sin sustituir la inspección de la pieza instalada.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Clase de mobiliario</th><th>Zona típica</th><th>Vida útil orientativa</th><th>Reflexo en el CapEx de 2027</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Clase de mobiliario">Butacas y sofás tapizados</td><td data-label="Zona típica">Vestíbulo, lounge y bar</td><td data-label="Vida útil orientativa">5–7 años</td><td data-label="Reflexo en el CapEx de 2027">Retapizado o reposición anticipada en zonas de alta rotación</td></tr>
+              <tr><td data-label="Clase de mobiliario">Sillas de comedor y de reunión</td><td data-label="Zona típica">Restaurante y sala de reuniones</td><td data-label="Vida útil orientativa">5–8 años</td><td data-label="Reflexo en el CapEx de 2027">Sustitución por lotes según holgura de uniones</td></tr>
+              <tr><td data-label="Clase de mobiliario">Camas y cabeceros tapizados</td><td data-label="Zona típica">Habitación</td><td data-label="Vida útil orientativa">8–12 años</td><td data-label="Reflexo en el CapEx de 2027">Renovación de cabecero sin cambiar la estructura</td></tr>
+              <tr><td data-label="Clase de mobiliario">Casegoods de habitación</td><td data-label="Zona típica">Escritorio, armario y mesilla</td><td data-label="Vida útil orientativa">10–15 años</td><td data-label="Reflexo en el CapEx de 2027">Ajuste de herrajes y sellado de cantos, sin reposición total</td></tr>
+              <tr><td data-label="Clase de mobiliario">Tableros de trabajo</td><td data-label="Zona típica">Oficina y sala de reuniones</td><td data-label="Vida útil orientativa">8–12 años</td><td data-label="Reflexo en el CapEx de 2027">Reparación de cantos y barnizado superficial</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Leída en columna, la tabla explica por qué un presupuesto de renovación rara vez sustituye todo el inventario en un solo ejercicio: cada clase entra en el año que le corresponde y el resto recibe una intervención menor. La comparación con la especificación del proyecto inicial evita confundir una pieza contract con una residencial al estimar su permanencia.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-s4.webp" alt="Escritorio y armario de habitación con cantos y herrajes revisados, caso de casegoods que alargan su ciclo sin reposición total" width="772" height="665" loading="lazy" decoding="async" />
+          <figcaption>Fig 4. Los casegoods de habitación sostienen el tramo largo de 10–15 años: el ajuste de herrajes y el sellado de cantos sustituyen a la compra de una unidad nueva.</figcaption>
+        </figure>
+      </div>
+    </section>
+<section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se distingue reparación, retapizado y sustitución en el cálculo de coste?</h2>
+        <p>Reparar cuesta menos cuando el daño se limita a un componente y la estructura está sana; el retapizado renueva el conjunto tapizado sin cambiar el bastidor, y la sustitución se reserva para soportes agotados o recambios descatalogados. La decisión se toma por pieza y se refleja en una línea distinta del presupuesto.</p>
+        <p>La reparación devuelve la función con repuestos estándar y deja la pieza en servicio sin interferir en la operación del edificio. El retapizado cambia tejido, entretela y espuma, y por eso crea un conjunto nuevo a efectos de documentación: si el pliego exige comportamiento frente al fuego, debe acreditarse de nuevo el ensayo del conjunto. La guía de <a href="/recursos/normativa-ignifuga-mobiliario-contract/">normativa ignífuga de mobiliario contract</a> detalla qué documento pedir en ese supuesto, y <a href="https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101">NFPA 101</a> sirve de referencia cuando el proyecto se rige por códigos de protección contra incendios.</p>
+        <p>La sustitución entra cuando el tablero está hinchado, la unión cruje de forma persistente o el herraje ya no encuentra anclaje. Antes de aprobarla, conviene comprobar que la pieza ofertada mantiene la especificación FF&E aprobada: una sustitución con un acabado o un tablero distintos abre un expediente de homologación que conviene cerrar por escrito en el <a href="/recursos/proceso-compra-mobiliario-hoteles/">proceso de compra de mobiliario para hoteles</a>.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Alternativa de intervención</th><th>Cuándo aplica</th><th>Alcance de la obra</th><th>Efecto en el presupuesto de reposición</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Alternativa de intervención">Reparación por componente</td><td data-label="Cuándo aplica">Herraje, rueda o tapa con estructura sana</td><td data-label="Alcance de la obra">Sustitución puntual sin retirar la pieza</td><td data-label="Efecto en el presupuesto de reposición">Cargo mínimo, conserva el activo</td></tr>
+              <tr><td data-label="Alternativa de intervención">Retapizado parcial o total</td><td data-label="Cuándo aplica">Tejido y espuma gastados, bastidor firme</td><td data-label="Alcance de la obra">Retirada del tapizado y nuevo conjunto</td><td data-label="Efecto en el presupuesto de reposición">Cargo intermedio, reactiva el ciclo de uso</td></tr>
+              <tr><td data-label="Alternativa de intervención">Renovación de superficie</td><td data-label="Cuándo aplica">Barniz, laca o canto deteriorados</td><td data-label="Alcance de la obra">Trabajo local o barnizado de la pieza</td><td data-label="Efecto en el presupuesto de reposición">Cargo intermedio, sin compra de estructura</td></tr>
+              <tr><td data-label="Alternativa de intervención">Sustitución completa</td><td data-label="Cuándo aplica">Soporte agotado o recambio inexistente</td><td data-label="Alcance de la obra">Retirada e instalación de unidad nueva</td><td data-label="Efecto en el presupuesto de reposición">Cargo principal, reinicia la vida útil</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La tabla se traslada al presupuesto como una columna de decisión junto a cada partida del inventario. Cuando el número de piezas reparables es alto, conviene reservar un remanente de repuestos al cierre del ejercicio para no repetir pedidos pequeños durante 2027.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-s5.webp" alt="Tapizado de una butaca contract en proceso de renovación sobre el bastidor original, con tejido y espuma nuevos preparados" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 5. El retapizado conserva el bastidor y renueva el conjunto blando: por eso se presupuesta como una línea distinta de la sustitución completa.</figcaption>
+        </figure>
+      </div>
+    </section>
+<section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué documentación justifica el presupuesto ante el comité de compras?</h2>
+        <p>El presupuesto se justifica ante el comité con cuatro documentos: inventario por zona, registro de estado fechado, especificación FF&E de las partidas a reponer y cuadro de repuestos del proveedor. Sin ese soporte, la cifra parece una estimación y cualquier revisión de alcance reabre la discusión sobre prioridades.</p>
+        <p>El inventario liga cada pieza con una zona, una referencia y una fecha de instalación. El registro de estado añade la observación por componente y una fotografía fechada, de modo que la prioridad P1 o P2 no dependa de la impresión de una visita. La especificación FF&E fija tablero, herraje, acabado y tejido de lo que se va a comprar, y el cuadro de repuestos permite presupuestar las alternativas de reparación.</p>
+        <p>La trazabilidad de esos documentos se apoya en procedimientos descritos por la familia <a href="https://www.iso.org/standard/62085.html">ISO 9001</a>, que ayuda a mantener una misma base entre el expediente de fábrica y el acta de obra; los métodos de ensayo de superficies, como los que publica <a href="https://www.cencenelec.eu/">CEN</a>, completan la ficha técnica cuando el pliego los exige. Preparar este paquete antes del cierre del año permite presentar el plan de 2027 con las partidas ya ordenadas, en lugar de negociar prioridades cuando empieza la temporada.</p>
+        <div class="methodology-table">
+          <table>
+            <thead>
+              <tr><th>Documento de soporte</th><th>Contenido mínimo</th><th>Quién lo emite</th><th>Momento de entrega</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Documento de soporte">Inventario por zona</td><td data-label="Contenido mínimo">Referencia, tipología, ubicación y fecha de instalación</td><td data-label="Quién lo emite">Facility con el proveedor</td><td data-label="Momento de entrega">Antes del cierre del ejercicio</td></tr>
+              <tr><td data-label="Documento de soporte">Registro de estado fechado</td><td data-label="Contenido mínimo">Componente observado, prioridad y fotografía</td><td data-label="Quién lo emite">Facility</td><td data-label="Momento de entrega">Antes del cierre del ejercicio</td></tr>
+              <tr><td data-label="Documento de soporte">Especificación FF&E</td><td data-label="Contenido mínimo">Tablero, herraje, acabado y tejido por partida</td><td data-label="Quién lo emite">Equipo de proyecto y proveedor</td><td data-label="Momento de entrega">Con la propuesta de reposición</td></tr>
+              <tr><td data-label="Documento de soporte">Cuadro de repuestos</td><td data-label="Contenido mínimo">Referencias de bisagras, ruedas, tapas y tejidos</td><td data-label="Quién lo emite">Proveedor</td><td data-label="Momento de entrega">Con la propuesta de reposición</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Los cuatro documentos se archivan juntos y se actualizan al recibir cada lote. Esa continuidad es la que permite, al año siguiente, reconstruir el presupuesto sin empezar de cero. Conviene además conservar cada versión aprobada con su fecha y la firma del responsable, porque un plano de taller revisado a mitad del ejercicio modifica la partida que se imputa y la referencia de comparación en la recepción.</p>
+        <figure class="article-inline-figure">
+          <img src="/assets/hymueble/recursos/blog/images/hym-413-s6.webp" alt="Carpeta de especificación FF&E con fichas de partida, registro fotográfico fechado y cuadro de repuestos sobre una mesa de proyecto" width="1024" height="942" loading="lazy" decoding="async" />
+          <figcaption>Fig 6. El expediente reúne inventario, estado y especificación: sin esas tres piezas, el presupuesto anual no es auditable ante compras.</figcaption>
+        </figure>
+      </div>
+    </section>
+<section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo se distribuye el presupuesto de renovación a lo largo de 2027?</h2>
+        <p>El presupuesto de 2027 se distribuye por trimestres y por zonas, concentrando las sustituciones en los periodos de menor ocupación y dejando los acabados preventivos para las ventanas de mantenimiento. El plan se cierra al final del ejercicio, antes del arranque de 2027, y no fija fechas de entrega concretas.</p>
+        <p>La secuencia práctica empieza por las prioridades P1 y P2, que se resuelven al inicio del año para no arrastrar una pieza inestable toda la temporada. Las habitaciones se escalonan por alas o plantas, de modo que el establecimiento mantenga la operación, y los acabados preventivos se reservan para los meses de menor demanda. Cada bloque lleva asociado su documento de recepción y su partida presupuestaria, para que el gasto se impute al trimestre correspondiente.</p>
+        <p>El seguimiento se apoya en una revisión por trimestre: se contrasta lo ejecutado con el inventario, se confirma que cada lote responde a la prioridad asignada y se traslada al trimestre siguiente cualquier partida que el estado real haya adelantado o diferido. Ese control mantiene el presupuesto ligado a la operación y no a una previsión estática redactada en diciembre.</p>
+        <p>La coordinación con el plan de <a href="/recursos/mantenimiento-mobiliario-contract/">mantenimiento de mobiliario contract</a> evita duplicar intervenciones sobre la misma pieza. Como referencia de planificación, la ventana habitual de producción se sitúa en 45–60 días con planos aprobados, un tramo que conviene contemplar al ordenar los lotes sin convertirlo en un plazo de entrega prometido. Hongye Furniture Group, fundada en 1996, reúne líneas internas de tapicería, carpintería, metal y acabado sobre 300.000 m² de producción y ha entregado más de 1.000 proyectos en 50+ países, entre ellos Hilton Tashkent.</p>
+      </div>
+    </section>
+<section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>Solicite el desglose por zonas de su renovación para 2027</h2>
+        <p>Envíenos el inventario de las zonas que prevé renovar y la prioridad que aplica a cada una: devolvemos el desglose por partidas, la vida útil orientativa de cada clase de mobiliario y la especificación FF&E de las unidades a reponer, sobre la misma base que luego presentará al comité de compras.</p>
+      </div>
+    </section>
+<section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿Qué incluye el presupuesto de renovación de mobiliario contract?</strong><br />Incluye cuatro partidas: reposición de piezas completas, retapizado y acabados, herrajes y repuestos, y logística con desmontaje y montaje. Se añade un remanente para contingencias de obra. Los pesos son orientativos y se ajustan con el inventario y el alcance de cada proyecto.</p>
+        <p><strong>Q: ¿Cómo se prioriza la reposición cuando el presupuesto es limitado?</strong><br />Se ordena por ciclo de vida y criticidad: primero seguridad y circulación, después zonas públicas al final de su vida útil, luego habitaciones por lotes y por último acabados preventivos. Así se resuelve lo que afecta a la operación antes de renovar lo que aún conserva función.</p>
+        <p><strong>Q: ¿Cada cuánto hay que reponer el mobiliario contract?</strong><br />Como referencia orientativa, 5–7 años en butacas y sofás de zona pública, 5–8 años en sillas de comedor, 8–12 años en camas y tableros de trabajo, y 10–15 años en casegoods de habitación. La ocupación y el mantenimiento desplazan esos tramos, que se confirman con el registro de estado.</p>
+        <p><strong>Q: ¿Es más económico retapizar que sustituir una butaca?</strong><br />Retapizar suele ser la opción intermedia cuando el bastidor está firme y el desgaste se concentra en tejido y espuma. La sustitución corresponde al soporte agotado. Al retapizar, el conjunto nuevo debe acreditar otra vez el ensayo de ignición si el pliego lo exige.</p>
+        <p><strong>Q: ¿Qué documentos necesita el comité para aprobar el presupuesto?</strong><br />Cuatro: inventario por zona, registro de estado fechado con fotografía, especificación FF&E de las partidas a reponer y cuadro de repuestos del proveedor. Con ese paquete, cada línea de coste tiene origen verificable y la aprobación no depende de estimaciones verbales.</p>
+        <p><strong>Q: ¿Conviene concentrar toda la renovación en un solo trimestre?</strong><br />No suele ser lo más práctico en un establecimiento en operación. La distribución por trimestres y por zonas de menor ocupación permite escalonar las sustituciones, mantener la actividad y repartir el gasto, dejando los acabados preventivos para las ventanas de mantenimiento.</p>
+        <p><strong>Q: ¿Se puede fijar ya la fecha de entrega de los lotes de 2027?</strong><br />No conviene prometerla antes de aprobar planos y especificaciones. La ventana habitual de producción es de 45–60 días con planos aprobados, cifra útil para ordenar el calendario interno, pero la fecha de entrega se confirma una vez cerrada la especificación FF&E de cada partida.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+
+  .comparison-guide {
+    --article-ink: #121a22;
+    --article-muted: #596672;
+    --article-gold: #987848;
+    --article-line: #e7e2d9;
+    --article-warm: #f8f7f4;
+  }
+
+  .comparison-guide img {
+    height: auto;
+  }
+
+  .comparison-guide .article-hero {
+    padding-block: clamp(64px, 6vw, 96px);
+    background: linear-gradient(180deg, #fff 0%, #f8f7f4 100%);
+  }
+
+  .comparison-guide .article-hero .resource-hero-grid {
+    grid-template-columns: minmax(0, .88fr) minmax(480px, 1.12fr);
+    gap: clamp(42px, 5vw, 78px);
+  }
+
+  .comparison-guide .article-section {
+    padding-block: clamp(68px, 6vw, 88px);
+  }
+
+  .comparison-guide .article-prose {
+    width: min(840px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-prose--wide {
+    width: min(980px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section h3 {
+    margin: 24px 0 10px;
+  }
+
+  .comparison-guide .article-hero h1,
+  .comparison-guide .article-section h2,
+  .comparison-guide .article-section h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .comparison-guide .article-section p,
+  .comparison-guide .article-section li {
+    color: var(--article-muted);
+    line-height: 1.74;
+  }
+
+  .comparison-guide .article-section p {
+    margin: 0 0 18px;
+  }
+
+  .comparison-guide .article-section ol:not(.compact-list),
+  .comparison-guide .article-section ul:not(.compact-list) {
+    padding-left: 22px;
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section ol li,
+  .comparison-guide .article-section ul li {
+    margin-bottom: 12px;
+  }
+
+  .comparison-guide .article-section strong {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table {
+    margin: 28px 0;
+    overflow-x: auto;
+  }
+
+  .comparison-guide .methodology-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .comparison-guide .methodology-table thead th {
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--article-gold);
+    color: var(--article-ink);
+    font-weight: 800;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .comparison-guide .methodology-table tbody td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--article-line);
+    color: var(--article-muted);
+    vertical-align: top;
+  }
+
+  .comparison-guide .methodology-table tbody td:first-child {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table tbody tr:nth-child(even) {
+    background: var(--article-warm);
+  }
+
+  .comparison-guide .faq-item {
+    padding: 24px 0;
+    border-top: 1px solid var(--article-line);
+    border-bottom: 0;
+  }
+
+  .comparison-guide .faq-item h3 {
+    margin: 0 0 10px;
+  }
+
+  .comparison-guide .faq-item p {
+    display: block;
+    margin: 0;
+  }
+
+  .comparison-guide .brand-signature {
+    padding-block: clamp(34px, 4vw, 50px);
+    border-top: 1px solid var(--article-line);
+  }
+
+  @media (max-width: 900px) {
+    .comparison-guide .article-hero .resource-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .comparison-guide .article-hero,
+    .comparison-guide .article-section {
+      padding-block: 52px;
+    }
+
+    .comparison-guide .article-hero .resource-hero-grid,
+    .comparison-guide .article-prose,
+    .comparison-guide .article-prose--wide,
+    .comparison-guide .brand-signature .container {
+      width: calc(100% - 32px);
+    }
+
+    .comparison-guide .article-hero p:not(.eyebrow),
+    .comparison-guide .article-section p,
+    .comparison-guide .article-section li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .comparison-guide .methodology-table {
+      overflow: hidden;
+    }
+
+    .comparison-guide .methodology-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table table,
+    .comparison-guide .methodology-table tbody,
+    .comparison-guide .methodology-table tr,
+    .comparison-guide .methodology-table td {
+      display: block;
+      width: 100%;
+    }
+
+    .comparison-guide .methodology-table tr {
+      padding: 15px 0;
+      border-top: 1px solid var(--article-line);
+    }
+
+    .comparison-guide .methodology-table tr:first-child {
+      border-top: 0;
+    }
+
+    .comparison-guide .methodology-table td {
+      padding: 3px 16px;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table td:first-child {
+      margin-bottom: 5px;
+      color: var(--article-ink);
+      font-weight: 800;
+    }
+
+    .comparison-guide .methodology-table td[data-label]::before {
+      display: block;
+      margin: 7px 0 2px;
+      color: var(--article-gold);
+      content: attr(data-label);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+  }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+  .article-byline { margin: .5rem 0 1rem; font-size: .92rem; color: var(--article-muted, #5b6773); }
+  .article-byline a { color: inherit; text-decoration: underline; }
+  .article-byline__sep { margin: 0 .45rem; }
+</style>
