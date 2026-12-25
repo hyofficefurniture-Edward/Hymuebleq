@@ -47,6 +47,7 @@ const staticPaths = ["/productos-oficina/asiento-hysd-zy8579/","/productos-ofici
 
   "/recursos/blog/",
   "https://hymueble.com/recursos/presupuesto-renovacion-mobiliario-contract-2027/",
+  "https://hymueble.com/recursos/altura-profundidad-mesa-oficina-en527/",
   "https://hymueble.com/recursos/mantenimiento-mobiliario-contract/",
   "https://hymueble.com/recursos/normativa-ignifuga-mobiliario-contract/",
   "https://hymueble.com/recursos/mobiliario-contract-vs-residencial/",

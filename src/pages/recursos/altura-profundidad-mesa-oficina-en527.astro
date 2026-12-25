@@ -1,0 +1,631 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CTA from "../../components/CTA.astro";
+
+const pageTitle = "Altura y profundidad de mesa de oficina: norma EN 527";
+const pageDescription = "Especifique la altura y profundidad de mesa de oficina según EN 527-1:2011 y verifique el espacio libre para las piernas y el canto frontal en obra.";
+const ogTitle = "Altura y profundidad de mesa de oficina: norma EN 527";
+const ogDescription = "Cotas de altura, profundidad y espacio libre para las piernas según EN 527-1 y EN 527-2, con tablas de especificación y puntos de comprobación para la recepción de mesas de oficina.";
+const keywords = ["altura y profundidad de mesa de oficina", "altura de mesa de oficina EN 527", "profundidad mínima de mesa de trabajo", "espacio libre para las piernas", "mesa de oficina contract"];
+const canonicalPath = "https://hymueble.com/recursos/altura-profundidad-mesa-oficina-en527/";
+const pageImage = "/assets/hymueble/recursos/blog/images/hym-424-hero.webp";
+const datePublished = "2026-12-25";
+const dateModified = "2026-12-25";
+
+const faqItems: { question: string; answer: string }[] = [
+    {
+        "question": "¿La norma EN 527 es obligatoria en todos los proyectos?",
+        "answer": "EN 527 es una norma europea de dimensiones, seguridad y ensayos para mesas de trabajo de oficina. Su aplicación se vuelve exigible cuando el pliego o la especificación FF&E la incorpora como referencia, y cuando las guías nacionales de prevención la citan como base dimensional. Conviene declarar la edición de referencia, EN 527-1:2011 y EN 527-2:2016+A1:2019."
+    },
+    {
+        "question": "¿Qué altura se debe escribir en el pliego para una mesa fija?",
+        "answer": "Para trabajo sentado, 740 ± 20 mm según EN 527-1:2011, medidos desde el suelo acabado hasta la cara superior del tablero terminado. Es preciso indicar si la cota incluye los pies de nivelación ya regulados y si se añade un sobre, porque cualquier capa posterior modifica la altura real verificada en la recepción."
+    },
+    {
+        "question": "¿Cuánto fondo debe tener una mesa para un puesto con dos pantallas?",
+        "answer": "El mínimo normativo según EN 527-1:2011 es de 800 mm de profundidad de sobremesa. La guía DGUV Information 215-410 sitúa la recomendación ergonómica en 900–1000 mm según pantallas y documentación, un rango habitual para doble monitor, soporte articulado y zona de apoyo de manos y expedientes."
+    },
+    {
+        "question": "¿Por qué se menciona EN 527-2 si no da cotas de espacio libre para las piernas?",
+        "answer": "Porque EN 527-2:2016+A1:2019 regula seguridad, resistencia y durabilidad, no dimensiones. Exige que la estructura no dificulte el movimiento de piernas y rodillas, y fija ensayos de estabilidad y durabilidad. Las cotas del hueco —850 mm de ancho y 800 mm de fondo mínimos— están en EN 527-1:2011."
+    },
+    {
+        "question": "¿Cómo se mide el espacio libre para las piernas en una mesa con cajonera?",
+        "answer": "Se mide entre obstáculos, no entre los extremos del tablero: el ancho libre entre la cajonera y el soporte opuesto, y el fondo libre desde el borde frontal hasta el primer elemento que corte la zona de rodillas. La referencia mínima de EN 527-1:2011 es de 850 mm de ancho y 800 mm de fondo."
+    },
+    {
+        "question": "¿Sirve la misma mesa para un usuario sentado y otro que alterna con la posición de pie?",
+        "answer": "Solo si la mesa es regulable y su rango cubre al menos 650–1250 mm en configuración sentado-de pie, según EN 527-1:2011. Una mesa fija a 740 ± 20 mm atiende al trabajo sentado, pero no permite la alternancia de postura; en ese caso se recomienda un modelo elevable o complementar con otra estación."
+    },
+    {
+        "question": "¿Qué se comprueba en la recepción de un lote de mesas de oficina?",
+        "answer": "Se contrasta con el plano aprobado la altura de sobremesa en varios puntos, la profundidad útil, el canto frontal y el hueco libre entre obstáculos, con la nivelación ya asentada. Hongye Furniture Group archiva por lote esas fichas dimensionales, emitidas por sus líneas internas de carpintería, metal y acabado, para cotejarlas con el acta de obra."
+    }
+];
+
+const articleJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Altura y profundidad de mesa de oficina: norma EN 527",
+  "description": "Especifique la altura y profundidad de mesa de oficina según EN 527-1:2011 y verifique el espacio libre para las piernas y el canto frontal en obra.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://hymueble.com/autora/celia-moreau/#person",
+    "name": "Celia Moreau",
+    "url": "https://hymueble.com/autora/celia-moreau/",
+    "jobTitle": "Planificadora de Espacios Interiores",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Hongye Furniture Group",
+      "url": "https://hymueble.com/"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Hymueble",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hymueble.com/assets/hymueble/brand/hongye-shengda-logo.webp"
+    }
+  },
+  "image": [
+    "/assets/hymueble/recursos/blog/images/hym-424-hero.webp",
+    "/assets/hymueble/recursos/blog/images/hym-424-s2.webp",
+    "/assets/hymueble/recursos/blog/images/hym-424-s5.webp"
+  ],
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hymueble.com/recursos/altura-profundidad-mesa-oficina-en527/"
+  }
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  image={pageImage}
+  type="article"
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(articleJsonLd)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqJsonLd)}></script>
+
+  <div class="comparison-guide">
+    <section class="section article-hero">
+      <div class="container resource-hero-grid" style="align-items:center;">
+        <div class="resource-hero-copy">
+          <p class="eyebrow">Mobiliario contract &middot; Especificaci&oacute;n &middot; Publicada el 25 de diciembre de 2026</p>
+          <h1>Altura y profundidad de mesa de oficina: norma EN 527</h1>
+          <p class="article-byline">
+            Por <a href="/autora/celia-moreau/" rel="author">Celia Moreau</a>, Planificadora de Espacios Interiores en Hongye Furniture Group
+            <span class="article-byline__sep" aria-hidden="true">&middot;</span>
+            <time datetime="2026-12-25">Publicado el 25 de diciembre de 2026</time>
+          </p>
+          <p>Especifique la altura y profundidad de mesa de oficina según EN 527-1:2011 y verifique el espacio libre para las piernas y el canto frontal en obra.</p>
+        </div>
+        <figure class="resource-hero-media">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-hero.webp" alt="Mesa de oficina de sobremesa recta con canto frontal perfilado y estructura inferior despejada, en un puesto de trabajo contract" loading="eager" decoding="async" fetchpriority="high" />
+  <figcaption>Fig 1. La altura de sobremesa, el fondo útil y el hueco libre bajo mesa se verifican sobre la pieza montada, no solo sobre el plano de taller.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section article-keypoints">
+      <div class="container article-prose--wide">
+        <h2>Ideas clave</h2>
+        <ul class="keypoints-list"><li>La altura de mesa de oficina para trabajo sentado en mesa fija es de 740 ± 20 mm según EN 527-1:2011; las regulables cubren al menos 650–850 mm sentado.</li><li>La profundidad mínima normativa de sobremesa es de 800 mm; la recomendación ergonómica llega a 900–1000 mm según pantallas y documentación.</li><li>El espacio libre para las piernas se mide entre obstáculos: 850 mm de ancho y 800 mm de fondo mínimos, según EN 527-1:2011.</li><li>EN 527-2:2016+A1:2019 no fija cotas de hueco: regula seguridad, resistencia y durabilidad, y exige una estructura que no entorpezca las piernas.</li><li>Mesa de dirección y mesa operativa comparten cotas base; cajoneras, frentes y pasacables son los que pueden reducir el hueco libre.</li><li>Diferencial de fábrica: Hongye Furniture Group archiva por lote altura, canto frontal y hueco libre bajo mesa para contrastarlos con el acta de recepción.</li></ul>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+<p>La altura y profundidad de mesa de oficina se fijan con arreglo a EN 527-1:2011: 740 ± 20 mm de altura en mesa fija y 800 mm de profundidad mínima de sobremesa. Esta guía reúne las cotas de altura de mesa de oficina, fondo de trabajo y espacio libre para las piernas que deben constar en la especificación FF&amp;E y en el acta de recepción de un proyecto contract.</p>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué altura debe tener una mesa de oficina según la norma EN 527?</h2>
+<p>Según la norma EN 527-1:2011, la altura de mesa de oficina para trabajo sentado es de 740 ± 20 mm en mesas de altura fija. Las mesas regulables deben cubrir al menos 650–850 mm en uso sentado y 650–1250 mm en configuración sentado-de pie, según el tipo de puesto y el rango declarado por el fabricante.</p><p>La cota se refiere a la cara superior del tablero terminado, desde el suelo acabado, y no al bastidor ni a la carrera del mecanismo. La especificación FF&amp;E debe indicar si consigna la altura final con los pies asentados o el recorrido elevable, para evitar discrepancias al recibir el lote.</p><p>Para trabajo de pie continuo, EN 527-1:2011 fija 1050 ± 20 mm en mesa fija y 950–1250 mm en regulable solo de pie. En puestos compartidos, la solución habitual es un modelo sentado-de pie de 650–1250 mm, que sirve a usuarios de distintas estaturas.</p><p>El canto del tablero completa la cota: la norma limita el espesor en el borde frontal a 70 mm como máximo en mesa fija, para que no invada el espacio de muslos. Un sobre añadido después del montaje modifica la altura y debe reflejarse en el plano aprobado.</p><div class="methodology-table">
+<table>
+<thead>
+<tr>
+<th>Configuración de sobremesa</th>
+<th>Altura según EN 527-1:2011</th>
+<th>Recorrido o tolerancia</th>
+<th>Aplicación habitual en proyecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Configuración de sobremesa">Mesa de oficina fija, uso sentado</td>
+<td data-label="Altura según EN 527-1:2011">740 mm</td>
+<td data-label="Recorrido o tolerancia">± 20 mm</td>
+<td data-label="Aplicación habitual en proyecto">Puestos operativos y de dirección con silla ajustable</td>
+</tr>
+<tr>
+<td data-label="Configuración de sobremesa">Mesa regulable, solo sentado</td>
+<td data-label="Altura según EN 527-1:2011">650–850 mm</td>
+<td data-label="Recorrido o tolerancia">Rango mínimo obligatorio</td>
+<td data-label="Aplicación habitual en proyecto">Adaptación a distintas estaturas</td>
+</tr>
+<tr>
+<td data-label="Configuración de sobremesa">Mesa regulable, sentado-de pie</td>
+<td data-label="Altura según EN 527-1:2011">650–1250 mm</td>
+<td data-label="Recorrido o tolerancia">Rango mínimo obligatorio</td>
+<td data-label="Aplicación habitual en proyecto">Puestos compartidos y alternancia de postura</td>
+</tr>
+<tr>
+<td data-label="Configuración de sobremesa">Mesa fija, uso de pie</td>
+<td data-label="Altura según EN 527-1:2011">1050 mm</td>
+<td data-label="Recorrido o tolerancia">± 20 mm</td>
+<td data-label="Aplicación habitual en proyecto">Estaciones en posición erguida</td>
+</tr>
+</tbody>
+</table>
+</div><p>Estas cotas proceden de EN 527-1:2011 para mesas de trabajo de oficina; en obra conviene medir la altura en varios puntos del tablero antes de firmar el acta.</p><figure class="article-inline-figure">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-s2.webp" alt="Cinta métrica apoyada en el borde frontal de una mesa de oficina para comprobar la altura de la sobremesa sobre el suelo acabado" width="1600" height="1060" loading="lazy" decoding="async" />
+  <figcaption>Fig 2. La altura de 740 ± 20 mm se mide desde el suelo acabado hasta la cara superior del tablero, con los pies de nivelación ya asentados.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cuál es la profundidad mínima recomendada para un puesto de trabajo?</h2>
+<p>La profundidad mínima de una mesa de oficina según EN 527-1:2011 es de 800 mm de fondo útil de sobremesa, medida desde el borde frontal hasta el trasero. La guía ergonómica DGUV Information 215-410 sitúa la recomendación en 900–1000 mm cuando el puesto incorpora pantallas grandes o documentación en papel.</p><p>El fondo de 800 mm es una cota de superficie, no de hueco bajo mesa. Ambos se verifican por separado: un tablero puede cumplir 800 mm y dejar un espacio libre para las piernas inferior si incorpora un frente continuo o un canal de cables trasero.</p><p>La distancia de visión motiva la recomendación más amplia. La guía <a href="https://www.hwr-berlin.de/fileadmin/portal/Dokumente/HWR-Berlin/Organisation/Bildschirmarbeitsplatz-DGUV.pdf">DGUV Information 215-410</a> recomienda distancias habituales de 500–650 mm según la tarea y una superficie de 1600 × 800 mm como mínimo, con 1800 mm de ancho y 900–1000 mm de fondo como opción ergonómica con varias pantallas o expedientes.</p><div class="methodology-table">
+<table>
+<thead>
+<tr>
+<th>Parámetro de superficie</th>
+<th>Valor de referencia</th>
+<th>Origen de la cota</th>
+<th>Criterio de aplicación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Parámetro de superficie">Profundidad mínima de mesa de oficina</td>
+<td data-label="Valor de referencia">800 mm</td>
+<td data-label="Origen de la cota">EN 527-1:2011</td>
+<td data-label="Criterio de aplicación">Fondo útil de sobremesa, borde a borde</td>
+</tr>
+<tr>
+<td data-label="Parámetro de superficie">Fondo ergonómico recomendado</td>
+<td data-label="Valor de referencia">900–1000 mm</td>
+<td data-label="Origen de la cota">DGUV Information 215-410</td>
+<td data-label="Criterio de aplicación">Según número de pantallas y papelería</td>
+</tr>
+<tr>
+<td data-label="Parámetro de superficie">Ancho de superficie de referencia</td>
+<td data-label="Valor de referencia">1600 mm mínimo; 1800 mm recomendado</td>
+<td data-label="Origen de la cota">DGUV Information 215-410</td>
+<td data-label="Criterio de aplicación">Según tarea y libertad de movimiento</td>
+</tr>
+<tr>
+<td data-label="Parámetro de superficie">Espesor máximo del canto frontal</td>
+<td data-label="Valor de referencia">70 mm</td>
+<td data-label="Origen de la cota">EN 527-1:2011</td>
+<td data-label="Criterio de aplicación">Mesa fija, medido en el borde delantero</td>
+</tr>
+</tbody>
+</table>
+</div><p>Antes de cerrar la especificación FF&amp;E, conviene comprobar que el fondo consignado es el fondo libre de la sobremesa y no la medida total del conjunto con voladizo posterior. Esta precisión simplifica la <a href="/recursos/comparar-cotizaciones-mobiliario-contract/">comparación de cotizaciones de mobiliario contract</a>, porque todas las ofertas se leen sobre la misma base dimensional.</p><figure class="article-inline-figure">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-s3.webp" alt="Vista lateral de una mesa de trabajo con monitor, teclado y documentos distribuidos en profundidad para ilustrar el fondo útil de 800 mm" width="1024" height="942" loading="lazy" decoding="async" />
+  <figcaption>Fig 3. El fondo de 800 mm permite separar la zona de visión de la zona de apoyo; el rango de 900–1000 mm amplía esa separación con varias pantallas.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Qué dice la norma EN 527-2 sobre el espacio libre para las piernas?</h2>
+<p>EN 527-2:2016+A1:2019 no fija cotas de espacio libre para las piernas: regula seguridad, resistencia y durabilidad, incluida la ausencia de obstáculos que dificulten el movimiento de piernas y rodillas. Las cotas del hueco bajo mesa —850 mm de ancho y 800 mm de fondo mínimos— proceden de EN 527-1:2011.</p><p>La confusión entre ambas partes es frecuente en los pliegos. La parte 1 establece dimensiones de sobremesa, altura y hueco; la parte 2, en <a href="https://shop.bsigroup.com/ProductDetail?pid=000000000030371909">BS EN 527-2:2016+A1:2019</a>, define seguridad —aristas sin rebabas, cantos redondeados o achaflanados— y ensayos de estabilidad, resistencia y durabilidad de los mecanismos.</p><p>Dentro de la parte 2, el criterio que afecta al confort de las piernas es el diseño seguro: los soportes deben evitar interferencias y choques con rodillas y piernas. En la práctica, travesaños, bandejas y carcasas se ubican fuera de la entrada del asiento o se protegen, sin sustituir las cotas de la parte 1.</p><p>La medición se hace entre obstáculos, no entre los extremos del tablero: ancho libre entre cajoneras o patas, y fondo libre desde el borde frontal hasta el primer elemento que corte la zona de rodillas. Cajoneras laterales reducen ese hueco por debajo de los 850 mm exigibles.</p><div class="methodology-table">
+<table>
+<thead>
+<tr>
+<th>Zona del espacio libre para las piernas</th>
+<th>Qué se mide</th>
+<th>Mínimo según EN 527-1:2011</th>
+<th>Elemento que suele reducirlo en obra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Zona del espacio libre para las piernas">Ancho libre bajo sobremesa</td>
+<td data-label="Qué se mide">Distancia entre obstáculos laterales</td>
+<td data-label="Mínimo según EN 527-1:2011">850 mm</td>
+<td data-label="Elemento que suele reducirlo en obra">Cajoneras fijas, paneles laterales y patas interiores</td>
+</tr>
+<tr>
+<td data-label="Zona del espacio libre para las piernas">Fondo libre para rodillas</td>
+<td data-label="Qué se mide">Borde frontal hasta el primer obstáculo</td>
+<td data-label="Mínimo según EN 527-1:2011">800 mm</td>
+<td data-label="Elemento que suele reducirlo en obra">Frente continuo, canal de cables y travesaño trasero</td>
+</tr>
+<tr>
+<td data-label="Zona del espacio libre para las piernas">Altura libre hasta el canto inferior</td>
+<td data-label="Qué se mide">Suelo hasta la cara inferior del tablero</td>
+<td data-label="Mínimo según EN 527-1:2011">Condicionada por 740 ± 20 mm y canto de 70 mm</td>
+<td data-label="Elemento que suele reducirlo en obra">Canto reforzado o sobre superpuesto</td>
+</tr>
+<tr>
+<td data-label="Zona del espacio libre para las piernas">Seguridad de la estructura</td>
+<td data-label="Qué se mide">Aristas, estabilidad y resistencia</td>
+<td data-label="Mínimo según EN 527-1:2011">Requisitos de EN 527-2:2016+A1:2019</td>
+<td data-label="Elemento que suele reducirlo en obra">Piezas sin achaflanar o soportes en la entrada</td>
+</tr>
+</tbody>
+</table>
+</div><p>La referencia de la parte 1 puede consultarse en <a href="https://www.intertekinform.com/en-ca/standards/en-527-1-2011-327205_saig_cen_cen_753722/">EN 527-1:2011</a>, basada en los percentiles 5 y 95 del grupo de usuarios europeos de oficina. Esa base explica por qué la adaptación fina se resuelve con la silla y, en puestos compartidos, con la mesa regulable.</p><figure class="article-inline-figure">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-s4.webp" alt="Detalle del hueco inferior de una mesa de oficina con cajonera lateral y bandeja de cables retranqueada, señalando el ancho libre entre obstáculos" width="1368" height="909" loading="lazy" decoding="async" />
+  <figcaption>Fig 4. El espacio libre para las piernas se mide entre la cajonera y el soporte opuesto: 850 mm de ancho y 800 mm de fondo mínimos, no el ancho total del tablero.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Cómo influye la altura de la mesa en la postura y el confort?</h2>
+<p>La altura de la mesa determina la posición de hombros, antebrazos y muñecas durante la jornada: con 740 ± 20 mm en mesa fija, el asiento se ajusta para que los codos queden próximos al torso y los antebrazos apoyen sin elevar los hombros. Una mesa alta obliga a alcanzar el teclado y carga la zona cervical.</p><p>El ajuste funciona como un sistema mesa-silla, no como dos cifras aisladas. Si la silla sube para compensar una sobremesa alta, los pies pueden perder apoyo; si queda baja y la mesa supera los codos, el usuario eleva los hombros de forma sostenida. EN 527-1:2011 ofrece el punto de partida, pero la comprobación final se hace sentado.</p><p>Con la altura correcta, los antebrazos permanecen próximos a la horizontal y las muñecas se alinean con el teclado. Si la mesa es regulable, la alternancia entre sentado y de pie permite cambiar de postura, siempre que el rango cubra 650–1250 mm y el puesto conserve espacio libre para las piernas en posición erguida.</p><div class="methodology-table">
+<table>
+<thead>
+<tr>
+<th>Relación mesa-silla</th>
+<th>Ajuste de la mesa</th>
+<th>Ajuste de la silla</th>
+<th>Señal de verificación en puesto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Relación mesa-silla">Sobremesa dentro de 740 ± 20 mm</td>
+<td data-label="Ajuste de la mesa">Altura fija conforme a EN 527-1:2011</td>
+<td data-label="Ajuste de la silla">Altura de asiento acorde al usuario</td>
+<td data-label="Señal de verificación en puesto">Hombros relajados y antebrazos apoyados</td>
+</tr>
+<tr>
+<td data-label="Relación mesa-silla">Sobremesa por encima del rango</td>
+<td data-label="Ajuste de la mesa">Reducir altura o usar mesa regulable</td>
+<td data-label="Ajuste de la silla">Evitar subir el asiento hasta perder apoyo de pies</td>
+<td data-label="Señal de verificación en puesto">Muñecas elevadas y hombros tensos</td>
+</tr>
+<tr>
+<td data-label="Relación mesa-silla">Puesto compartido</td>
+<td data-label="Ajuste de la mesa">Rango regulable de 650–1250 mm</td>
+<td data-label="Ajuste de la silla">Ajuste individual por usuario</td>
+<td data-label="Señal de verificación en puesto">Un mismo puesto sirve a varios perfiles</td>
+</tr>
+<tr>
+<td data-label="Relación mesa-silla">Hueco bajo mesa reducido</td>
+<td data-label="Ajuste de la mesa">Reubicar cajoneras y bandejas de cables</td>
+<td data-label="Ajuste de la silla">Comprobar espacio de rodillas al sentarse</td>
+<td data-label="Señal de verificación en puesto">Contacto frecuente con frente o travesaño</td>
+</tr>
+</tbody>
+</table>
+</div><p>Esta verificación se integra con las rutinas de revisión periódica descritas en la guía de <a href="/recursos/mantenimiento-mobiliario-contract/">mantenimiento de mobiliario contract</a>, porque una nivelación descuidada o un tornillo flojo desplaza la altura real respecto del valor aprobado. Registrar la altura medida en el acta de recepción permite detectar ese desvío en visitas posteriores.</p><figure class="article-inline-figure">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-s5.webp" alt="Usuario sentado ante una mesa de oficina con antebrazos apoyados a la altura del tablero y pies asentados en el suelo" width="1024" height="942" loading="lazy" decoding="async" />
+  <figcaption>Fig 5. La altura de 740 ± 20 mm solo cumple su función si el conjunto mesa-silla deja hombros relajados, antebrazos apoyados y pies con apoyo estable.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <h2>¿Se aplican las mismas medidas a mesas de dirección y operativas?</h2>
+<p>Sí: las cotas base de EN 527-1:2011 se aplican tanto a mesas operativas como a mesas de dirección dedicadas al trabajo sentado, con 740 ± 20 mm de altura fija y 800 mm de profundidad mínima. Lo que varía es el equipamiento —cajoneras, frentes y pasacables—, que puede reducir el hueco libre si no se especifica con la mesa.</p><p>La norma no define una categoría separada para mesa de dirección: su ámbito son las mesas de trabajo de oficina en posición sentada, sentado-de pie o de pie. Por tanto, una mesa de dirección no puede ampararse en su mayor presencia visual para incumplir la altura fija o el fondo mínimo en trabajo de despacho.</p><p>Donde conviene una cláusula específica es en el espacio libre para las piernas. Los frentes de madera, cajoneras volantes y retornos laterales reducen el ancho y el fondo disponibles. La especificación FF&amp;E debe exigir el hueco libre entre obstáculos —850 mm de ancho y 800 mm de fondo como mínimo— y declarar la posición de cada cajonera en el plano.</p><p>La elección entre mesas individuales y configuraciones agrupadas es un tema de implantación, no de cotas: puede consultarse en <a href="https://www.hyofficefurniture.com/manager-workstation-clusters.html">clusters de puestos</a> y <a href="https://www.hyofficefurniture.com/office-workstation-types.html">tipos de puesto</a>, que desarrollan separación, pantallas y recorridos sin alterar las dimensiones de la sobremesa.</p><div class="methodology-table">
+<table>
+<thead>
+<tr>
+<th>Parámetro de la sobremesa</th>
+<th>Mesa operativa</th>
+<th>Mesa de dirección</th>
+<th>Criterio común de especificación FF&amp;E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Parámetro de la sobremesa">Altura fija, uso sentado</td>
+<td data-label="Mesa operativa">740 ± 20 mm</td>
+<td data-label="Mesa de dirección">740 ± 20 mm</td>
+<td data-label="Criterio común de especificación FF&amp;E">EN 527-1:2011, medida al tablero terminado</td>
+</tr>
+<tr>
+<td data-label="Parámetro de la sobremesa">Profundidad mínima</td>
+<td data-label="Mesa operativa">800 mm</td>
+<td data-label="Mesa de dirección">800 mm</td>
+<td data-label="Criterio común de especificación FF&amp;E">Fondo útil de sobremesa, borde a borde</td>
+</tr>
+<tr>
+<td data-label="Parámetro de la sobremesa">Ancho libre bajo mesa</td>
+<td data-label="Mesa operativa">850 mm mínimo</td>
+<td data-label="Mesa de dirección">850 mm mínimo</td>
+<td data-label="Criterio común de especificación FF&amp;E">Medido entre cajoneras y soportes, no entre extremos</td>
+</tr>
+<tr>
+<td data-label="Parámetro de la sobremesa">Fondo libre para rodillas</td>
+<td data-label="Mesa operativa">800 mm mínimo</td>
+<td data-label="Mesa de dirección">800 mm mínimo</td>
+<td data-label="Criterio común de especificación FF&amp;E">Comprobar frentes, retornos y canales de cables</td>
+</tr>
+<tr>
+<td data-label="Parámetro de la sobremesa">Equipamiento asociado</td>
+<td data-label="Mesa operativa">Cajonera móvil y pasacables</td>
+<td data-label="Mesa de dirección">Frente, cajonera lateral y retorno</td>
+<td data-label="Criterio común de especificación FF&amp;E">Declarar su posición en el plano antes de fabricar</td>
+</tr>
+</tbody>
+</table>
+</div><p>Una última precisión para el pliego: la condición contract no depende de la forma de la mesa, sino del uso intensivo y de los requisitos de ensayo y documentación del proyecto. La distinción entre mobiliario contract y residencial se desarrolla en <a href="/recursos/mobiliario-contract-vs-residencial/">mobiliario contract vs residencial</a>; lo relevante aquí es que las cotas de EN 527 se escriban igual en ambos tipos cuando el destino es una oficina.</p><figure class="article-inline-figure">
+  <img src="/assets/hymueble/recursos/blog/images/hym-424-s6.webp" alt="Comparativa en planta de una mesa operativa y una mesa de dirección, con cajoneras laterales y frentes que condicionan el ancho libre bajo sobremesa" width="1024" height="942" loading="lazy" decoding="async" />
+  <figcaption>Fig 6. Operativa y dirección comparten altura y profundidad mínima; el frente y la cajonera lateral son los que pueden reducir el hueco libre de 850 mm.</figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h2>Solicite la ficha dimensional de su mesa de oficina conforme a EN 527</h2>
+<p>Envíenos el plano de planta y la dotación prevista de cada puesto —pantallas, cajoneras y retornos—: le devolvemos la ficha dimensional de la mesa de oficina con altura, profundidad y espacio libre para las piernas contrastados frente a EN 527-1:2011 y EN 527-2:2016+A1:2019, lista para incorporar a la especificación FF&amp;E de su proyecto.</p>
+      </div>
+    </section>
+    <section class="section alt article-section">
+      <div class="container article-prose--wide">
+        <h3>Preguntas frecuentes</h3>
+        <p><strong>Q: ¿La norma EN 527 es obligatoria en todos los proyectos?</strong><br />EN 527 es una norma europea de dimensiones, seguridad y ensayos para mesas de trabajo de oficina. Su aplicación se vuelve exigible cuando el pliego o la especificación FF&amp;E la incorpora como referencia, y cuando las guías nacionales de prevención la citan como base dimensional. Conviene declarar la edición de referencia, EN 527-1:2011 y EN 527-2:2016+A1:2019.</p>
+        <p><strong>Q: ¿Qué altura se debe escribir en el pliego para una mesa fija?</strong><br />Para trabajo sentado, 740 ± 20 mm según EN 527-1:2011, medidos desde el suelo acabado hasta la cara superior del tablero terminado. Es preciso indicar si la cota incluye los pies de nivelación ya regulados y si se añade un sobre, porque cualquier capa posterior modifica la altura real verificada en la recepción.</p>
+        <p><strong>Q: ¿Cuánto fondo debe tener una mesa para un puesto con dos pantallas?</strong><br />El mínimo normativo según EN 527-1:2011 es de 800 mm de profundidad de sobremesa. La guía DGUV Information 215-410 sitúa la recomendación ergonómica en 900–1000 mm según pantallas y documentación, un rango habitual para doble monitor, soporte articulado y zona de apoyo de manos y expedientes.</p>
+        <p><strong>Q: ¿Por qué se menciona EN 527-2 si no da cotas de espacio libre para las piernas?</strong><br />Porque EN 527-2:2016+A1:2019 regula seguridad, resistencia y durabilidad, no dimensiones. Exige que la estructura no dificulte el movimiento de piernas y rodillas, y fija ensayos de estabilidad y durabilidad. Las cotas del hueco —850 mm de ancho y 800 mm de fondo mínimos— están en EN 527-1:2011.</p>
+        <p><strong>Q: ¿Cómo se mide el espacio libre para las piernas en una mesa con cajonera?</strong><br />Se mide entre obstáculos, no entre los extremos del tablero: el ancho libre entre la cajonera y el soporte opuesto, y el fondo libre desde el borde frontal hasta el primer elemento que corte la zona de rodillas. La referencia mínima de EN 527-1:2011 es de 850 mm de ancho y 800 mm de fondo.</p>
+        <p><strong>Q: ¿Sirve la misma mesa para un usuario sentado y otro que alterna con la posición de pie?</strong><br />Solo si la mesa es regulable y su rango cubre al menos 650–1250 mm en configuración sentado-de pie, según EN 527-1:2011. Una mesa fija a 740 ± 20 mm atiende al trabajo sentado, pero no permite la alternancia de postura; en ese caso se recomienda un modelo elevable o complementar con otra estación.</p>
+        <p><strong>Q: ¿Qué se comprueba en la recepción de un lote de mesas de oficina?</strong><br />Se contrasta con el plano aprobado la altura de sobremesa en varios puntos, la profundidad útil, el canto frontal y el hueco libre entre obstáculos, con la nivelación ya asentada. Hongye Furniture Group archiva por lote esas fichas dimensionales, emitidas por sus líneas internas de carpintería, metal y acabado, para cotejarlas con el acta de obra.</p>
+      </div>
+    </section>
+
+    <section class="section article-section">
+      <div class="container article-prose--wide">
+        <CTA />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+<style>
+
+  .comparison-guide {
+    --article-ink: #121a22;
+    --article-muted: #596672;
+    --article-gold: #987848;
+    --article-line: #e7e2d9;
+    --article-warm: #f8f7f4;
+  }
+
+  .comparison-guide img {
+    height: auto;
+  }
+
+  .comparison-guide .article-hero {
+    padding-block: clamp(64px, 6vw, 96px);
+    background: linear-gradient(180deg, #fff 0%, #f8f7f4 100%);
+  }
+
+  .comparison-guide .article-hero .resource-hero-grid {
+    grid-template-columns: minmax(0, .88fr) minmax(480px, 1.12fr);
+    gap: clamp(42px, 5vw, 78px);
+  }
+
+  .comparison-guide .article-section {
+    padding-block: clamp(68px, 6vw, 88px);
+  }
+
+  .comparison-guide .article-prose {
+    width: min(840px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-prose--wide {
+    width: min(980px, calc(100% - 48px));
+  }
+
+  .comparison-guide .article-section h2 {
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section h3 {
+    margin: 24px 0 10px;
+  }
+
+  .comparison-guide .article-hero h1,
+  .comparison-guide .article-section h2,
+  .comparison-guide .article-section h3 {
+    overflow-wrap: anywhere;
+  }
+
+  .comparison-guide .article-section p,
+  .comparison-guide .article-section li {
+    color: var(--article-muted);
+    line-height: 1.74;
+  }
+
+  .comparison-guide .article-section p {
+    margin: 0 0 18px;
+  }
+
+  .comparison-guide .article-section ol:not(.compact-list),
+  .comparison-guide .article-section ul:not(.compact-list) {
+    padding-left: 22px;
+    margin: 0 0 22px;
+  }
+
+  .comparison-guide .article-section ol li,
+  .comparison-guide .article-section ul li {
+    margin-bottom: 12px;
+  }
+
+  .comparison-guide .article-section strong {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table {
+    margin: 28px 0;
+    overflow-x: auto;
+  }
+
+  .comparison-guide .methodology-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .comparison-guide .methodology-table thead th {
+    padding: 14px 16px;
+    border-bottom: 2px solid var(--article-gold);
+    color: var(--article-ink);
+    font-weight: 800;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .comparison-guide .methodology-table tbody td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--article-line);
+    color: var(--article-muted);
+    vertical-align: top;
+  }
+
+  .comparison-guide .methodology-table tbody td:first-child {
+    color: var(--article-ink);
+    font-weight: 700;
+  }
+
+  .comparison-guide .methodology-table tbody tr:nth-child(even) {
+    background: var(--article-warm);
+  }
+
+  .comparison-guide .faq-item {
+    padding: 24px 0;
+    border-top: 1px solid var(--article-line);
+    border-bottom: 0;
+  }
+
+  .comparison-guide .faq-item h3 {
+    margin: 0 0 10px;
+  }
+
+  .comparison-guide .faq-item p {
+    display: block;
+    margin: 0;
+  }
+
+  .comparison-guide .brand-signature {
+    padding-block: clamp(34px, 4vw, 50px);
+    border-top: 1px solid var(--article-line);
+  }
+
+  @media (max-width: 900px) {
+    .comparison-guide .article-hero .resource-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .comparison-guide .article-hero,
+    .comparison-guide .article-section {
+      padding-block: 52px;
+    }
+
+    .comparison-guide .article-hero .resource-hero-grid,
+    .comparison-guide .article-prose,
+    .comparison-guide .article-prose--wide,
+    .comparison-guide .brand-signature .container {
+      width: calc(100% - 32px);
+    }
+
+    .comparison-guide .article-hero p:not(.eyebrow),
+    .comparison-guide .article-section p,
+    .comparison-guide .article-section li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .comparison-guide .methodology-table {
+      overflow: hidden;
+    }
+
+    .comparison-guide .methodology-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table table,
+    .comparison-guide .methodology-table tbody,
+    .comparison-guide .methodology-table tr,
+    .comparison-guide .methodology-table td {
+      display: block;
+      width: 100%;
+    }
+
+    .comparison-guide .methodology-table tr {
+      padding: 15px 0;
+      border-top: 1px solid var(--article-line);
+    }
+
+    .comparison-guide .methodology-table tr:first-child {
+      border-top: 0;
+    }
+
+    .comparison-guide .methodology-table td {
+      padding: 3px 16px;
+      border: 0;
+    }
+
+    .comparison-guide .methodology-table td:first-child {
+      margin-bottom: 5px;
+      color: var(--article-ink);
+      font-weight: 800;
+    }
+
+    .comparison-guide .methodology-table td[data-label]::before {
+      display: block;
+      margin: 7px 0 2px;
+      color: var(--article-gold);
+      content: attr(data-label);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+  }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+</style>
+<style>
+  .article-keypoints { padding-top: 0; }
+  .keypoints-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .55rem; }
+  .keypoints-list li { line-height: 1.6; }
+  .bullet-line { margin: 0 0 .85rem; }
+  .article-byline { margin: .5rem 0 1rem; font-size: .92rem; color: var(--article-muted, #5b6773); }
+  .article-byline a { color: inherit; text-decoration: underline; }
+  .article-byline__sep { margin: 0 .45rem; }
+</style>
